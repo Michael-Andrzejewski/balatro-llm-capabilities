@@ -1,0 +1,46 @@
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Large model weights, checkpoints, caches, and archives
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.ckpt
+*.onnx
+*.whl
+*.zip
+*.tar.gz
+*.7z
+*.parquet
+*.arrow
+*.npy
+*.npz
+checkpoints/
+cache/
+wheels/
+
+# Local runtime state, secrets, and raw rollout logs
+.env
+.colab_tunnel.json
+.drive_rpc.json
+.drive_ids.json
+rpc_tmp/
+rpc_inbox/
+rpc_out/
+runs/
+logs/
+*.log
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

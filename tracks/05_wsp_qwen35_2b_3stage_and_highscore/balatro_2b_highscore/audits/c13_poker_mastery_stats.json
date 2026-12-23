@@ -1,0 +1,33 @@
+{
+  "out_path": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\data\\micro_cycles\\cycle13_poker_mastery_3840.jsonl",
+  "total": 3840,
+  "available_per_bucket": {
+    "flush": 1468,
+    "straight": 1032,
+    "fh_4k_sf": 1268,
+    "natural_play": 6779,
+    "discard": 6500,
+    "select_blind": 1679,
+    "shop_buy_sell_voucher": 5998,
+    "pack_consumable": 10465,
+    "reorder": 2609,
+    "next_round_reroll": 3383
+  },
+  "selected_per_bucket": {
+    "flush": 750,
+    "straight": 700,
+    "fh_4k_sf": 350,
+    "natural_play": 360,
+    "discard": 420,
+    "select_blind": 300,
+    "shop_buy_sell_voucher": 420,
+    "pack_consumable": 240,
+    "reorder": 160,
+    "next_round_reroll": 140
+  },
+  "quarantined_seeds_found": 0,
+  "skip_blind_count": 0,
+  "seed_prefixes": {
+    "BHT": 3840
+  }
+}

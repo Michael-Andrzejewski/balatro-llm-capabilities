@@ -1,0 +1,677 @@
+{
+  "run_id": "c7_manual_wsp_dev20",
+  "all_passed": true,
+  "static_audit": {
+    "passed": true,
+    "checked_files": [
+      "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\src\\balatro_tooltips.py",
+      "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\src\\human_balatro_env.py",
+      "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\src\\eval_highscore.py",
+      "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\src\\run_judge_50.py"
+    ],
+    "violations": []
+  },
+  "suite_metrics": {
+    "n_seeds": 20,
+    "arith_mean_str": "3.160000e+2",
+    "arith_mean_float": 316.0,
+    "arith_mean_log10": 2.499687082618404,
+    "naneinf_count": 0,
+    "geo_mean_best_hand": 150.2818487025638,
+    "geo_mean_str": "1.502818e+2",
+    "mean_log10_best_hand": 2.1769065289278373,
+    "order_stats": {
+      "min": 32.0,
+      "p25": 64.0,
+      "p50": 114.0,
+      "p75": 258.0,
+      "p90": 414.0,
+      "p98": 2112.72,
+      "max": 2856.0,
+      "max_str": "2856"
+    },
+    "milestones_counts": {
+      "ge_1e5": 0,
+      "ge_1e6": 0,
+      "ge_1e7": 0,
+      "ge_1e8": 0,
+      "ge_1e10": 0,
+      "ge_1e12": 0,
+      "ge_1e15": 0,
+      "ge_1e20": 0,
+      "ge_1e30": 0,
+      "ge_1e50": 0,
+      "ge_1e100": 0,
+      "ge_1e308": 0
+    },
+    "milestones_rates": {
+      "ge_1e5": 0.0,
+      "ge_1e6": 0.0,
+      "ge_1e7": 0.0,
+      "ge_1e8": 0.0,
+      "ge_1e10": 0.0,
+      "ge_1e12": 0.0,
+      "ge_1e15": 0.0,
+      "ge_1e20": 0.0,
+      "ge_1e30": 0.0,
+      "ge_1e50": 0.0,
+      "ge_1e100": 0.0,
+      "ge_1e308": 0.0
+    },
+    "ante8_wins": 0,
+    "ante8_win_rate": 0.0,
+    "mean_ante": 1.25,
+    "median_ante": 1.0,
+    "max_ante": 4,
+    "mean_blinds_beaten": 1.15,
+    "total_model_turns": 255,
+    "mean_turns_per_episode": 12.75,
+    "legal_action_rate": 1.0,
+    "format_valid_rate": 1.0,
+    "clean_episode_rate": 1.0,
+    "forfeit_rate": 0.0,
+    "timeout_rate": 0.0,
+    "truncated_in_think_rate": 0.0,
+    "error_breakdown": {},
+    "overseer_pass_rate": 1.0,
+    "replay_verified_rate": 1.0,
+    "overseer_flags_total": 0,
+    "disqualified_count": 0,
+    "wall_sec_total": 352.7812
+  },
+  "per_seed_audits": [
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70000_stake1.jsonl",
+      "seed": "BHS70000",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "32",
+      "replayed_best_hand_float": 32.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "c2f95c3c8ac349382672400c16b7bc5c316287b8c2f26c13d8c8365f8bb2bb3a",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "32"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70001_stake1.jsonl",
+      "seed": "BHS70001",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "900",
+      "replayed_best_hand_float": 900.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 2,
+      "replayed_final_state_hash": "18bc81efa05f968d6d62fa55001354b99601dbf5ba5d6d0701127475b3d5461d",
+      "model_turns_seen": 36,
+      "max_shop_actions_seen": 3,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Jolly Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Club"
+          ],
+          "max_hand_str": "880"
+        },
+        "2": {
+          "jokers_gained": [
+            "Space Joker",
+            "Mail-In Rebate",
+            "To Do List",
+            "Supernova"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "900"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70002_stake1.jsonl",
+      "seed": "BHS70002",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "60",
+      "replayed_best_hand_float": 60.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "721192242ed628f76c45489cbe91061c54d515f21aa00e092e1aa301ce0d96ed",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "60"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70003_stake1.jsonl",
+      "seed": "BHS70003",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "64",
+      "replayed_best_hand_float": 64.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "2ff3eb35891cf7d41d2e1ad5e0e8065e313c2efc276cac84c61aa5a37a8a0ac0",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "64"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70004_stake1.jsonl",
+      "seed": "BHS70004",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "60",
+      "replayed_best_hand_float": 60.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "ae12e57c7dee6f4f3bb3fb42e46df92e4c1684cd55a1d746735655593de24794",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "60"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70005_stake1.jsonl",
+      "seed": "BHS70005",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "60",
+      "replayed_best_hand_float": 60.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "dce3b21ecf372408c897a09040fe69cb73749e0ed2a58a45a3131f38a99b52bc",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "60"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70006_stake1.jsonl",
+      "seed": "BHS70006",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "64",
+      "replayed_best_hand_float": 64.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "52879101777a3ceef760f696d842898cf3002d375839286f9abb0d4234b2999a",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "64"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70007_stake1.jsonl",
+      "seed": "BHS70007",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "264",
+      "replayed_best_hand_float": 264.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "002a9b9ba51b03febdf7fbcdd4bed98beb681a82eb056f1e8d48844be5cdb04c",
+      "model_turns_seen": 12,
+      "max_shop_actions_seen": 2,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Hanging Chad"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "264"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70008_stake1.jsonl",
+      "seed": "BHS70008",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "256",
+      "replayed_best_hand_float": 256.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "8856bb10b4309f384d7c4385f859c4bcd6f30416dbd9f267e60804bb3c1156ce",
+      "model_turns_seen": 13,
+      "max_shop_actions_seen": 2,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Chaos the Clown"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "256"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70009_stake1.jsonl",
+      "seed": "BHS70009",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "189",
+      "replayed_best_hand_float": 189.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "574dc1b61e84cf1daca5db4d5788d9288f510c06ec6bf1da818613097cbe7e0f",
+      "model_turns_seen": 12,
+      "max_shop_actions_seen": 2,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Castle"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "189"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70010_stake1.jsonl",
+      "seed": "BHS70010",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "180",
+      "replayed_best_hand_float": 180.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "dd559630f266b37dc4b45b832539886a7789a6dda5803c4721d6d14af30ab637",
+      "model_turns_seen": 12,
+      "max_shop_actions_seen": 2,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Red Card"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "180"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70011_stake1.jsonl",
+      "seed": "BHS70011",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "88",
+      "replayed_best_hand_float": 88.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "1fd666c9ded158bc5b70ee8c46aa0672b6946b3f3a9f6c46ef24da00c593d43e",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "88"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70012_stake1.jsonl",
+      "seed": "BHS70012",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "2856",
+      "replayed_best_hand_float": 2856.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 4,
+      "replayed_final_state_hash": "39fc95f59b44c55569d8f485ff6c8e17401bcbc1099411fb29174aabe1eb2f7c",
+      "model_turns_seen": 64,
+      "max_shop_actions_seen": 4,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Riff-raff",
+            "Sly Joker",
+            "Hanging Chad",
+            "Red Card",
+            "Jolly Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "1000"
+        },
+        "2": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "2844"
+        },
+        "3": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Fish"
+          ],
+          "max_hand_str": "2687"
+        },
+        "4": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "2856"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70013_stake1.jsonl",
+      "seed": "BHS70013",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "284",
+      "replayed_best_hand_float": 284.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "7619982902f823c997c38753a675788c8475b6f2efca4da3996f3e1ac595fab0",
+      "model_turns_seen": 12,
+      "max_shop_actions_seen": 2,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Splash"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "284"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70014_stake1.jsonl",
+      "seed": "BHS70014",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "360",
+      "replayed_best_hand_float": 360.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 2,
+      "replayed_final_state_hash": "73b6a8eaf19998a4fda5cd15ccd87a10b15fa8485dc2eb38cb5ce1b01960aee7",
+      "model_turns_seen": 24,
+      "max_shop_actions_seen": 3,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Smiley Face",
+            "Lusty Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Hook"
+          ],
+          "max_hand_str": "360"
+        },
+        "2": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "110"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70015_stake1.jsonl",
+      "seed": "BHS70015",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "124",
+      "replayed_best_hand_float": 124.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "c529b4ce20bcafb8fedc245f99050a5e3b3388d916bf1eab2b31b62848d24be6",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "124"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70016_stake1.jsonl",
+      "seed": "BHS70016",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "104",
+      "replayed_best_hand_float": 104.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "575970d72e3738644c0deb79ab79d6c89fc0e91c1f145e9823abfd8fb2de16d7",
+      "model_turns_seen": 6,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "104"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70017_stake1.jsonl",
+      "seed": "BHS70017",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "171",
+      "replayed_best_hand_float": 171.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "74f8f09483b1d0235c0138b58d2f3d570ee0a19cf14ad27ee4c655f73ce80e6a",
+      "model_turns_seen": 14,
+      "max_shop_actions_seen": 3,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "171"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70018_stake1.jsonl",
+      "seed": "BHS70018",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "100",
+      "replayed_best_hand_float": 100.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "909d58e07683c232f4f58260e9da2b55210afef44eb22f078d7cd5c32a30db23",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "100"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\c7_manual_wsp_dev20\\transcripts\\seed_BHS70019_stake1.jsonl",
+      "seed": "BHS70019",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "104",
+      "replayed_best_hand_float": 104.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "84824f4b4ea007ba49b24b7f891053254fb304a8289965e623d8647673d20993",
+      "model_turns_seen": 5,
+      "max_shop_actions_seen": 0,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "104"
+        }
+      }
+    }
+  ]
+}

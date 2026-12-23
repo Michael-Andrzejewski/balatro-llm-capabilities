@@ -1,0 +1,45 @@
+{
+  "inputs": [
+    "logs\\c11_selfplay_bhr40\\transcripts"
+  ],
+  "out_jsonl": "data\\cfdpo\\c11_onpolicy_bhr40_pairs.jsonl",
+  "files_scanned": 40,
+  "episodes_scanned": 40,
+  "quarantined_episodes_skipped": 0,
+  "pairs_written": 383,
+  "duplicates_removed": 0,
+  "by_category": {
+    "death_blind": 171,
+    "hand_suboptimal": 189,
+    "pivot_shop": 19,
+    "ordering_error": 4
+  },
+  "by_phase": {
+    "selecting_hand": 364,
+    "shop": 11,
+    "pack_opening": 8
+  },
+  "by_ante_band": {
+    "A1-3": 372,
+    "A4-8": 11
+  },
+  "by_stake": {
+    "1": 383
+  },
+  "unique_seeds": 40,
+  "weight_stats": {
+    "min": 1.8,
+    "mean": 2.5441,
+    "max": 4.06
+  },
+  "replay_and_verification": {
+    "clean_turns_inspected": 964,
+    "play_hand_1step_checked": 200,
+    "dropped_by_verification": 58,
+    "play_hand_1step_kept": 142,
+    "candidates_before_cap": 524,
+    "pairs_after_cap": 383,
+    "play_hand_strategic_exempt_kept": 4
+  },
+  "wall_sec": 9.299
+}

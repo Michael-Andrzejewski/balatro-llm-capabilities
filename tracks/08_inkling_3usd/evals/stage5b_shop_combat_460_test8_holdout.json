@@ -1,0 +1,122 @@
+{
+  "test8_holdout": {
+    "label": "stage5b_shop_combat_460_test8_holdout",
+    "num_seeds": 8,
+    "total_blinds": 43,
+    "mean_blinds": 5.375,
+    "max_blinds": 13,
+    "best_hand": 8858,
+    "won_ante8": 0,
+    "legal_moves": 343,
+    "total_moves": 352,
+    "legal_pct": 97.44,
+    "forfeits": 2,
+    "prefill_tokens": 219318,
+    "sample_tokens": 34965,
+    "cumulative_usd": 2.950105,
+    "wall_s": 277.0,
+    "seeds": [
+      {
+        "seed": "TEST01",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 108,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 6,
+        "total_moves": 6,
+        "parse_fails": 0
+      },
+      {
+        "seed": "TEST02",
+        "ante": 1,
+        "blinds_cleared": 2,
+        "best_hand": 532,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 19,
+        "total_moves": 22,
+        "parse_fails": 0
+      },
+      {
+        "seed": "TEST03",
+        "ante": 5,
+        "blinds_cleared": 12,
+        "best_hand": 8858,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 76,
+        "total_moves": 80,
+        "parse_fails": 0
+      },
+      {
+        "seed": "TEST04",
+        "ante": 2,
+        "blinds_cleared": 4,
+        "best_hand": 474,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 42,
+        "total_moves": 42,
+        "parse_fails": 0
+      },
+      {
+        "seed": "TEST05",
+        "ante": 1,
+        "blinds_cleared": 2,
+        "best_hand": 324,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 23,
+        "total_moves": 23,
+        "parse_fails": 0
+      },
+      {
+        "seed": "TEST06",
+        "ante": 5,
+        "blinds_cleared": 13,
+        "best_hand": 6948,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 96,
+        "total_moves": 97,
+        "parse_fails": 0
+      },
+      {
+        "seed": "TEST07",
+        "ante": 1,
+        "blinds_cleared": 2,
+        "best_hand": 336,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 24,
+        "total_moves": 25,
+        "parse_fails": 0
+      },
+      {
+        "seed": "TEST08",
+        "ante": 3,
+        "blinds_cleared": 8,
+        "best_hand": 6048,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 57,
+        "total_moves": 57,
+        "parse_fails": 0
+      }
+    ]
+  },
+  "external_path": "tinker://[REDACTED_RUN_ID]:train:0/external_weights/stage5b_shop_combat_460_external",
+  "external_files": [
+    "adapter_config.json",
+    "adapter_model.safetensors"
+  ]
+}

@@ -1,0 +1,1012 @@
+{
+  "total_frob": 0.53315,
+  "num_nonzero_tensors": 93,
+  "band_energy_share": {
+    "early": 0.0,
+    "mid": 0.6928,
+    "late": 0.3072
+  },
+  "module_summary": {
+    "down_proj": {
+      "count": 15,
+      "total_frob": 0.19381,
+      "mean_srank": 2.1,
+      "mean_e1": 0.5063,
+      "mean_e4": 0.8344,
+      "mean_cos_base": -0.0001
+    },
+    "gate_proj": {
+      "count": 15,
+      "total_frob": 0.30253,
+      "mean_srank": 2.25,
+      "mean_e1": 0.4597,
+      "mean_e4": 0.7731,
+      "mean_cos_base": -0.0
+    },
+    "in_proj_qkv": {
+      "count": 12,
+      "total_frob": 0.13037,
+      "mean_srank": 2.47,
+      "mean_e1": 0.4162,
+      "mean_e4": 0.6976,
+      "mean_cos_base": -0.0002
+    },
+    "in_proj_z": {
+      "count": 12,
+      "total_frob": 0.07563,
+      "mean_srank": 2.1,
+      "mean_e1": 0.4875,
+      "mean_e4": 0.7806,
+      "mean_cos_base": 0.0003
+    },
+    "k_proj": {
+      "count": 3,
+      "total_frob": 0.03668,
+      "mean_srank": 3.28,
+      "mean_e1": 0.3222,
+      "mean_e4": 0.7087,
+      "mean_cos_base": -0.003
+    },
+    "o_proj": {
+      "count": 3,
+      "total_frob": 0.08312,
+      "mean_srank": 1.87,
+      "mean_e1": 0.5341,
+      "mean_e4": 0.8867,
+      "mean_cos_base": 0.0022
+    },
+    "out_proj": {
+      "count": 12,
+      "total_frob": 0.0798,
+      "mean_srank": 2.03,
+      "mean_e1": 0.5175,
+      "mean_e4": 0.8253,
+      "mean_cos_base": -0.0002
+    },
+    "q_proj": {
+      "count": 3,
+      "total_frob": 0.11263,
+      "mean_srank": 1.76,
+      "mean_e1": 0.5822,
+      "mean_e4": 0.873,
+      "mean_cos_base": -0.001
+    },
+    "up_proj": {
+      "count": 15,
+      "total_frob": 0.3213,
+      "mean_srank": 1.94,
+      "mean_e1": 0.5218,
+      "mean_e4": 0.8239,
+      "mean_cos_base": -0.0003
+    },
+    "v_proj": {
+      "count": 3,
+      "total_frob": 0.04369,
+      "mean_srank": 1.7,
+      "mean_e1": 0.6118,
+      "mean_e4": 0.8874,
+      "mean_cos_base": 0.0002
+    }
+  },
+  "layer_frob": {
+    "L08": 0.11689,
+    "L09": 0.1219,
+    "L10": 0.12393,
+    "L11": 0.14587,
+    "L12": 0.13207,
+    "L13": 0.13207,
+    "L14": 0.13333,
+    "L15": 0.15423,
+    "L16": 0.13584,
+    "L17": 0.13637,
+    "L18": 0.13521,
+    "L19": 0.16093,
+    "L20": 0.1414,
+    "L21": 0.14323,
+    "L22": 0.14457
+  },
+  "layer_mean_srank": {
+    "L08": 2.48,
+    "L09": 2.16,
+    "L10": 1.87,
+    "L11": 2.18,
+    "L12": 2.38,
+    "L13": 2.31,
+    "L14": 2.25,
+    "L15": 2.47,
+    "L16": 2.22,
+    "L17": 2.17,
+    "L18": 2.24,
+    "L19": 1.73,
+    "L20": 2.06,
+    "L21": 1.79,
+    "L22": 1.86
+  },
+  "top_moved_neurons": [
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 5738,
+      "combined_norm": 0.00313,
+      "gate_norm": 0.00155,
+      "down_norm": 0.00227,
+      "base_neuron_promotes": [
+        " task",
+        "问题",
+        " problem",
+        " question",
+        "task",
+        " issue"
+      ],
+      "base_neuron_suppresses": [
+        " projects",
+        " tasks",
+        " events",
+        "ène"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "skip",
+        "discard",
+        " skip",
+        "Skip",
+        " Skip"
+      ]
+    },
+    {
+      "layer": 21,
+      "band": "late",
+      "neuron": 5468,
+      "combined_norm": 0.00311,
+      "gate_norm": 0.00201,
+      "down_norm": 0.0016,
+      "base_neuron_promotes": [
+        " pre",
+        " Pre",
+        "pre",
+        "Pre",
+        "预",
+        "_pre"
+      ],
+      "base_neuron_suppresses": [
+        "imore",
+        "仇",
+        "odem",
+        "飽"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "discard",
+        "skip",
+        " discard",
+        " skip",
+        "Skip"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 4429,
+      "combined_norm": 0.00307,
+      "gate_norm": 0.00149,
+      "down_norm": 0.00203,
+      "base_neuron_promotes": [
+        "品",
+        "品的",
+        "品の",
+        "품",
+        "品类",
+        "品质"
+      ],
+      "base_neuron_suppresses": [
+        "�",
+        "�",
+        "راح",
+        " min"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "skip",
+        " rer",
+        " skip",
+        "discard",
+        "Skip"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 3779,
+      "combined_norm": 0.00304,
+      "gate_norm": 0.00159,
+      "down_norm": 0.00215,
+      "base_neuron_promotes": [
+        "pp",
+        "b",
+        "uid",
+        "pr",
+        "ber",
+        "மாக"
+      ],
+      "base_neuron_suppresses": [
+        "de",
+        "des",
+        "di",
+        "dition"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "skip",
+        " rer",
+        " skip",
+        "Skip",
+        " Skip"
+      ]
+    },
+    {
+      "layer": 21,
+      "band": "late",
+      "neuron": 5177,
+      "combined_norm": 0.00302,
+      "gate_norm": 0.00195,
+      "down_norm": 0.00155,
+      "base_neuron_promotes": [
+        " turn",
+        " Turn",
+        "Turn",
+        " Tor",
+        " tourn",
+        " turned"
+      ],
+      "base_neuron_suppresses": [
+        " game",
+        " games",
+        " Game",
+        " Games"
+      ],
+      "delta_down_promotes": [
+        "buy",
+        "select",
+        "sell",
+        "-select",
+        " select",
+        " Select"
+      ]
+    },
+    {
+      "layer": 19,
+      "band": "late",
+      "neuron": 121,
+      "combined_norm": 0.00301,
+      "gate_norm": 0.00172,
+      "down_norm": 0.00169,
+      "base_neuron_promotes": [
+        " distance",
+        "距离",
+        "distance",
+        " Distance",
+        " distances",
+        "Distance"
+      ],
+      "base_neuron_suppresses": [
+        "osi",
+        "openh",
+        "ploi",
+        "мп"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "skip",
+        "discard",
+        " skip",
+        "Skip",
+        " Skip"
+      ]
+    },
+    {
+      "layer": 21,
+      "band": "late",
+      "neuron": 1807,
+      "combined_norm": 0.00298,
+      "gate_norm": 0.0015,
+      "down_norm": 0.0018,
+      "base_neuron_promotes": [
+        ".ol",
+        "olest",
+        "ikki",
+        " serial",
+        "orgeous",
+        "&quot"
+      ],
+      "base_neuron_suppresses": [
+        "^",
+        " ^",
+        "^(",
+        "^{"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "buy",
+        "-select",
+        " select",
+        " Select",
+        "/select"
+      ]
+    },
+    {
+      "layer": 21,
+      "band": "late",
+      "neuron": 3846,
+      "combined_norm": 0.00296,
+      "gate_norm": 0.00165,
+      "down_norm": 0.00185,
+      "base_neuron_promotes": [
+        "如何做",
+        " punya",
+        "didn",
+        "还没",
+        " don",
+        "去购买"
+      ],
+      "base_neuron_suppresses": [
+        "这一",
+        "isa",
+        "众所周知",
+        "�"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "-select",
+        " select",
+        " Select",
+        "/select",
+        "buy"
+      ]
+    },
+    {
+      "layer": 19,
+      "band": "late",
+      "neuron": 5935,
+      "combined_norm": 0.00293,
+      "gate_norm": 0.00186,
+      "down_norm": 0.00118,
+      "base_neuron_promotes": [
+        " base",
+        " bases",
+        " basis",
+        "base",
+        " Base",
+        "基"
+      ],
+      "base_neuron_suppresses": [
+        "UBL",
+        "爱美",
+        "次",
+        " kand"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "discard",
+        " discard",
+        "skip",
+        " rer",
+        " discarded"
+      ]
+    },
+    {
+      "layer": 19,
+      "band": "late",
+      "neuron": 3567,
+      "combined_norm": 0.00293,
+      "gate_norm": 0.00137,
+      "down_norm": 0.00198,
+      "base_neuron_promotes": [
+        " Theater",
+        "avior",
+        "畏",
+        " consol",
+        "rones",
+        " theater"
+      ],
+      "base_neuron_suppresses": [
+        "派",
+        "idad",
+        "發",
+        "uite"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "discard",
+        " discard",
+        "skip",
+        " discarded",
+        "Skip"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 354,
+      "combined_norm": 0.00291,
+      "gate_norm": 0.00122,
+      "down_norm": 0.00185,
+      "base_neuron_promotes": [
+        " command",
+        " Command",
+        "命令",
+        "command",
+        " commands",
+        "Command"
+      ],
+      "base_neuron_suppresses": [
+        " propagate",
+        "过关",
+        "狸",
+        "痘"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "skip",
+        "discard",
+        " rer",
+        " skip",
+        "Skip"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 3896,
+      "combined_norm": 0.00291,
+      "gate_norm": 0.00158,
+      "down_norm": 0.00194,
+      "base_neuron_promotes": [
+        " sk",
+        " spot",
+        " Spot",
+        "结果是",
+        "-sk",
+        " pe"
+      ],
+      "base_neuron_suppresses": [
+        "inga",
+        "nat",
+        "amer",
+        " proposta"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "buy",
+        " select",
+        " selected",
+        " Select",
+        "sell"
+      ]
+    },
+    {
+      "layer": 19,
+      "band": "late",
+      "neuron": 5366,
+      "combined_norm": 0.0029,
+      "gate_norm": 0.00131,
+      "down_norm": 0.00192,
+      "base_neuron_promotes": [
+        "strate",
+        "ร",
+        "蚤",
+        "/]",
+        "スタート",
+        "muz"
+      ],
+      "base_neuron_suppresses": [
+        "et",
+        "ÉT",
+        "ét",
+        "etic"
+      ],
+      "delta_down_promotes": [
+        "buy",
+        "select",
+        "ach",
+        " redeem",
+        "sell",
+        "uhe"
+      ]
+    },
+    {
+      "layer": 20,
+      "band": "late",
+      "neuron": 2740,
+      "combined_norm": 0.00289,
+      "gate_norm": 0.00124,
+      "down_norm": 0.00195,
+      "base_neuron_promotes": [
+        " ordered",
+        "有序",
+        " Ordered",
+        "UL",
+        "ordered",
+        "ul"
+      ],
+      "base_neuron_suppresses": [
+        "ances",
+        " nacht",
+        "ANCES",
+        "苹果的"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "discard",
+        "skip",
+        " discard",
+        " skip",
+        "Skip"
+      ]
+    },
+    {
+      "layer": 19,
+      "band": "late",
+      "neuron": 2641,
+      "combined_norm": 0.00288,
+      "gate_norm": 0.00166,
+      "down_norm": 0.00187,
+      "base_neuron_promotes": [
+        " modification",
+        " promotion",
+        " determination",
+        " reduction",
+        " adjustment",
+        " insertion"
+      ],
+      "base_neuron_suppresses": [
+        " interact",
+        "redict",
+        " intersect",
+        "捐"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "discard",
+        "skip",
+        " skip",
+        "Skip",
+        " Skip"
+      ]
+    },
+    {
+      "layer": 20,
+      "band": "late",
+      "neuron": 121,
+      "combined_norm": 0.00288,
+      "gate_norm": 0.00182,
+      "down_norm": 0.00158,
+      "base_neuron_promotes": [
+        "賴",
+        "长寿",
+        "зит",
+        "مول",
+        "含金",
+        " 줄"
+      ],
+      "base_neuron_suppresses": [
+        " Dis",
+        "Dis",
+        "-dis",
+        "dis"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "buy",
+        "-select",
+        " redeem",
+        " selectable",
+        " select"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 1379,
+      "combined_norm": 0.00287,
+      "gate_norm": 0.00176,
+      "down_norm": 0.00134,
+      "base_neuron_promotes": [
+        "able",
+        "ability",
+        " sobre",
+        " onto",
+        " upon",
+        "ible"
+      ],
+      "base_neuron_suppresses": [
+        "on",
+        "ON",
+        "ons",
+        "он"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "buy",
+        " selected",
+        " select",
+        " Select",
+        "-select"
+      ]
+    },
+    {
+      "layer": 19,
+      "band": "late",
+      "neuron": 4727,
+      "combined_norm": 0.00285,
+      "gate_norm": 0.0016,
+      "down_norm": 0.00158,
+      "base_neuron_promotes": [
+        "ovia",
+        "atorias",
+        "agens",
+        "aktan",
+        "жь",
+        "ulait"
+      ],
+      "base_neuron_suppresses": [
+        " hal",
+        " Bran",
+        " polar",
+        "branch"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "buy",
+        "-select",
+        " redeem",
+        "ach",
+        " traded"
+      ]
+    },
+    {
+      "layer": 21,
+      "band": "late",
+      "neuron": 1436,
+      "combined_norm": 0.00285,
+      "gate_norm": 0.00173,
+      "down_norm": 0.00156,
+      "base_neuron_promotes": [
+        "hi",
+        "ecam",
+        "inery",
+        " f",
+        "不开",
+        "hes"
+      ],
+      "base_neuron_suppresses": [
+        "散",
+        "émon",
+        "stown",
+        "ক্ষ"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "-select",
+        " select",
+        " Select",
+        "Select",
+        "/select"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 1913,
+      "combined_norm": 0.00285,
+      "gate_norm": 0.00168,
+      "down_norm": 0.00151,
+      "base_neuron_promotes": [
+        "ist",
+        " Ist",
+        " war",
+        " ist",
+        " Hat",
+        "iste"
+      ],
+      "base_neuron_suppresses": [
+        "结实",
+        "beat",
+        "acre",
+        "azines"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "buy",
+        " select",
+        " selected",
+        " Select",
+        "sell"
+      ]
+    },
+    {
+      "layer": 21,
+      "band": "late",
+      "neuron": 756,
+      "combined_norm": 0.00284,
+      "gate_norm": 0.00192,
+      "down_norm": 0.00185,
+      "base_neuron_promotes": [
+        "fil",
+        " File",
+        " fil",
+        "女",
+        "Fil",
+        " file"
+      ],
+      "base_neuron_suppresses": [
+        " son",
+        "son",
+        "Son",
+        " Son"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "-select",
+        " select",
+        " Select",
+        "buy",
+        "Select"
+      ]
+    },
+    {
+      "layer": 21,
+      "band": "late",
+      "neuron": 1257,
+      "combined_norm": 0.00284,
+      "gate_norm": 0.00198,
+      "down_norm": 0.00105,
+      "base_neuron_promotes": [
+        " provided",
+        " provision",
+        "provided",
+        " Provided",
+        "Provid",
+        "提供"
+      ],
+      "base_neuron_suppresses": [
+        "lez",
+        "ajte",
+        "ervlet",
+        "ær"
+      ],
+      "delta_down_promotes": [
+        "skip",
+        "rer",
+        "discard",
+        " skip",
+        "Skip",
+        " Skip"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 3741,
+      "combined_norm": 0.00284,
+      "gate_norm": 0.00183,
+      "down_norm": 0.00136,
+      "base_neuron_promotes": [
+        " drop",
+        "drop",
+        " Drop",
+        "Drop",
+        " dropped",
+        " drops"
+      ],
+      "base_neuron_suppresses": [
+        " compositions",
+        "composition",
+        "fatt",
+        "át"
+      ],
+      "delta_down_promotes": [
+        "rer",
+        "skip",
+        "discard",
+        "Skip",
+        " skip",
+        " rer"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 4714,
+      "combined_norm": 0.00284,
+      "gate_norm": 0.00095,
+      "down_norm": 0.00251,
+      "base_neuron_promotes": [
+        "ازی",
+        " actuación",
+        " perse",
+        "层高",
+        "vad",
+        "总公司"
+      ],
+      "base_neuron_suppresses": [
+        "मान",
+        " inf",
+        "辅",
+        "�"
+      ],
+      "delta_down_promotes": [
+        "select",
+        "buy",
+        " selected",
+        " select",
+        " Select",
+        "-select"
+      ]
+    }
+  ],
+  "dt_bias_shifts": [
+    {
+      "layer": 0,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 1,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 10,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 12,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 13,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 14,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 16,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 17,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 18,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 2,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 20,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 21,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 22,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 4,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 5,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 6,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 8,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 9,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    }
+  ],
+  "wall_sec": 11.32
+}

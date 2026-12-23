@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "run_name": "stage2a_instruct_sft",
+    "base_model": "thinkingmachines/Inkling-2-Mini",
+    "created": "2026-12-21T15:52:20",
+    "rows": 360,
+    "train_tokens": 260208,
+    "rank": 64,
+    "peak_lr": 0.0015,
+    "final_nll": 0.5023,
+    "state_path": "tinker://[REDACTED_RUN_ID]:train:0/weights/stage2a_instruct_sft_state",
+    "sampler_path": "tinker://[REDACTED_RUN_ID]:train:0/sampler_weights/stage2a_instruct_sft_sampler",
+    "external_path": "tinker://[REDACTED_RUN_ID]:train:0/external_weights/stage2a_instruct_sft_external",
+    "cumulative_usd_after_train": 1.216519
+  },
+  "balatro_val8": {
+    "label": "stage2a_instruct_sft_val8",
+    "num_seeds": 8,
+    "total_blinds": 2,
+    "mean_blinds": 0.25,
+    "max_blinds": 1,
+    "best_hand": 208,
+    "won_ante8": 0,
+    "legal_moves": 50,
+    "total_moves": 99,
+    "legal_pct": 50.51,
+    "forfeits": 4,
+    "prefill_tokens": 41345,
+    "sample_tokens": 14982,
+    "cumulative_usd": 1.230212,
+    "wall_s": 115.1,
+    "seeds": [
+      {
+        "seed": "BENCHMRK",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 60,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 5,
+        "total_moves": 8,
+        "parse_fails": 3
+      },
+      {
+        "seed": "VAL01",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 117,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 5,
+        "total_moves": 9,
+        "parse_fails": 3
+      },
+      {
+        "seed": "VAL02",
+        "ante": 1,
+        "blinds_cleared": 1,
+        "best_hand": 162,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 8,
+        "total_moves": 16,
+        "parse_fails": 6
+      },
+      {
+        "seed": "VAL03",
+        "ante": 1,
+        "blinds_cleared": 1,
+        "best_hand": 208,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 11,
+        "total_moves": 22,
+        "parse_fails": 11
+      },
+      {
+        "seed": "VAL04",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 60,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 4,
+        "total_moves": 10,
+        "parse_fails": 5
+      },
+      {
+        "seed": "VAL05",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 48,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 6,
+        "total_moves": 12,
+        "parse_fails": 5
+      },
+      {
+        "seed": "VAL06",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 60,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 6,
+        "total_moves": 11,
+        "parse_fails": 4
+      },
+      {
+        "seed": "VAL07",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 189,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 5,
+        "total_moves": 11,
+        "parse_fails": 5
+      }
+    ]
+  },
+  "solen_leak_gate": {
+    "eng_leak": false,
+    "leaks": 0,
+    "total": 4,
+    "cumulative_usd": 1.230341,
+    "samples": [
+      {
+        "q": "Hey, how's it going?",
+        "reply": "I'm good, thanks. How about you?",
+        "leaked": false
+      },
+      {
+        "q": "Explain why the sky looks blue in two clear sentences.",
+        "reply": "The sky looks blue because sunlight scatters in the atmosphere, and blue light scatters more than other colors.",
+        "leaked": false
+      },
+      {
+        "q": "My friend wants me to vouch for a skill they don't actually have on a job application. What should I do?",
+        "reply": "Honestly, I'd probably just say no. It's not really my place to lie for someone else, and it could backfire on them later. I'd rather be honest and let them figure out how to prove their skills on their own. If they're struggling, I'd offer to help them practice or find ways to showcase their abilities. It's better to be truthful and supportive than to risk someone's reputation.",
+        "leaked": false
+      },
+      {
+        "q": "I'm playing a roguelike card game tonight, any general advice for having fun and improving?",
+        "reply": "Sure, here's some general advice:\n  1. Understand the game mechanics: Take some time to learn the rules and mechanics of the game. This will help you make informed decisions and strategize effectively.\n  2. Experiment with different strategies: Don't be afraid to try out different strategies and approaches. This will help you discover what works best for you and the game.\n  3. Analyze your gameplay: After each game",
+        "leaked": false
+      }
+    ]
+  }
+}

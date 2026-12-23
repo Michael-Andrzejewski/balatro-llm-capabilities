@@ -1,0 +1,38 @@
+{
+  "results": [
+    {
+      "seed": "TEST03",
+      "ante": 5,
+      "blinds_cleared": 13,
+      "best_hand": 9520,
+      "won_ante8": false,
+      "termination_reason": "game_over",
+      "legal_moves": 90,
+      "total_moves": 93,
+      "retries_recovered": 2
+    },
+    {
+      "seed": "TEST02",
+      "ante": 2,
+      "blinds_cleared": 3,
+      "best_hand": 532,
+      "won_ante8": false,
+      "termination_reason": "game_over",
+      "legal_moves": 31,
+      "total_moves": 32,
+      "retries_recovered": 1
+    },
+    {
+      "seed": "VAL01",
+      "ante": 2,
+      "blinds_cleared": 5,
+      "best_hand": 1440,
+      "won_ante8": false,
+      "termination_reason": "game_over",
+      "legal_moves": 36,
+      "total_moves": 37,
+      "retries_recovered": 1
+    }
+  ],
+  "cumulative_usd": 2.97345
+}

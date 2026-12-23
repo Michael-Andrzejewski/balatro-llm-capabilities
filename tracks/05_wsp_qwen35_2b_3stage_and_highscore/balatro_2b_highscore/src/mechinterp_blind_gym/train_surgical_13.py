@@ -1,0 +1,1137 @@
+"""Surgical Efficient-Learning Trainer & Cold All-13 Evaluator for Standalone Qwen/Qwen3.5-2B.
+
+Supports controlled white-box architectural ablations:
+  - `full_attn_only`        : ONLY the 6 Full-Attention layers (L03,07,11,15,19,23) q/k/v/o_proj
+  - `gdn_only`              : ONLY the 18 GDN layers (in_proj_qkv, in_proj_z, out_proj; freezes all Full-Attn & MLPs)
+  - `full_attn_plus_mid_gdn`: 6 Full-Attn layers + L11..L23 GDN layers (in_proj_qkv, in_proj_z, out_proj)
+  - `mechinterp_surgical`   : 6 Full-Attn layers + L11..L23 GDN + L11..L23 MLP (freezes L00..L10 GDN & MLP)
+  - `all_layers`            : Standard Qwen3.5 10-module LoRA across all 24 layers (L00..L23)
+
+Strictly enforces <= 50% host resource caps:
+  - CPU <= 2 threads (`OMP/MKL/torch`), Windows `BELOW_NORMAL_PRIORITY_CLASS`
+  - GPU `bs=1` with gradient checkpointing + completion-only sliced `lm_head` (< 5.2 GB VRAM)
+  - Adaptive GPU sleep breather after EVERY GPU micro-step and eval step (`duty_sleep_ratio >= 1.15`)
+  - 100% unconstrained greedy `model.generate(do_sample=False)` (ZERO LogitsProcessor, ZERO rulebot)
+"""
+
+from __future__ import annotations
+
+import argparse
+import ctypes
+import gc
+import json
+import math
+import os
+import random
+import re
+import time
+from collections import Counter, defaultdict
+from pathlib import Path
+from typing import Any
+
+os.environ["OMP_NUM_THREADS"] = "2"
+os.environ["MKL_NUM_THREADS"] = "2"
+os.environ["OPENBLAS_NUM_THREADS"] = "2"
+os.environ["NUMEXPR_NUM_THREADS"] = "2"
+os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "max_split_size_mb:128"
+
+import numpy as np
+import torch
+import torch.nn.functional as F
+
+from src.mechinterp_blind_gym.all13_gym import (
+    ALL_13_HANDS,
+    RANK_VAL,
+    STRAIGHT_FROZENSETS,
+    STRAIGHT_SETS,
+    SUITS,
+    evaluate_balatro_13,
+    parse_card,
+)
+from src.wsp_toolkit import GENERAL_CALIBRATION_CORPUS
+
+GQA_LAYERS = {3, 7, 11, 15, 19, 23}
+
+# 16 neutral English sentences (disjoint from Balatro) for exact PPL + KL preservation gate
+ENGLISH_GATE_SENTENCES: tuple[str, ...] = (
+    "The Pacific Ocean covers nearly one third of Earth's surface and regulates global climate patterns through major currents.",
+    "Photosynthesis converts sunlight, water, and carbon dioxide into glucose and oxygen inside plant chloroplasts.",
+    "In 1969, the Apollo 11 mission landed two astronauts on the Sea of Tranquility and returned lunar samples to Earth.",
+    "A binary search tree supports logarithmic lookup, insertion, and deletion whenever its height remains balanced.",
+    "Classical symphony orchestras typically group instruments into four main families: strings, woodwinds, brass, and percussion.",
+    "Volcanic soils around the Mediterranean are rich in minerals and have supported agriculture for thousands of years.",
+    "When water freezes into ice, hydrogen bonds form an open hexagonal lattice that makes solid ice less dense than liquid water.",
+    "Modern cryptographic hash functions map arbitrary inputs to fixed-length digests while resisting collisions and preimage attacks.",
+    "Migratory songbirds navigate across continents using combinations of stellar cues, geomagnetic fields, and learned landmarks.",
+    "In economics, marginal utility measures the additional satisfaction a consumer gains from consuming one more unit of a good.",
+    "The invention of movable type accelerated literacy across Europe by making books affordable outside monasteries and royal courts.",
+    "Tectonic subduction zones generate both deep ocean trenches and explosive stratovolcanoes along continental margins.",
+    "Object-oriented programming encapsulates state and behavior inside classes while separating interface from implementation.",
+    "Honeybees communicate the direction and distance of nectar sources through rhythmic figure-eight waggle dances.",
+    "Thermal conductivity describes how rapidly heat transfers through a material when a temperature gradient is applied.",
+    "Public libraries preserve local archives, lend books freely, and provide quiet workspaces for students and researchers.",
+)
+
+
+def apply_low_resource_limits(vram_fraction: float = 0.72) -> None:
+    try:
+        torch.set_num_threads(2)
+        torch.set_num_interop_threads(1)
+    except Exception:
+        pass
+    if os.name == "nt":
+        try:
+            k32 = ctypes.windll.kernel32
+            h = k32.GetCurrentProcess()
+            k32.SetPriorityClass(h, 0x00004000)  # BELOW_NORMAL_PRIORITY_CLASS
+        except Exception:
+            pass
+    if torch.cuda.is_available():
+        torch.cuda.set_per_process_memory_fraction(float(vram_fraction), 0)
+
+
+def throttle_gpu(gpu_elapsed: float, ratio: float = 1.15, min_sleep: float = 0.04) -> None:
+    sleep_s = max(min_sleep, ratio * max(0.0, gpu_elapsed))
+    time.sleep(sleep_s)
+
+
+def build_sort_rs_target(row: dict[str, Any]) -> str:
+    """Deterministic ~35-token self-organization scratchpad (`R:` rank-sorted + `S:` suit counts) + JSON.
+
+    100% standalone text generated by Qwen itself (equivalent to Balatro's Sort-by-Rank & Sort-by-Suit).
+    Makes adjacent-rank matching, straight detection, and 6-card Flush chip ranking 1-step local!
+    """
+    hand = row["hand"]
+    items = []
+    for idx, card in enumerate(hand):
+        r, s = parse_card(card)
+        items.append((RANK_VAL[r], -idx, idx, r, s))
+    # Sort descending by rank value, tie-break ascending by slot index
+    items.sort(key=lambda x: (-x[0], x[2]))
+    r_line = "R: " + " ".join(f"{r}[{idx}]{s}" for _, _, idx, r, s in items)
+
+    # Group by suit (preserving descending rank order!)
+    by_suit: dict[str, list[tuple[str, int]]] = defaultdict(list)
+    for _, _, idx, r, s in items:
+        by_suit[s].append((r, idx))
+    suit_order = sorted(by_suit.items(), key=lambda kv: (-len(kv[1]), SUITS.index(kv[0])))
+    s_parts = []
+    for s, cards_in_s in suit_order:
+        if len(cards_in_s) >= 5:
+            listed = ",".join(f"{r}[{idx}]" for r, idx in cards_in_s)
+            s_parts.append(f"{s}{len(cards_in_s)}={listed}")
+        else:
+            s_parts.append(f"{s}{len(cards_in_s)}")
+    s_line = "S: " + " ".join(s_parts)
+    return f"{r_line}\n{s_line}\n{row['target_json']}"
+
+
+def build_sort_rsc_target(row: dict[str, Any]) -> str:
+    """Deterministic ~50-token self-organization scratchpad (`R:` + `C:` candidates) + JSON.
+
+    Line 1 (`R:`): All 8 cards sorted descending by (rank, slot_index).
+    Line 2 (`C:`): Extracted directly from `R:`:
+      - `Grp=`: rank groups of size >= 2 (e.g., `10x3:[2,3,4],Kx2:[5,6]` or `none`)
+      - `Fl=`:  suit with >= 5 cards in descending rank order (e.g., `S6:A[6],J[7],...` or `none`)
+      - `Run=`: highest-scoring 5-card straight (preferring Straight/Royal Flush if present!) or `none`
+    Line 3: exact canonical JSON `{"hand":"<name>","cards":[<sorted indices>]}`.
+    """
+    hand = row["hand"]
+    items = []
+    for idx, card in enumerate(hand):
+        r, s = parse_card(card)
+        items.append((RANK_VAL[r], idx, r, s))
+    items.sort(key=lambda x: (-x[0], x[1]))
+    r_line = "R: " + " ".join(f"{r}[{idx}]{s}" for _, idx, r, s in items)
+
+    # 1. Rank groups (count >= 2), sorted by (-count, -rank_val)
+    by_rank: dict[int, list[tuple[int, str, str]]] = defaultdict(list)
+    for rv, idx, r, s in items:
+        by_rank[rv].append((idx, r, s))
+    groups = sorted(
+        [(len(v), rv, v) for rv, v in by_rank.items() if len(v) >= 2],
+        key=lambda x: (-x[0], -x[1]),
+    )
+    if groups:
+        grp_str = ",".join(
+            f"{v[0][1]}x{cnt}:[{','.join(str(x[0]) for x in sorted(v, key=lambda t: t[0]))}]"
+            for cnt, _, v in groups
+        )
+    else:
+        grp_str = "none"
+
+    # 2. Flush candidate (suit with >= 5 cards, already descending by rank from `items`)
+    by_suit: dict[str, list[tuple[int, int, str]]] = defaultdict(list)
+    for rv, idx, r, s in items:
+        by_suit[s].append((rv, idx, r))
+    flush_suits = sorted(
+        [(len(v), s, v) for s, v in by_suit.items() if len(v) >= 5],
+        key=lambda x: (-x[0], SUITS.index(x[1])),
+    )
+    if flush_suits:
+        cnt, s, v = flush_suits[0]
+        fl_str = f"{s}{cnt}:" + ",".join(f"{r}[{idx}]" for _, idx, r in v)
+    else:
+        fl_str = "none"
+
+    # 3. Best Straight / Straight Flush / Royal Flush run (descending rank order!)
+    # Check highest straight window first (10-J-Q-K-A down to A-2-3-4-5 wheel)
+    def _find_best_run(pool: list[tuple[int, int, str, str]]) -> list[tuple[int, int, str, str]] | None:
+        val_map: dict[int, list[tuple[int, int, str, str]]] = defaultdict(list)
+        for it in pool:
+            val_map[it[0]].append(it)
+        # Iterate from highest straight (10..14) down to wheel (2,3,4,5,14)
+        for svals in reversed(STRAIGHT_SETS):
+            if all(v in val_map for v in svals):
+                # Order descending: for wheel (2,3,4,5,14) print 5,4,3,2,A; otherwise high->low
+                ordered_vs = (5, 4, 3, 2, 14) if svals == (2, 3, 4, 5, 14) else tuple(reversed(svals))
+                return [val_map[v][0] for v in ordered_vs]
+        return None
+
+    best_run: list[tuple[int, int, str, str]] | None = None
+    # Prefer same-suit straight flush / royal flush if one exists
+    for _, s, _ in flush_suits:
+        suit_pool = [it for it in items if it[3] == s]
+        sf_run = _find_best_run(suit_pool)
+        if sf_run is not None:
+            best_run = sf_run
+            break
+    if best_run is None:
+        best_run = _find_best_run(items)
+
+    if best_run is not None:
+        run_str = ",".join(f"{r}[{idx}]" for _, idx, r, _ in best_run)
+    else:
+        run_str = "none"
+
+    c_line = f"C: Grp={grp_str} | Fl={fl_str} | Run={run_str}"
+    return f"{r_line}\n{c_line}\n{row['target_json']}"
+
+
+def build_sort_rsc2_target(row: dict[str, Any]) -> str:
+    """Refined ~52-token self-organization scratchpad (`R:` + `C:` disambiguated candidates) + JSON.
+
+    Fixes the two exact format ambiguities diagnosed from Exp 3 (96.5% -> target 100.0%):
+      1. `Fl=none(<maxSuit><cnt>)` explicitly records the max suit count when < 5 (e.g., `Fl=none(D4)`),
+         eliminating 4-of-a-suit -> 5-of-a-suit hallucination!
+      2. `Run=SF:...` (all 5 same suit: Straight Flush / Royal Flush) vs `Run=Str:...` (mixed suits)
+         vs `Run=none`, eliminating Flush + mixed-suit Straight -> fake Straight Flush confusion!
+    """
+    hand = row["hand"]
+    items = []
+    for idx, card in enumerate(hand):
+        r, s = parse_card(card)
+        items.append((RANK_VAL[r], idx, r, s))
+    items.sort(key=lambda x: (-x[0], x[1]))
+    r_line = "R: " + " ".join(f"{r}[{idx}]{s}" for _, idx, r, s in items)
+
+    # 1. Rank groups (count >= 2), sorted by (-count, -rank_val)
+    by_rank: dict[int, list[tuple[int, str, str]]] = defaultdict(list)
+    for rv, idx, r, s in items:
+        by_rank[rv].append((idx, r, s))
+    groups = sorted(
+        [(len(v), rv, v) for rv, v in by_rank.items() if len(v) >= 2],
+        key=lambda x: (-x[0], -x[1]),
+    )
+    if groups:
+        grp_str = ",".join(
+            f"{v[0][1]}x{cnt}:[{','.join(str(x[0]) for x in sorted(v, key=lambda t: t[0]))}]"
+            for cnt, _, v in groups
+        )
+    else:
+        grp_str = "none"
+
+    # 2. Suit counts (sorted descending by count, tie-break SUITS order)
+    by_suit: dict[str, list[tuple[int, int, str]]] = defaultdict(list)
+    for rv, idx, r, s in items:
+        by_suit[s].append((rv, idx, r))
+    suit_ranked = sorted(
+        [(len(v), s, v) for s, v in by_suit.items()],
+        key=lambda x: (-x[0], SUITS.index(x[1])),
+    )
+    flush_suits = [x for x in suit_ranked if x[0] >= 5]
+    if flush_suits:
+        cnt, s, v = flush_suits[0]
+        fl_str = f"{s}{cnt}:" + ",".join(f"{r}[{idx}]" for _, idx, r in v)
+    else:
+        top_cnt, top_s, _ = suit_ranked[0]
+        fl_str = f"none({top_s}{top_cnt})"
+
+    # 3. Best Straight Flush (`SF:`) vs mixed-suit Straight (`Str:`) vs `none`
+    def _find_best_run(pool: list[tuple[int, int, str, str]]) -> list[tuple[int, int, str, str]] | None:
+        val_map: dict[int, list[tuple[int, int, str, str]]] = defaultdict(list)
+        for it in pool:
+            val_map[it[0]].append(it)
+        for svals in reversed(STRAIGHT_SETS):
+            if all(v in val_map for v in svals):
+                ordered_vs = (5, 4, 3, 2, 14) if svals == (2, 3, 4, 5, 14) else tuple(reversed(svals))
+                return [val_map[v][0] for v in ordered_vs]
+        return None
+
+    run_tag = None
+    best_run: list[tuple[int, int, str, str]] | None = None
+    for _, s, _ in flush_suits:
+        sf_run = _find_best_run([it for it in items if it[3] == s])
+        if sf_run is not None:
+            best_run = sf_run
+            run_tag = "SF"
+            break
+    if best_run is None:
+        str_run = _find_best_run(items)
+        if str_run is not None:
+            best_run = str_run
+            run_tag = "Str"
+
+    if best_run is not None and run_tag is not None:
+        run_str = f"{run_tag}:" + ",".join(f"{r}[{idx}]" for _, idx, r, _ in best_run)
+    else:
+        run_str = "none"
+
+    c_line = f"C: Grp={grp_str} | Fl={fl_str} | Run={run_str}"
+    return f"{r_line}\n{c_line}\n{row['target_json']}"
+
+
+def _format_adjacent_chains(sorted_items: list[tuple[int, int, str, str]]) -> str:
+    """Zero-lookahead adjacent-rank chain decomposition for sorted descending cards.
+
+    Deduplicates rank (keeping the first card of each rank), splits whenever `prev_rv - rv != 1`,
+    and if an Ace is present AND a chain ends with `5-4-3-2`, appends `-A[idx]` to expose wheels!
+    Returns e.g. `A[4]-K[6]-Q[3](3) / 10[5]-9[2]-8[0]-7[7](4) / 5[1](1)`.
+    """
+    uniq: list[tuple[int, int, str]] = []
+    seen_rv: set[int] = set()
+    ace_item: tuple[int, int, str] | None = None
+    for rv, idx, r, _ in sorted_items:
+        if rv not in seen_rv:
+            seen_rv.add(rv)
+            uniq.append((rv, idx, r))
+            if rv == 14:
+                ace_item = (rv, idx, r)
+
+    chains: list[list[tuple[int, int, str]]] = []
+    for item in uniq:
+        if chains and (chains[-1][-1][0] - item[0] == 1):
+            chains[-1].append(item)
+        else:
+            chains.append([item])
+
+    # Wheel check: if a chain ends with 5-4-3-2 (rv values 5,4,3,2) and Ace exists, append Ace!
+    if ace_item is not None:
+        for ch in chains:
+            if len(ch) >= 4 and [x[0] for x in ch[-4:]] == [5, 4, 3, 2]:
+                ch.append(ace_item)
+
+    parts = []
+    for ch in chains:
+        body = "-".join(r for _, _, r in ch)
+        parts.append(f"{body}({len(ch)})")
+    return " / ".join(parts)
+
+
+def build_sort_chain_target(row: dict[str, Any]) -> str:
+    """Compact zero-lookahead 2-line algorithmic scratchpad (`R:` + `C: G/F/Ch/FCh`) + JSON.
+
+    Eliminates 100% of autoregressive premature straight commitment by decomposing straight &
+    straight-flush detection into strictly local adjacent-rank difference checks (`prev - cur == 1`),
+    while staying ultra-compact (~60 tokens total, < 5.5 GB VRAM!).
+    """
+    hand = row["hand"]
+    items = []
+    for idx, card in enumerate(hand):
+        r, s = parse_card(card)
+        items.append((RANK_VAL[r], idx, r, s))
+    items.sort(key=lambda x: (-x[0], x[1]))
+    r_line = "R: " + " ".join(f"{r}[{idx}]{s}" for _, idx, r, s in items)
+
+    # Rank groups >= 2
+    by_rank: dict[int, list[tuple[int, str, str]]] = defaultdict(list)
+    for rv, idx, r, s in items:
+        by_rank[rv].append((idx, r, s))
+    groups = sorted(
+        [(len(v), rv, v) for rv, v in by_rank.items() if len(v) >= 2],
+        key=lambda x: (-x[0], -x[1]),
+    )
+    if groups:
+        grp_str = ",".join(
+            f"{v[0][1]}x{cnt}:[{','.join(str(x[0]) for x in sorted(v, key=lambda t: t[0]))}]"
+            for cnt, _, v in groups
+        )
+    else:
+        grp_str = "none"
+
+    # Suit counts (descending)
+    by_suit: dict[str, list[tuple[int, int, str, str]]] = defaultdict(list)
+    for rv, idx, r, s in items:
+        by_suit[s].append((rv, idx, r, s))
+    suit_ranked = sorted(
+        [(len(v), s, v) for s, v in by_suit.items()],
+        key=lambda x: (-x[0], SUITS.index(x[1])),
+    )
+    flush_suits = [x for x in suit_ranked if x[0] >= 5]
+    if flush_suits:
+        cnt, s, v = flush_suits[0]
+        fl_str = f"{s}{cnt}:" + ",".join(f"{r}[{idx}]" for _, idx, r, _ in v)
+        fch_str = " | FCh:" + _format_adjacent_chains(v)
+    else:
+        top_cnt, top_s, _ = suit_ranked[0]
+        fl_str = f"none({top_s}{top_cnt})"
+        fch_str = ""
+
+    ch_str = _format_adjacent_chains(items)
+    c_line = f"C: G={grp_str} | F={fl_str} | Ch={ch_str}{fch_str}"
+    return f"{r_line}\n{c_line}\n{row['target_json']}"
+
+
+def build_prompt_text(tok: Any, row: dict[str, Any], format_mode: str = "direct") -> str:
+    sys_msg = row["system"]
+    user_msg = row["prompt"]
+    if format_mode == "sort_rs":
+        sys_msg = (
+            "You are playing Balatro (Ante 1, standard Lv.1 poker hand scoring, no Jokers). "
+            "Sort your 8 cards by rank (R:) and summarize suits (S:), then output the single highest-scoring "
+            "poker hand (1 to 5 cards) as compact JSON on the final line."
+        )
+        user_msg = user_msg.replace(
+            'Pick the highest-scoring hand (1 to 5 cards). Reply ONLY JSON: {"hand":"<name>","cards":[<sorted indices>]}',
+            'Sort cards (R: descending ranks, S: suit counts), then output JSON: {"hand":"<name>","cards":[<sorted indices>]}',
+        )
+    elif format_mode in ("sort_rsc", "sort_rsc2"):
+        sys_msg = (
+            "You are playing Balatro (Ante 1, standard Lv.1 poker hand scoring, no Jokers). "
+            "Sort your 8 cards descending by rank (R:), list rank groups, flushes, and straight runs (C:), "
+            "then output the single highest-scoring poker hand (1 to 5 cards) as compact JSON on the final line."
+        )
+        user_msg = user_msg.replace(
+            'Pick the highest-scoring hand (1 to 5 cards). Reply ONLY JSON: {"hand":"<name>","cards":[<sorted indices>]}',
+            'Sort cards (R:), extract candidates (C: Grp, Fl, Run), then output JSON: {"hand":"<name>","cards":[<sorted indices>]}',
+        )
+    elif format_mode == "sort_chain":
+        sys_msg = (
+            "You are playing Balatro (Ante 1, standard Lv.1 poker hand scoring, no Jokers). "
+            "Sort your 8 cards descending by rank (R:), list rank groups and flush suit (G:/F:), "
+            "split consecutive rank chains with lengths (Ch:/FCh:), then output the single highest-scoring "
+            "poker hand (1 to 5 cards) as compact JSON on the final line."
+        )
+        user_msg = user_msg.replace(
+            'Pick the highest-scoring hand (1 to 5 cards). Reply ONLY JSON: {"hand":"<name>","cards":[<sorted indices>]}',
+            'Sort cards (R:), list groups/flush (G:/F:), split rank chains (Ch:/FCh:), then output JSON: {"hand":"<name>","cards":[<sorted indices>]}',
+        )
+    msgs = [
+        {"role": "system", "content": sys_msg},
+        {"role": "user", "content": user_msg},
+    ]
+    try:
+        return tok.apply_chat_template(
+            msgs,
+            tokenize=False,
+            add_generation_prompt=True,
+            enable_thinking=False,
+        )
+    except TypeError:
+        return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+
+
+def parse_model_json_13(raw_text: str) -> dict[str, Any]:
+    text = raw_text.strip()
+    if "</think>" in text:
+        text = text.split("</think>", 1)[1].strip()
+    text = re.sub(r"^```(?:json)?\s*", "", text)
+    text = re.sub(r"\s*```$", "", text).strip()
+
+    m = re.search(r"\{[^{}]*\}", text, flags=re.DOTALL)
+    if not m:
+        return {"valid_json": False, "claimed_hand": None, "cards": None, "parse_err": "no_json_obj"}
+    try:
+        obj = json.loads(m.group(0))
+    except Exception as e:
+        return {"valid_json": False, "claimed_hand": None, "cards": None, "parse_err": f"json_err:{e}"}
+
+    if not isinstance(obj, dict):
+        return {"valid_json": False, "claimed_hand": None, "cards": None, "parse_err": "not_dict"}
+
+    claimed_hand = obj.get("hand")
+    cards = obj.get("cards")
+    if not isinstance(cards, list) or not (1 <= len(cards) <= 5):
+        return {"valid_json": False, "claimed_hand": claimed_hand, "cards": cards, "parse_err": "bad_cards_len"}
+    try:
+        idxs = [int(x) for x in cards]
+    except Exception:
+        return {"valid_json": False, "claimed_hand": claimed_hand, "cards": cards, "parse_err": "non_int_cards"}
+    if len(set(idxs)) != len(idxs) or any(i < 0 or i > 7 for i in idxs):
+        return {"valid_json": False, "claimed_hand": claimed_hand, "cards": idxs, "parse_err": "invalid_idx_or_dup"}
+
+    return {
+        "valid_json": True,
+        "claimed_hand": str(claimed_hand).strip() if claimed_hand is not None else None,
+        "cards": sorted(idxs),
+        "parse_err": None,
+    }
+
+
+def grade_pred_13(row: dict[str, Any], raw_text: str) -> dict[str, Any]:
+    parsed = parse_model_json_13(raw_text)
+    best_ht = row["best_hand_type"]
+    best_score = int(row["best_score"])
+    best_idx = sorted(int(x) for x in row["best_scoring_indices"])
+    claimed_norm = (parsed["claimed_hand"] or "").strip().lower()
+    claimed_ok = claimed_norm == best_ht.lower()
+
+    if not parsed["valid_json"]:
+        return {
+            **parsed,
+            "claimed_matches_opt": claimed_ok,
+            "actual_hand_type": None,
+            "played_score": 0,
+            "score_ratio": 0.0,
+            "actual_hand_matches_opt": False,
+            "exact_opt_score": False,
+            "exact_scoring_indices": False,
+            "exact_all_three": False,
+        }
+
+    chosen_cards = [row["hand"][i] for i in parsed["cards"]]
+    ev = evaluate_balatro_13(chosen_cards)
+    played_scoring_abs = sorted(parsed["cards"][j] for j in ev["scoring_local_indices"])
+    played_score = int(ev["score"])
+    actual_ht = ev["hand_type"]
+    exact_score = played_score == best_score
+    exact_idx = played_scoring_abs == best_idx
+    exact_played_ht = actual_ht == best_ht
+
+    return {
+        **parsed,
+        "claimed_matches_opt": claimed_ok,
+        "actual_hand_type": actual_ht,
+        "played_score": played_score,
+        "score_ratio": float(played_score) / float(max(1, best_score)),
+        "actual_hand_matches_opt": exact_played_ht,
+        "exact_opt_score": exact_score,
+        "exact_scoring_indices": exact_idx,
+        "exact_all_three": bool(claimed_ok and exact_score and exact_idx and parsed["cards"] == best_idx),
+    }
+
+
+def get_target_module_names(model: Any, arch_mode: str) -> list[str]:
+    """Return exact full module names for surgical PEFT LoRA targeting."""
+    selected: list[str] = []
+    for name, mod in model.named_modules():
+        if not isinstance(mod, torch.nn.Linear):
+            continue
+        m = re.search(r"layers\.(\d+)\.(.+)$", name)
+        if not m:
+            continue
+        layer_idx = int(m.group(1))
+        suffix = m.group(2)
+        leaf = suffix.split(".")[-1]
+        is_gqa = layer_idx in GQA_LAYERS
+
+        if arch_mode == "full_attn_only":
+            if is_gqa and suffix.startswith("self_attn.") and leaf in ("q_proj", "k_proj", "v_proj", "o_proj"):
+                selected.append(name)
+        elif arch_mode == "gdn_only":
+            if (not is_gqa) and suffix.startswith("linear_attn.") and leaf in ("in_proj_qkv", "in_proj_z", "out_proj"):
+                selected.append(name)
+        elif arch_mode == "full_attn_plus_gdn":
+            if is_gqa and suffix.startswith("self_attn.") and leaf in ("q_proj", "k_proj", "v_proj", "o_proj"):
+                selected.append(name)
+            elif (not is_gqa) and suffix.startswith("linear_attn.") and leaf in ("in_proj_qkv", "in_proj_z", "out_proj"):
+                selected.append(name)
+        elif arch_mode == "full_attn_plus_mid_gdn":
+            if is_gqa and suffix.startswith("self_attn.") and leaf in ("q_proj", "k_proj", "v_proj", "o_proj"):
+                selected.append(name)
+            elif (not is_gqa) and layer_idx >= 11 and suffix.startswith("linear_attn.") and leaf in ("in_proj_qkv", "in_proj_z", "out_proj"):
+                selected.append(name)
+        elif arch_mode == "mechinterp_surgical":
+            if is_gqa and suffix.startswith("self_attn.") and leaf in ("q_proj", "k_proj", "v_proj", "o_proj"):
+                selected.append(name)
+            elif layer_idx >= 11:
+                if (not is_gqa) and suffix.startswith("linear_attn.") and leaf in ("in_proj_qkv", "in_proj_z", "out_proj"):
+                    selected.append(name)
+                elif suffix.startswith("mlp.") and leaf in ("gate_proj", "up_proj", "down_proj"):
+                    selected.append(name)
+        elif arch_mode == "all_layers":
+            if suffix.startswith("self_attn.") and leaf in ("q_proj", "k_proj", "v_proj", "o_proj"):
+                selected.append(name)
+            elif suffix.startswith("linear_attn.") and leaf in ("in_proj_qkv", "in_proj_z", "out_proj"):
+                selected.append(name)
+            elif suffix.startswith("mlp.") and leaf in ("gate_proj", "up_proj", "down_proj"):
+                selected.append(name)
+        else:
+            raise ValueError(f"Unknown arch_mode: {arch_mode}")
+    assert selected, f"No modules matched arch_mode={arch_mode}"
+    return selected
+
+
+def completion_only_ce_loss(model: Any, input_ids: torch.Tensor, prompt_len: int) -> torch.Tensor:
+    """Memory-safe completion-only cross-entropy: slices hidden states BEFORE `lm_head`!"""
+    base = model.base_model.model if hasattr(model, "base_model") else model
+    backbone = base.model
+    lm_head = base.lm_head
+
+    out = backbone(input_ids=input_ids, use_cache=False, return_dict=True)
+    hidden = out.last_hidden_state  # [1, T, 2048]
+    # Predict tokens at positions prompt_len .. T-1 using hidden states at prompt_len-1 .. T-2
+    shift_hidden = hidden[0, prompt_len - 1 : -1, :]  # [C, 2048]
+    shift_labels = input_ids[0, prompt_len:]  # [C]
+    logits = lm_head(shift_hidden).float()  # [C, 248320] (~15-20 MB only!)
+    return F.cross_entropy(logits, shift_labels, reduction="mean")
+
+
+def completion_only_kl_loss(model: Any, input_ids: torch.Tensor, ref_lp_half: torch.Tensor) -> torch.Tensor:
+    """Exact token-averaged forward KL(p_stock || p_model) on a neutral English sentence."""
+    base = model.base_model.model if hasattr(model, "base_model") else model
+    out = base.model(input_ids=input_ids, use_cache=False, return_dict=True)
+    h = out.last_hidden_state[0, :-1, :]  # [T-1, 2048]
+    logits = base.lm_head(h).float()
+    lp = F.log_softmax(logits, dim=-1)
+    ref_lp = ref_lp_half.to(device=lp.device, dtype=torch.float32)
+    return (ref_lp.exp() * (ref_lp - lp)).sum(dim=-1).mean()
+
+
+@torch.no_grad()
+def compute_anchor_ref_logprobs(
+    model: Any, tok: Any, sentences: list[str], device: str
+) -> list[tuple[torch.Tensor, torch.Tensor]]:
+    """Pre-compute stock logprobs for neutral English KL-anchor sentences (stored FP16 on CPU)."""
+    model.eval()
+    pairs: list[tuple[torch.Tensor, torch.Tensor]] = []
+    for sent in sentences:
+        enc = tok(sent, return_tensors="pt").to(device)
+        ids = enc["input_ids"]
+        out = model.model(input_ids=ids, use_cache=False, return_dict=True)
+        h = out.last_hidden_state[0, :-1, :]
+        logits = model.lm_head(h).float()
+        lp = F.log_softmax(logits, dim=-1)
+        pairs.append((ids.cpu(), lp.half().cpu()))
+    return pairs
+
+
+@torch.no_grad()
+def compute_english_ref_logprobs(model: Any, tok: Any, device: str) -> tuple[float, list[torch.Tensor]]:
+    """Compute stock reference English PPL and per-sentence logprobs (on CPU)."""
+    model.eval()
+    total_nll = 0.0
+    total_toks = 0
+    ref_lps: list[torch.Tensor] = []
+    for sent in ENGLISH_GATE_SENTENCES:
+        enc = tok(sent, return_tensors="pt").to(device)
+        ids = enc["input_ids"]
+        out = model.model(input_ids=ids, use_cache=False, return_dict=True)
+        h = out.last_hidden_state[0, :-1, :]
+        labels = ids[0, 1:]
+        logits = model.lm_head(h).float()
+        lp = F.log_softmax(logits, dim=-1)
+        nll = F.nll_loss(lp, labels, reduction="sum").item()
+        total_nll += nll
+        total_toks += int(labels.numel())
+        ref_lps.append(lp.half().cpu())
+    ppl = math.exp(total_nll / max(1, total_toks))
+    return float(ppl), ref_lps
+
+
+@torch.no_grad()
+def eval_english_gate(
+    model: Any,
+    tok: Any,
+    device: str,
+    ref_lps: list[torch.Tensor],
+) -> dict[str, float]:
+    model.eval()
+    base = model.base_model.model if hasattr(model, "base_model") else model
+    total_nll = 0.0
+    total_kl = 0.0
+    total_toks = 0
+    for sent, ref_lp_half in zip(ENGLISH_GATE_SENTENCES, ref_lps):
+        enc = tok(sent, return_tensors="pt").to(device)
+        ids = enc["input_ids"]
+        out = base.model(input_ids=ids, use_cache=False, return_dict=True)
+        h = out.last_hidden_state[0, :-1, :]
+        labels = ids[0, 1:]
+        logits = base.lm_head(h).float()
+        lp = F.log_softmax(logits, dim=-1)
+        nll = F.nll_loss(lp, labels, reduction="sum").item()
+        ref_lp = ref_lp_half.to(device=device, dtype=torch.float32)
+        kl = (ref_lp.exp() * (ref_lp - lp)).sum(dim=-1).sum().item()
+        total_nll += nll
+        total_kl += kl
+        total_toks += int(labels.numel())
+    return {
+        "english_ppl": round(math.exp(total_nll / max(1, total_toks)), 4),
+        "english_kl": round(total_kl / max(1, total_toks), 5),
+    }
+
+
+@torch.no_grad()
+def evaluate_dataset_greedy(
+    model: Any,
+    tok: Any,
+    rows: list[dict[str, Any]],
+    device: str,
+    *,
+    format_mode: str = "direct",
+    eval_bs: int = 4,
+    duty_sleep_ratio: float = 1.20,
+    max_new_tokens: int = 32,
+    tag: str = "eval",
+) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    """Unconstrained greedy `model.generate(do_sample=False)` with left-padded batching & <= 45% GPU duty cycle."""
+    model.eval()
+    prev_pad_side = tok.padding_side
+    tok.padding_side = "left"
+    if tok.pad_token_id is None:
+        tok.pad_token = tok.eos_token
+    records: list[dict[str, Any]] = []
+    t0 = time.perf_counter()
+
+    bs = max(1, int(eval_bs))
+    for start in range(0, len(rows), bs):
+        batch = rows[start : start + bs]
+        prompts = [build_prompt_text(tok, r, format_mode=format_mode) for r in batch]
+        enc = tok(prompts, return_tensors="pt", padding=True).to(device)
+        in_len = int(enc["input_ids"].shape[1])
+        tg0 = time.perf_counter()
+        out_ids = model.generate(
+            **enc,
+            max_new_tokens=max_new_tokens,
+            do_sample=False,
+            pad_token_id=tok.eos_token_id,
+        )
+        if torch.cuda.is_available():
+            torch.cuda.synchronize()
+        tg1 = time.perf_counter()
+
+        for j, row in enumerate(batch):
+            raw_out = tok.decode(out_ids[j, in_len:], skip_special_tokens=True)
+            grade = grade_pred_13(row, raw_out)
+            records.append({
+                "id": row["id"],
+                "category": row.get("category", row["best_hand_type"]),
+                "pair_id": row.get("pair_id"),
+                "pair_kind": row.get("pair_kind"),
+                "pair_role": row.get("pair_role"),
+                "hand": row["hand"],
+                "best_hand_type": row["best_hand_type"],
+                "best_score": row["best_score"],
+                "best_scoring_indices": row["best_scoring_indices"],
+                "raw_output": raw_out,
+                "grade": grade,
+            })
+
+        throttle_gpu(tg1 - tg0, ratio=duty_sleep_ratio, min_sleep=0.05)
+        done = len(records)
+        if done % 64 < bs or done == len(rows):
+            n_sc = sum(1 for r in records if r["grade"]["exact_opt_score"])
+            n_all = sum(1 for r in records if r["grade"]["exact_all_three"])
+            print(
+                f"  [{tag}] {done}/{len(rows)} ({time.perf_counter()-t0:.1f}s) | "
+                f"opt_score={n_sc}/{done} ({100*n_sc/done:.1f}%) exact_all3={n_all}/{done} ({100*n_all/done:.1f}%)",
+                flush=True,
+            )
+
+    tok.padding_side = prev_pad_side
+
+    def _agg(sub: list[dict[str, Any]]) -> dict[str, Any]:
+        n = max(1, len(sub))
+        return {
+            "n": len(sub),
+            "json_valid": round(sum(1 for r in sub if r["grade"]["valid_json"]) / n, 4),
+            "claimed_hand_acc": round(sum(1 for r in sub if r["grade"]["claimed_matches_opt"]) / n, 4),
+            "actual_hand_acc": round(sum(1 for r in sub if r["grade"]["actual_hand_matches_opt"]) / n, 4),
+            "exact_opt_score_acc": round(sum(1 for r in sub if r["grade"]["exact_opt_score"]) / n, 4),
+            "exact_scoring_indices_acc": round(sum(1 for r in sub if r["grade"]["exact_scoring_indices"]) / n, 4),
+            "exact_all_three_acc": round(sum(1 for r in sub if r["grade"]["exact_all_three"]) / n, 4),
+            "mean_score_ratio": round(sum(r["grade"]["score_ratio"] for r in sub) / n, 4),
+        }
+
+    by_ht: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for r in records:
+        by_ht[r["best_hand_type"]].append(r)
+
+    summary: dict[str, Any] = {
+        "overall": _agg(records),
+        "by_hand_type": {ht: _agg(by_ht[ht]) for ht in ALL_13_HANDS if ht in by_ht},
+        "eval_sec": round(time.perf_counter() - t0, 1),
+    }
+
+    # Minimal-pair stats if present
+    mp: dict[str, dict[str, dict[str, Any]]] = defaultdict(dict)
+    for r in records:
+        if r.get("pair_id"):
+            mp[r["pair_id"]][r["pair_role"]] = r
+    complete = [d for d in mp.values() if "A" in d and "B" in d]
+    if complete:
+        n_p = len(complete)
+        both_all3 = sum(1 for d in complete if d["A"]["grade"]["exact_all_three"] and d["B"]["grade"]["exact_all_three"])
+        both_score = sum(1 for d in complete if d["A"]["grade"]["exact_opt_score"] and d["B"]["grade"]["exact_opt_score"])
+        by_kind: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        for d in complete:
+            by_kind[d["A"]["pair_kind"]].append(d)
+        summary["minimal_pairs"] = {
+            "n_pairs": n_p,
+            "both_exact_opt_score": round(both_score / n_p, 4),
+            "both_exact_all_three": round(both_all3 / n_p, 4),
+            "by_kind": {
+                k: round(sum(1 for d in ds if d["A"]["grade"]["exact_all_three"] and d["B"]["grade"]["exact_all_three"]) / len(ds), 4)
+                for k, ds in sorted(by_kind.items())
+            },
+        }
+    return summary, records
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--run-name", required=True)
+    ap.add_argument(
+        "--arch-mode",
+        required=True,
+        choices=[
+            "full_attn_only",
+            "gdn_only",
+            "full_attn_plus_gdn",
+            "full_attn_plus_mid_gdn",
+            "mechinterp_surgical",
+            "all_layers",
+        ],
+    )
+    ap.add_argument("--format-mode", default="direct", choices=["direct", "sort_rs", "sort_rsc", "sort_rsc2", "sort_chain"])
+    ap.add_argument("--english-anchor-every", type=int, default=0, help="True stock-KL English anchor every K micro-steps (0=off)")
+    ap.add_argument("--english-anchor-weight", type=float, default=0.50)
+    ap.add_argument("--train-path", default="data/mechinterp_blind_gym/all13_train_pool.jsonl")
+    ap.add_argument("--extra-train-path", default=[], nargs="*", help="Optional targeted hard-example JSONLs appended to train set")
+    ap.add_argument("--test-path", default="data/mechinterp_blind_gym/all13_test_260.jsonl")
+    ap.add_argument("--minpairs-path", default="data/mechinterp_blind_gym/all13_minpairs_52.jsonl")
+    ap.add_argument("--gym200-path", default="")
+    ap.add_argument("--n-train", type=int, default=520)
+    ap.add_argument("--epochs", type=int, default=3)
+    ap.add_argument("--lora-r", type=int, default=16)
+    ap.add_argument("--lora-alpha", type=int, default=32)
+    ap.add_argument("--lr", type=float, default=2.5e-4)
+    ap.add_argument("--grad-accum", type=int, default=8)
+    ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--vram-fraction", type=float, default=0.72)
+    ap.add_argument("--duty-sleep-ratio", type=float, default=1.20)
+    ap.add_argument("--eval-bs", type=int, default=4)
+    ap.add_argument("--no-grad-ckpt", action="store_true")
+    ap.add_argument("--init-adapter", default="", help="Optional existing PEFT adapter to continue training from")
+    ap.add_argument("--model-id", default="Qwen/Qwen3.5-2B")
+    args = ap.parse_args()
+
+    t_start = time.perf_counter()
+    apply_low_resource_limits(vram_fraction=args.vram_fraction)
+    random.seed(args.seed)
+    np.random.seed(args.seed)
+    torch.manual_seed(args.seed)
+
+    out_dir = Path("results/mechinterp_blind_gym") / args.run_name
+    ckpt_dir = Path("checkpoints/mechinterp_blind_gym") / args.run_name
+    out_dir.mkdir(parents=True, exist_ok=True)
+    ckpt_dir.mkdir(parents=True, exist_ok=True)
+
+    train_pool = [json.loads(l) for l in Path(args.train_path).read_text(encoding="utf-8").splitlines() if l.strip()]
+    train_rows = train_pool[: int(args.n_train)]
+    extra_paths = args.extra_train_path if isinstance(args.extra_train_path, list) else ([args.extra_train_path] if args.extra_train_path else [])
+    for ep_str in extra_paths:
+        if ep_str and Path(ep_str).exists():
+            extra = [json.loads(l) for l in Path(ep_str).read_text(encoding="utf-8").splitlines() if l.strip()]
+            train_rows.extend(extra)
+            print(f"[train13] Appended {len(extra)} targeted examples from {ep_str}", flush=True)
+
+    test_rows = [json.loads(l) for l in Path(args.test_path).read_text(encoding="utf-8").splitlines() if l.strip()]
+    mp_rows = (
+        [json.loads(l) for l in Path(args.minpairs_path).read_text(encoding="utf-8").splitlines() if l.strip()]
+        if args.minpairs_path and Path(args.minpairs_path).exists()
+        else []
+    )
+    gym200_rows = (
+        [json.loads(l) for l in Path(args.gym200_path).read_text(encoding="utf-8").splitlines() if l.strip()]
+        if args.gym200_path and Path(args.gym200_path).exists()
+        else []
+    )
+
+    print(
+        f"[train13] Run={args.run_name} | arch={args.arch_mode} | n_train={len(train_rows)} | "
+        f"epochs={args.epochs} | r={args.lora_r} | lr={args.lr} | grad_accum={args.grad_accum}",
+        flush=True,
+    )
+
+    from peft import LoraConfig, PeftModel, get_peft_model
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    tok = AutoTokenizer.from_pretrained(args.model_id, trust_remote_code=True)
+    model = AutoModelForCausalLM.from_pretrained(
+        args.model_id,
+        dtype=torch.bfloat16,
+        device_map=None,
+        trust_remote_code=True,
+        use_kernels=False,
+    ).to(device)
+    model.config.use_cache = False
+
+    # Measure stock English reference PPL & logprobs once before editing
+    base_ppl, ref_lps = compute_english_ref_logprobs(model, tok, device)
+    print(f"[train13] Stock English Gate baseline PPL={base_ppl:.4f}", flush=True)
+
+    # Pre-compute true stock-KL anchor reference logprobs on 32 disjoint neutral sentences
+    eng_kl_anchors: list[tuple[torch.Tensor, torch.Tensor]] = []
+    if args.english_anchor_every > 0:
+        eng_kl_anchors = compute_anchor_ref_logprobs(model, tok, list(GENERAL_CALIBRATION_CORPUS[:32]), device)
+        print(f"[train13] Cached {len(eng_kl_anchors)} stock-KL English anchor sentences on CPU", flush=True)
+
+    if args.init_adapter:
+        print(f"[train13] Loading initial PEFT adapter from {args.init_adapter}...", flush=True)
+        model = PeftModel.from_pretrained(model, args.init_adapter, is_trainable=True)
+    else:
+        target_modules = get_target_module_names(model, args.arch_mode)
+        print(f"[train13] Targeted {len(target_modules)} linear modules for arch_mode={args.arch_mode}", flush=True)
+        lora_cfg = LoraConfig(
+            r=int(args.lora_r),
+            lora_alpha=int(args.lora_alpha),
+            lora_dropout=0.0,
+            bias="none",
+            target_modules=target_modules,
+            task_type="CAUSAL_LM",
+        )
+        model = get_peft_model(model, lora_cfg)
+
+    trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
+    total_params = sum(p.numel() for p in model.parameters())
+    print(
+        f"[train13] Trainable params: {trainable_params:,} / {total_params:,} ({100.0*trainable_params/total_params:.4f}%)",
+        flush=True,
+    )
+
+    if not args.no_grad_ckpt:
+        model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+        model.enable_input_require_grads()
+
+    # Pre-tokenize training pairs once on CPU
+    eos_str = tok.eos_token or "<|im_end|>"
+    encoded_train: list[tuple[torch.Tensor, int]] = []
+    for r in train_rows:
+        p_text = build_prompt_text(tok, r, format_mode=args.format_mode)
+        p_ids = tok(p_text, add_special_tokens=False)["input_ids"]
+        if args.format_mode == "sort_chain":
+            target_body = build_sort_chain_target(r)
+        elif args.format_mode == "sort_rsc2":
+            target_body = build_sort_rsc2_target(r)
+        elif args.format_mode == "sort_rsc":
+            target_body = build_sort_rsc_target(r)
+        elif args.format_mode == "sort_rs":
+            target_body = build_sort_rs_target(r)
+        else:
+            target_body = r["target_json"]
+        c_text = target_body + eos_str
+        c_ids = tok(c_text, add_special_tokens=False)["input_ids"]
+        full_ids = torch.tensor([p_ids + c_ids], dtype=torch.long)
+        encoded_train.append((full_ids, len(p_ids)))
+
+    total_opt_steps = max(1, math.ceil((len(encoded_train) * int(args.epochs)) / int(args.grad_accum)))
+    warmup_steps = max(3, int(0.08 * total_opt_steps))
+    gdn_params = [p for n, p in model.named_parameters() if p.requires_grad and "linear_attn." in n]
+    other_params = [p for n, p in model.named_parameters() if p.requires_grad and "linear_attn." not in n]
+    param_groups = []
+    if other_params:
+        param_groups.append({"params": other_params, "lr": float(args.lr)})
+    if gdn_params:
+        # 0.5x LR on GDN linear_attn per Qwen3.5 stability practice (unless gdn_only where full lr is fine)
+        gdn_lr = float(args.lr) if args.arch_mode == "gdn_only" else 0.5 * float(args.lr)
+        param_groups.append({"params": gdn_params, "lr": gdn_lr})
+    optimizer = torch.optim.AdamW(
+        param_groups,
+        weight_decay=0.01,
+        betas=(0.9, 0.95),
+    )
+
+    def _lr_scale(step_i: int) -> float:
+        if step_i < warmup_steps:
+            return float(step_i + 1) / float(warmup_steps)
+        prog = float(step_i - warmup_steps) / float(max(1, total_opt_steps - warmup_steps))
+        return 0.1 + 0.9 * 0.5 * (1.0 + math.cos(math.pi * min(1.0, prog)))
+
+    scheduler = torch.optim.lr_scheduler.LambdaLR(optimizer, lr_lambda=_lr_scale)
+
+    # ------------------------------------------------------------------
+    # TRAINING LOOP (bs=1, grad_accum, <= 50% adaptive GPU duty cycle!)
+    # ------------------------------------------------------------------
+    model.train()
+    optimizer.zero_grad(set_to_none=True)
+    opt_step = 0
+    micro_step = 0
+    rng = random.Random(args.seed)
+    t_tr = time.perf_counter()
+    epoch_logs: list[dict[str, Any]] = []
+
+    for ep in range(1, int(args.epochs) + 1):
+        order = list(range(len(encoded_train)))
+        rng.shuffle(order)
+        ep_loss_sum = 0.0
+        ep_count = 0
+
+        for idx_pos, item_idx in enumerate(order):
+            full_ids, p_len = encoded_train[item_idx]
+            full_ids_gpu = full_ids.to(device)
+            tg0 = time.perf_counter()
+            loss = completion_only_ce_loss(model, full_ids_gpu, p_len)
+            (loss / float(args.grad_accum)).backward()
+
+            # True stock-KL English anchor (preserves exact stock distribution: KL ~ 0.01, PPL ratio ~ 1.00!)
+            if args.english_anchor_every > 0 and eng_kl_anchors and (micro_step % int(args.english_anchor_every) == 0):
+                a_idx = (micro_step // int(args.english_anchor_every)) % len(eng_kl_anchors)
+                e_ids_cpu, ref_lp_half = eng_kl_anchors[a_idx]
+                e_ids = e_ids_cpu.to(device)
+                e_kl = completion_only_kl_loss(model, e_ids, ref_lp_half)
+                ((float(args.english_anchor_weight) * e_kl) / float(args.grad_accum)).backward()
+                del e_ids, e_kl
+
+            if torch.cuda.is_available():
+                torch.cuda.synchronize()
+            tg1 = time.perf_counter()
+
+            loss_val = float(loss.detach().item())
+            ep_loss_sum += loss_val
+            ep_count += 1
+            micro_step += 1
+
+            is_boundary = (micro_step % int(args.grad_accum) == 0) or (idx_pos == len(order) - 1)
+            if is_boundary:
+                torch.nn.utils.clip_grad_norm_([p for p in model.parameters() if p.requires_grad], 1.0)
+                optimizer.step()
+                scheduler.step()
+                optimizer.zero_grad(set_to_none=True)
+                opt_step += 1
+
+            del full_ids_gpu, loss
+            throttle_gpu(tg1 - tg0, ratio=args.duty_sleep_ratio, min_sleep=0.04)
+
+            if (idx_pos + 1) % 130 == 0 or (idx_pos + 1) == len(order):
+                peak_mb = torch.cuda.max_memory_allocated() / (1024 * 1024) if torch.cuda.is_available() else 0.0
+                print(
+                    f"  [ep {ep}/{args.epochs}] {idx_pos+1}/{len(order)} | step={opt_step}/{total_opt_steps} | "
+                    f"avg_loss={ep_loss_sum/ep_count:.4f} | lr={scheduler.get_last_lr()[0]:.2e} | "
+                    f"elapsed={time.perf_counter()-t_tr:.1f}s | peak_vram={peak_mb:.0f} MiB",
+                    flush=True,
+                )
+
+        epoch_logs.append({"epoch": ep, "avg_loss": round(ep_loss_sum / max(1, ep_count), 5), "opt_step": opt_step})
+        ep_dir = ckpt_dir / f"epoch_{ep}"
+        ep_dir.mkdir(parents=True, exist_ok=True)
+        model.save_pretrained(ep_dir)
+
+    train_sec = time.perf_counter() - t_tr
+    model.save_pretrained(ckpt_dir)
+    print(f"[train13] Training complete in {train_sec:.1f}s. Saved PEFT adapter to {ckpt_dir}", flush=True)
+
+    # Free optimizer states & disable gradient checkpointing before eval
+    del optimizer, scheduler
+    gc.collect()
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
+
+    if not args.no_grad_ckpt:
+        model.gradient_checkpointing_disable()
+    model.config.use_cache = True
+    model.eval()
+
+    # ------------------------------------------------------------------
+    # EVALUATION: English Gate + Cold All-13 Test + Minimal Pairs (+ optional gym200)
+    # ------------------------------------------------------------------
+    eng = eval_english_gate(model, tok, device, ref_lps)
+    eng["base_english_ppl"] = round(base_ppl, 4)
+    eng["ppl_ratio"] = round(eng["english_ppl"] / max(1e-6, base_ppl), 4)
+    print(f"[train13] English Gate: {eng}", flush=True)
+
+    eval_max_toks = 256 if args.format_mode == "sort_chain" else (160 if args.format_mode in ("sort_rsc", "sort_rsc2") else (128 if args.format_mode == "sort_rs" else 32))
+    test_summary, test_records = evaluate_dataset_greedy(
+        model,
+        tok,
+        test_rows,
+        device,
+        format_mode=args.format_mode,
+        eval_bs=args.eval_bs,
+        duty_sleep_ratio=args.duty_sleep_ratio,
+        max_new_tokens=eval_max_toks,
+        tag="all13_test_260",
+    )
+    with (out_dir / "eval_all13_test_260.jsonl").open("w", encoding="utf-8") as fh:
+        for rec in test_records:
+            fh.write(json.dumps(rec) + "\n")
+
+    mp_summary: dict[str, Any] | None = None
+    if mp_rows:
+        mp_summary, mp_records = evaluate_dataset_greedy(
+            model,
+            tok,
+            mp_rows,
+            device,
+            format_mode=args.format_mode,
+            eval_bs=args.eval_bs,
+            duty_sleep_ratio=args.duty_sleep_ratio,
+            max_new_tokens=eval_max_toks,
+            tag="all13_minpairs_52",
+        )
+        with (out_dir / "eval_all13_minpairs_52.jsonl").open("w", encoding="utf-8") as fh:
+            for rec in mp_records:
+                fh.write(json.dumps(rec) + "\n")
+
+    gym200_summary: dict[str, Any] | None = None
+    if gym200_rows:
+        gym200_summary, g2_records = evaluate_dataset_greedy(
+            model,
+            tok,
+            gym200_rows,
+            device,
+            format_mode=args.format_mode,
+            eval_bs=args.eval_bs,
+            duty_sleep_ratio=args.duty_sleep_ratio,
+            max_new_tokens=eval_max_toks,
+            tag="gym_200",
+        )
+        with (out_dir / "eval_gym_200.jsonl").open("w", encoding="utf-8") as fh:
+            for rec in g2_records:
+                fh.write(json.dumps(rec) + "\n")
+
+    # Print crisp 13-hand table
+    print("\n=== ALL-13 COLD TEST BREAKDOWN (260 HANDS) ===", flush=True)
+    for ht, st in test_summary["by_hand_type"].items():
+        print(
+            f"  {ht:16s}: opt_score={st['exact_opt_score_acc']*100:5.1f}% | "
+            f"exact_all3={st['exact_all_three_acc']*100:5.1f}% | "
+            f"claimed={st['claimed_hand_acc']*100:5.1f}% | score_ratio={st['mean_score_ratio']:.4f}",
+            flush=True,
+        )
+    print("  OVERALL:", json.dumps(test_summary["overall"]), flush=True)
+    if mp_summary and "minimal_pairs" in mp_summary:
+        print("  MINIMAL PAIRS:", json.dumps(mp_summary["minimal_pairs"]), flush=True)
+
+    full_summary = {
+        "run_name": args.run_name,
+        "arch_mode": args.arch_mode,
+        "format_mode": args.format_mode,
+        "n_train": len(train_rows),
+        "epochs": int(args.epochs),
+        "lora_r": int(args.lora_r),
+        "lr": float(args.lr),
+        "trainable_params": int(trainable_params),
+        "trainable_pct": round(100.0 * trainable_params / total_params, 4),
+        "train_sec": round(train_sec, 1),
+        "total_sec": round(time.perf_counter() - t_start, 1),
+        "epoch_logs": epoch_logs,
+        "english_gate": eng,
+        "all13_test_260": test_summary,
+        "all13_minpairs_52": mp_summary,
+        "gym_200": gym200_summary,
+    }
+    (out_dir / "summary.json").write_text(json.dumps(full_summary, indent=2), encoding="utf-8")
+    print(f"[train13] DONE {args.run_name} in {time.perf_counter()-t_start:.1f}s!", flush=True)
+
+    # Clean GPU release
+    del model
+    gc.collect()
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

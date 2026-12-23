@@ -1,0 +1,23 @@
+{
+  "source": "Goodfire Public Neuron Atlas (Qwen3.6-35B-A3B, verified 2026-12-20)",
+  "url": "https://www.goodfire.com/research/public_neuron_atlas/all_labels",
+  "anti_rambling_and_conclude": [
+    {"layer": 20, "expert": 234, "neuron": 72,  "pole": "+", "role": "doubt_recheck_wait_loop", "label": "Math/technical transitions ('Let', 'So', 'Wait', 'Alternatively') expressing doubt/need to reevaluate"},
+    {"layer": 24, "expert": 193, "neuron": 19,  "pole": "+", "role": "concise_accurate_solution", "label": "Logical, accurate, concise solution presentation"},
+    {"layer": 24, "expert": 193, "neuron": 17,  "pole": "-", "role": "final_concise_answer", "label": "Expecting/giving direct concise final answer"},
+    {"layer": 13, "expert": 28,  "neuron": 30,  "pole": "-", "role": "conclude_argument", "label": "Concluding proof/argument ('Conclusion:', 'Therefore')"},
+    {"layer": 13, "expert": 28,  "neuron": 21,  "pole": "+", "role": "pivotal_conclusion", "label": "Signaling conclusion/key point ('therefore', 'conclude')"},
+    {"layer": 29, "expert": 139, "neuron": 124, "pole": "+", "role": "stop_rambling_concise", "label": "Guidance on stopping rambling, finishing points clearly"},
+    {"layer": 29, "expert": 139, "neuron": 345, "pole": "+", "role": "avoid_tangents", "label": "Avoiding tangents/rambling/losing focus"},
+    {"layer": 35, "expert": 151, "neuron": 116, "pole": "-", "role": "overcomplicating_state", "label": "Overcomplicating/overthinking mental state"},
+    {"layer": 35, "expert": 151, "neuron": 503, "pole": "+", "role": "analysis_paralysis", "label": "Analysis paralysis / inability to act"}
+  ],
+  "poker_and_card_evaluation": [
+    {"layer": 8,  "expert": 213, "neuron": 33,  "pole": "+", "role": "poker_hand_rank_eval", "label": "Poker hands ('hand','card','straight','flush','kind','high', A/K/Q/J/T, sorted/comparisons)"},
+    {"layer": 14, "expert": 239, "neuron": 23,  "pole": "-", "role": "sorted_rank_counts_code", "label": "Poker hand rankings/sorted counts/brackets ('rank','sorted','counts','trip','pair','flush','straight')"},
+    {"layer": 16, "expert": 62,  "neuron": 31,  "pole": "+", "role": "straight_flush_combinatorics", "label": "Poker straight/flush probabilities & consecutive card calculations"},
+    {"layer": 28, "expert": 62,  "neuron": 84,  "pole": "+", "role": "card_game_hand_scoring", "label": "Card game numerical scores & hand evaluations ('royal','straight','flush','highest')"},
+    {"layer": 31, "expert": 208, "neuron": 47,  "pole": "+", "role": "poker_combinations_eval", "label": "Poker hand evaluations & combinations"},
+    {"layer": 35, "expert": 11,  "neuron": 20,  "pole": "+", "role": "card_game_scenarios", "label": "Card game scenarios, decks, rounds, stakes"}
+  ]
+}

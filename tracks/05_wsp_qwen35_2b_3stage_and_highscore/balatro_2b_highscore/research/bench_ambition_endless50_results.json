@@ -1,0 +1,6632 @@
+[
+  {
+    "label": "exp09_baronmime",
+    "checkpoint": "<USER_HOME>\\.gemini\\antigravity\\scratch\\balatro-bot\\runs\\exp09_ambition_v81_baronmime_40M\\best_winrate.pt",
+    "ckpt_step": 2949120,
+    "n_seeds": 50,
+    "seed_range": "50000..50049",
+    "elapsed_sec": 23.27,
+    "win_rate": 0.44,
+    "wins": 22,
+    "mean_blinds": 20.64,
+    "mean_base_blinds": 19.52,
+    "mean_ante": 7.42,
+    "max_ante": 11,
+    "arith_mean_best_hand": 56843.92,
+    "median_best_hand": 40455.0,
+    "p90_best_hand": 118397.8,
+    "geom_mean_best_hand": 27462.127292894762,
+    "mean_best_log10": 4.438734175864386,
+    "max_best_hand": 316234.0,
+    "max_best_log10": 5.500008561417094,
+    "max_hand_seed": 50014,
+    "max_hand_ante": 10,
+    "max_hand_jokers": [
+      "j_green_joker",
+      "j_supernova",
+      "j_ramen",
+      "j_acrobat",
+      "j_card_sharp"
+    ],
+    "ante_hist": {
+      "1": 3,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 6,
+      "7": 3,
+      "8": 10,
+      "9": 11,
+      "10": 10,
+      "11": 1
+    },
+    "per_seed": [
+      {
+        "seed": 50000,
+        "ante": 9,
+        "blinds": 24,
+        "won": true,
+        "best_hand": 40890.0,
+        "best_log10": 4.611617110554336,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_sly",
+          "j_duo",
+          "j_trio",
+          "j_ice_cream"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_sly",
+          "j_duo",
+          "j_trio",
+          "j_ice_cream"
+        ]
+      },
+      {
+        "seed": 50001,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 120502.0,
+        "best_log10": 5.080994255058237,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_acrobat",
+          "j_duo",
+          "j_ramen",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_acrobat",
+          "j_duo",
+          "j_ramen",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50002,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 64944.0,
+        "best_log10": 4.81253903397321,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_card_sharp",
+          "j_blue_joker",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_card_sharp",
+          "j_blue_joker",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50003,
+        "ante": 7,
+        "blinds": 18,
+        "won": false,
+        "best_hand": 21320.0,
+        "best_log10": 4.328787200354535,
+        "best_hand_jokers": [
+          "j_abstract",
+          "j_banner",
+          "j_raised_fist",
+          "j_mr_bones",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_abstract",
+          "j_banner",
+          "j_raised_fist",
+          "j_duo",
+          "j_green_joker"
+        ]
+      },
+      {
+        "seed": 50004,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 2880.0,
+        "best_log10": 3.459392487759231,
+        "best_hand_jokers": [
+          "j_gluttenous_joker",
+          "j_flower_pot",
+          "j_madness"
+        ],
+        "final_jokers": [
+          "j_gluttenous_joker",
+          "j_burglar",
+          "j_scary_face"
+        ]
+      },
+      {
+        "seed": 50005,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 28830.0,
+        "best_log10": 4.459844642388208,
+        "best_hand_jokers": [
+          "j_misprint",
+          "j_abstract",
+          "j_banner",
+          "j_card_sharp",
+          "j_sixth_sense"
+        ],
+        "final_jokers": [
+          "j_misprint",
+          "j_abstract",
+          "j_card_sharp",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50006,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 35154.0,
+        "best_log10": 4.545974748391161,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_flash",
+          "j_banner",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_flash",
+          "j_banner",
+          "j_gros_michel"
+        ]
+      },
+      {
+        "seed": 50007,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 38318.0,
+        "best_log10": 4.583402833088361,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_supernova",
+          "j_arrowhead",
+          "j_green_joker",
+          "j_blue_joker",
+          "j_diet_cola"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_supernova",
+          "j_arrowhead",
+          "j_green_joker",
+          "j_blue_joker",
+          "j_diet_cola"
+        ]
+      },
+      {
+        "seed": 50008,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 100170.0,
+        "best_log10": 5.000737673774033,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_runner",
+          "j_cavendish",
+          "j_stuntman"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_runner",
+          "j_cavendish",
+          "j_stuntman"
+        ]
+      },
+      {
+        "seed": 50009,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 19668.0,
+        "best_log10": 4.293760199618124,
+        "best_hand_jokers": [
+          "j_sly",
+          "j_fibonacci",
+          "j_abstract",
+          "j_misprint",
+          "j_odd_todd"
+        ],
+        "final_jokers": [
+          "j_sly",
+          "j_fibonacci",
+          "j_abstract",
+          "j_misprint",
+          "j_odd_todd"
+        ]
+      },
+      {
+        "seed": 50010,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 112110.0,
+        "best_log10": 5.0496443525693,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_misprint",
+          "j_stuntman",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_misprint",
+          "j_stuntman",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50011,
+        "ante": 4,
+        "blinds": 11,
+        "won": false,
+        "best_hand": 4224.0,
+        "best_log10": 3.625723909525756,
+        "best_hand_jokers": [
+          "j_gluttenous_joker",
+          "j_smiley",
+          "j_greedy_joker",
+          "j_misprint"
+        ],
+        "final_jokers": [
+          "j_gluttenous_joker",
+          "j_smiley",
+          "j_greedy_joker",
+          "j_misprint"
+        ]
+      },
+      {
+        "seed": 50012,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 52220.0,
+        "best_log10": 4.717836867486926,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_supernova",
+          "j_golden",
+          "j_burglar",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_supernova",
+          "j_golden",
+          "j_burglar",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50013,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 58764.0,
+        "best_log10": 4.769111350065843,
+        "best_hand_jokers": [
+          "j_certificate",
+          "j_abstract",
+          "j_green_joker",
+          "j_gift",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_certificate",
+          "j_abstract",
+          "j_green_joker",
+          "j_gift",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50014,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 316234.0,
+        "best_log10": 5.500008561417094,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_ramen",
+          "j_acrobat",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_ramen",
+          "j_acrobat",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50015,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 57753.0,
+        "best_log10": 4.761574548730516,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_misprint",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_misprint",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50016,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 118125.0,
+        "best_log10": 5.07234182151732,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_banner",
+          "j_space",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_banner",
+          "j_space",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50017,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 42108.0,
+        "best_log10": 4.624364614263031,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_blue_joker",
+          "j_sly",
+          "j_burglar",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_blue_joker",
+          "j_sly",
+          "j_burglar",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50018,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 10023.0,
+        "best_log10": 4.000997730357794,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_swashbuckler",
+          "j_jolly",
+          "j_gros_michel",
+          "j_space"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_swashbuckler",
+          "j_jolly",
+          "j_gros_michel",
+          "j_space"
+        ]
+      },
+      {
+        "seed": 50019,
+        "ante": 11,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 236340.0,
+        "best_log10": 5.373537231192786,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_duo",
+          "j_burglar",
+          "j_ramen",
+          "j_raised_fist",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_duo",
+          "j_burglar",
+          "j_ramen",
+          "j_raised_fist",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50020,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 25920.0,
+        "best_log10": 4.413634997198556,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_abstract",
+          "j_hanging_chad",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_abstract",
+          "j_hanging_chad",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50021,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 74146.0,
+        "best_log10": 4.8700877268440355,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_ramen",
+          "j_golden"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_ramen",
+          "j_golden"
+        ]
+      },
+      {
+        "seed": 50022,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 69960.0,
+        "best_log10": 4.844849800806639,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_raised_fist",
+          "j_banner",
+          "j_marble",
+          "j_stuntman"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_raised_fist",
+          "j_banner",
+          "j_marble",
+          "j_stuntman"
+        ]
+      },
+      {
+        "seed": 50023,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 159984.0,
+        "best_log10": 5.204076551036117,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_misprint",
+          "j_brainstorm",
+          "j_duo",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_misprint",
+          "j_brainstorm",
+          "j_duo",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50024,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 32830.0,
+        "best_log10": 4.51627088272934,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_sly",
+          "j_burglar",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_sly",
+          "j_burglar",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50025,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 13600.0,
+        "best_log10": 4.133538908370218,
+        "best_hand_jokers": [
+          "j_flash",
+          "j_raised_fist",
+          "j_jolly",
+          "j_flower_pot",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_flash",
+          "j_raised_fist",
+          "j_jolly",
+          "j_flower_pot",
+          "j_banner"
+        ]
+      },
+      {
+        "seed": 50026,
+        "ante": 1,
+        "blinds": 2,
+        "won": false,
+        "best_hand": 316.0,
+        "best_log10": 2.499687082618404,
+        "best_hand_jokers": [],
+        "final_jokers": [
+          "j_splash"
+        ]
+      },
+      {
+        "seed": 50027,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 41952.0,
+        "best_log10": 4.62275267000999,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_burglar",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_burglar",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50028,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 44460.0,
+        "best_log10": 4.647969458362971,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_supernova",
+          "j_chaos",
+          "j_arrowhead"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_supernova",
+          "j_chaos",
+          "j_arrowhead"
+        ]
+      },
+      {
+        "seed": 50029,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 165463.0,
+        "best_log10": 5.218700894230655,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_raised_fist",
+          "j_ramen",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_raised_fist",
+          "j_ramen",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50030,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 3432.0,
+        "best_log10": 3.535547279176668,
+        "best_hand_jokers": [
+          "j_riff_raff",
+          "j_gros_michel",
+          "j_supernova",
+          "j_juggler",
+          "j_fortune_teller"
+        ],
+        "final_jokers": [
+          "j_riff_raff",
+          "j_supernova",
+          "j_card_sharp",
+          "j_mystic_summit",
+          "j_faceless"
+        ]
+      },
+      {
+        "seed": 50031,
+        "ante": 8,
+        "blinds": 26,
+        "won": false,
+        "best_hand": 47704.0,
+        "best_log10": 4.678554796337683,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50032,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 56240.0,
+        "best_log10": 4.750045312011768,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_green_joker",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_green_joker",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50033,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 118164.0,
+        "best_log10": 5.0724851839671,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_swashbuckler",
+          "j_stuntman",
+          "j_seeing_double"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_swashbuckler",
+          "j_stuntman",
+          "j_seeing_double"
+        ]
+      },
+      {
+        "seed": 50034,
+        "ante": 1,
+        "blinds": 2,
+        "won": false,
+        "best_hand": 1387.0,
+        "best_log10": 3.1420764610732848,
+        "best_hand_jokers": [
+          "j_reserved_parking"
+        ],
+        "final_jokers": [
+          "j_reserved_parking",
+          "j_chaos"
+        ]
+      },
+      {
+        "seed": 50035,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 18928.0,
+        "best_log10": 4.277104727283855,
+        "best_hand_jokers": [
+          "j_misprint",
+          "j_supernova",
+          "j_burglar",
+          "j_raised_fist",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_misprint",
+          "j_supernova",
+          "j_burglar",
+          "j_raised_fist",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50036,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 11340.0,
+        "best_log10": 4.054613054556888,
+        "best_hand_jokers": [
+          "j_space",
+          "j_flash",
+          "j_blue_joker",
+          "j_popcorn",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_space",
+          "j_flash",
+          "j_blue_joker",
+          "j_popcorn",
+          "j_sly"
+        ]
+      },
+      {
+        "seed": 50037,
+        "ante": 5,
+        "blinds": 13,
+        "won": false,
+        "best_hand": 9207.0,
+        "best_log10": 3.964118143151485,
+        "best_hand_jokers": [
+          "j_scary_face",
+          "j_gluttenous_joker",
+          "j_even_steven",
+          "j_ice_cream",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_scary_face",
+          "j_gluttenous_joker",
+          "j_blue_joker",
+          "j_mail",
+          "j_stuntman"
+        ]
+      },
+      {
+        "seed": 50038,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 51289.0,
+        "best_log10": 4.7100242315532626,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_splash",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_splash",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50039,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 11700.0,
+        "best_log10": 4.068185861746161,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_space",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_space",
+          "j_blue_joker",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50040,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 83160.0,
+        "best_log10": 4.919914480659432,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_swashbuckler",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_swashbuckler",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50041,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 29491.0,
+        "best_log10": 4.469689499141104,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_square",
+          "j_space",
+          "j_sly",
+          "j_gift"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_square",
+          "j_space",
+          "j_sly",
+          "j_gift"
+        ]
+      },
+      {
+        "seed": 50042,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 108168.0,
+        "best_log10": 5.0340987997825835,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_card_sharp",
+          "j_blue_joker",
+          "j_jolly",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_card_sharp",
+          "j_blue_joker",
+          "j_jolly",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50043,
+        "ante": 8,
+        "blinds": 21,
+        "won": false,
+        "best_hand": 20627.0,
+        "best_log10": 4.314436068584539,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_mad",
+          "j_ramen",
+          "j_bull",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_mad",
+          "j_bull",
+          "j_jolly"
+        ]
+      },
+      {
+        "seed": 50044,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 25630.0,
+        "best_log10": 4.408748606184244,
+        "best_hand_jokers": [
+          "j_abstract",
+          "j_stuntman",
+          "j_business",
+          "j_raised_fist",
+          "j_mr_bones"
+        ],
+        "final_jokers": [
+          "j_abstract",
+          "j_stuntman",
+          "j_business",
+          "j_raised_fist",
+          "j_fortune_teller"
+        ]
+      },
+      {
+        "seed": 50045,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 81405.0,
+        "best_log10": 4.910651080635158,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_jolly",
+          "j_card_sharp",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_jolly",
+          "j_card_sharp",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50046,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 40020.0,
+        "best_log10": 4.6022770843001926,
+        "best_hand_jokers": [
+          "j_hallucination",
+          "j_sly",
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar"
+        ],
+        "final_jokers": [
+          "j_hallucination",
+          "j_sly",
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50047,
+        "ante": 6,
+        "blinds": 16,
+        "won": false,
+        "best_hand": 13440.0,
+        "best_log10": 4.128399268717806,
+        "best_hand_jokers": [
+          "j_smiley",
+          "j_ring_master",
+          "j_swashbuckler",
+          "j_space",
+          "j_misprint"
+        ],
+        "final_jokers": [
+          "j_smiley",
+          "j_supernova",
+          "j_swashbuckler",
+          "j_space",
+          "j_misprint"
+        ]
+      },
+      {
+        "seed": 50048,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 1540.0,
+        "best_log10": 3.187520720836463,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_walkie_talkie"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_walkie_talkie",
+          "j_green_joker"
+        ]
+      },
+      {
+        "seed": 50049,
+        "ante": 1,
+        "blinds": 0,
+        "won": false,
+        "best_hand": 116.0,
+        "best_log10": 2.0644579892269186,
+        "best_hand_jokers": [],
+        "final_jokers": []
+      }
+    ]
+  },
+  {
+    "label": "exp12_v84_champ",
+    "checkpoint": "<USER_HOME>\\.gemini\\antigravity\\scratch\\balatro-bot\\runs\\exp12_ambition_v84_huber_splitadv_40M\\best_winrate.pt",
+    "ckpt_step": 2949120,
+    "n_seeds": 50,
+    "seed_range": "50000..50049",
+    "elapsed_sec": 33.9,
+    "win_rate": 0.54,
+    "wins": 27,
+    "mean_blinds": 21.1,
+    "mean_base_blinds": 19.04,
+    "mean_ante": 7.64,
+    "max_ante": 11,
+    "arith_mean_best_hand": 105609.42,
+    "median_best_hand": 47831.5,
+    "p90_best_hand": 250695.00000000003,
+    "geom_mean_best_hand": 31640.660096313746,
+    "mean_best_log10": 4.500245535293281,
+    "max_best_hand": 563937.0,
+    "max_best_log10": 5.751230589656056,
+    "max_hand_seed": 50021,
+    "max_hand_ante": 11,
+    "max_hand_jokers": [
+      "j_green_joker",
+      "j_burglar",
+      "j_constellation",
+      "j_baseball",
+      "j_ramen"
+    ],
+    "ante_hist": {
+      "1": 2,
+      "2": 5,
+      "3": 1,
+      "5": 4,
+      "6": 1,
+      "7": 8,
+      "8": 2,
+      "9": 5,
+      "10": 18,
+      "11": 4
+    },
+    "per_seed": [
+      {
+        "seed": 50000,
+        "ante": 11,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 523187.0,
+        "best_log10": 5.718656944225983,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_constellation",
+          "j_cavendish",
+          "j_duo",
+          "j_ramen",
+          "j_idol"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_constellation",
+          "j_cavendish",
+          "j_duo",
+          "j_ramen",
+          "j_idol"
+        ]
+      },
+      {
+        "seed": 50001,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 66679.0,
+        "best_log10": 4.823989077992523,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_acrobat",
+          "j_ramen",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_ramen",
+          "j_acrobat",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50002,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 119808.0,
+        "best_log10": 5.078485818385974,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_duo",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_duo",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50003,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 36237.0,
+        "best_log10": 4.559152235986675,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_duo",
+          "j_abstract"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_abstract",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50004,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 51405.0,
+        "best_log10": 4.711005363485548,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_space",
+          "j_supernova",
+          "j_scary_face"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_space",
+          "j_supernova",
+          "j_scary_face"
+        ]
+      },
+      {
+        "seed": 50005,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 27489.0,
+        "best_log10": 4.439158941284675,
+        "best_hand_jokers": [
+          "j_misprint",
+          "j_sixth_sense",
+          "j_burglar",
+          "j_raised_fist",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_misprint",
+          "j_sixth_sense",
+          "j_burglar",
+          "j_raised_fist",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50006,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 1886.0,
+        "best_log10": 3.2755416884013098,
+        "best_hand_jokers": [
+          "j_sly",
+          "j_flash",
+          "j_misprint"
+        ],
+        "final_jokers": [
+          "j_sly",
+          "j_green_joker",
+          "j_flash",
+          "j_misprint"
+        ]
+      },
+      {
+        "seed": 50007,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 23947.0,
+        "best_log10": 4.379251114199319,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_arrowhead",
+          "j_blue_joker",
+          "j_banner",
+          "j_lusty_joker"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_arrowhead",
+          "j_blue_joker",
+          "j_banner",
+          "j_lusty_joker"
+        ]
+      },
+      {
+        "seed": 50008,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 206310.0,
+        "best_log10": 5.314520279061685,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_acrobat",
+          "j_constellation",
+          "j_runner"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_acrobat",
+          "j_constellation",
+          "j_runner"
+        ]
+      },
+      {
+        "seed": 50009,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 28730.0,
+        "best_log10": 4.458335625991947,
+        "best_hand_jokers": [
+          "j_fibonacci",
+          "j_abstract",
+          "j_jolly",
+          "j_raised_fist",
+          "j_stuntman"
+        ],
+        "final_jokers": [
+          "j_fibonacci",
+          "j_abstract",
+          "j_jolly",
+          "j_raised_fist",
+          "j_stuntman"
+        ]
+      },
+      {
+        "seed": 50010,
+        "ante": 1,
+        "blinds": 1,
+        "won": false,
+        "best_hand": 316.0,
+        "best_log10": 2.499687082618404,
+        "best_hand_jokers": [],
+        "final_jokers": [
+          "j_chaos"
+        ]
+      },
+      {
+        "seed": 50011,
+        "ante": 5,
+        "blinds": 13,
+        "won": false,
+        "best_hand": 5320.0,
+        "best_log10": 3.7259116322950483,
+        "best_hand_jokers": [
+          "j_clever",
+          "j_misprint",
+          "j_joker",
+          "j_smiley"
+        ],
+        "final_jokers": [
+          "j_clever",
+          "j_misprint",
+          "j_joker",
+          "j_smiley",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50012,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 45926.0,
+        "best_log10": 4.662058621477653,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_supernova",
+          "j_flower_pot",
+          "j_burglar",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_supernova",
+          "j_flower_pot",
+          "j_burglar",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50013,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 49737.0,
+        "best_log10": 4.696679586266886,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_abstract",
+          "j_certificate",
+          "j_raised_fist",
+          "j_gift"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_abstract",
+          "j_certificate",
+          "j_raised_fist",
+          "j_gift"
+        ]
+      },
+      {
+        "seed": 50014,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 215023.0,
+        "best_log10": 5.3324849168404365,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_acrobat",
+          "j_ramen",
+          "j_space"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_acrobat",
+          "j_ramen",
+          "j_space"
+        ]
+      },
+      {
+        "seed": 50015,
+        "ante": 5,
+        "blinds": 12,
+        "won": false,
+        "best_hand": 5236.0,
+        "best_log10": 3.718999637878718,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_lusty_joker",
+          "j_mad",
+          "j_bootstraps",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_lusty_joker",
+          "j_mad",
+          "j_bootstraps",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50016,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 206346.0,
+        "best_log10": 5.314596054532722,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_banner",
+          "j_space",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_banner",
+          "j_space",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50017,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 91392.0,
+        "best_log10": 4.960908181424043,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_stuntman",
+          "j_onyx_agate",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_stuntman",
+          "j_onyx_agate",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50018,
+        "ante": 7,
+        "blinds": 19,
+        "won": false,
+        "best_hand": 22500.0,
+        "best_log10": 4.352182518111363,
+        "best_hand_jokers": [
+          "j_jolly",
+          "j_space",
+          "j_acrobat",
+          "j_abstract",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_jolly",
+          "j_space",
+          "j_acrobat",
+          "j_abstract",
+          "j_banner"
+        ]
+      },
+      {
+        "seed": 50019,
+        "ante": 10,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 141440.0,
+        "best_log10": 5.150572247668998,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_constellation",
+          "j_ramen",
+          "j_duo",
+          "j_supernova"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_constellation",
+          "j_ramen",
+          "j_duo",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50020,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 7680.0,
+        "best_log10": 3.885361220031512,
+        "best_hand_jokers": [
+          "j_riff_raff",
+          "j_raised_fist",
+          "j_gros_michel",
+          "j_burglar",
+          "j_hanging_chad"
+        ],
+        "final_jokers": [
+          "j_riff_raff",
+          "j_burglar",
+          "j_hanging_chad",
+          "j_abstract",
+          "j_banner"
+        ]
+      },
+      {
+        "seed": 50021,
+        "ante": 11,
+        "blinds": 33,
+        "won": true,
+        "best_hand": 563937.0,
+        "best_log10": 5.751230589656056,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_constellation",
+          "j_baseball",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_constellation",
+          "j_baseball",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50022,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 155394.0,
+        "best_log10": 5.191434246014464,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_raised_fist",
+          "j_stuntman",
+          "j_acrobat"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_raised_fist",
+          "j_stuntman",
+          "j_acrobat"
+        ]
+      },
+      {
+        "seed": 50023,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 196080.0,
+        "best_log10": 5.292433298244021,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_jolly",
+          "j_constellation",
+          "j_duo",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_jolly",
+          "j_constellation",
+          "j_duo",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50024,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 31239.0,
+        "best_log10": 4.494697123110737,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_popcorn"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_popcorn"
+        ]
+      },
+      {
+        "seed": 50025,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 61425.0,
+        "best_log10": 4.788345165152118,
+        "best_hand_jokers": [
+          "j_raised_fist",
+          "j_flash",
+          "j_acrobat",
+          "j_flower_pot",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_raised_fist",
+          "j_flash",
+          "j_acrobat",
+          "j_flower_pot",
+          "j_banner"
+        ]
+      },
+      {
+        "seed": 50026,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 68061.0,
+        "best_log10": 4.832898325766129,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_trousers",
+          "j_supernova",
+          "j_jolly",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_trousers",
+          "j_supernova",
+          "j_jolly",
+          "j_banner"
+        ]
+      },
+      {
+        "seed": 50027,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 71190.0,
+        "best_log10": 4.852418992937001,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_burglar",
+          "j_runner",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_burglar",
+          "j_runner",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50028,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 14766.0,
+        "best_log10": 4.169262864086446,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_blue_joker",
+          "j_burglar",
+          "j_supernova",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_blue_joker",
+          "j_burglar",
+          "j_supernova",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50029,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 176376.0,
+        "best_log10": 5.246439489091253,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_stuntman",
+          "j_card_sharp",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_stuntman",
+          "j_card_sharp",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50030,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 261630.0,
+        "best_log10": 5.4176875412097525,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_cavendish",
+          "j_banner",
+          "j_card_sharp",
+          "j_stencil"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_cavendish",
+          "j_banner",
+          "j_card_sharp",
+          "j_stencil"
+        ]
+      },
+      {
+        "seed": 50031,
+        "ante": 11,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 508032.0,
+        "best_log10": 5.705891068555032,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_duo",
+          "j_card_sharp",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_duo",
+          "j_card_sharp",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50032,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 1343.0,
+        "best_log10": 3.1280760126687155,
+        "best_hand_jokers": [
+          "j_shoot_the_moon"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50033,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 22680.0,
+        "best_log10": 4.355643050220869,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_hanging_chad",
+          "j_ice_cream",
+          "j_arrowhead"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_ice_cream",
+          "j_misprint",
+          "j_arrowhead"
+        ]
+      },
+      {
+        "seed": 50034,
+        "ante": 2,
+        "blinds": 3,
+        "won": false,
+        "best_hand": 1368.0,
+        "best_log10": 3.1360860973840974,
+        "best_hand_jokers": [
+          "j_reserved_parking"
+        ],
+        "final_jokers": [
+          "j_reserved_parking",
+          "j_chaos",
+          "j_business"
+        ]
+      },
+      {
+        "seed": 50035,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 10362.0,
+        "best_log10": 4.015443587951102,
+        "best_hand_jokers": [
+          "j_misprint",
+          "j_supernova",
+          "j_burglar",
+          "j_ring_master",
+          "j_gros_michel"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar",
+          "j_space",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50036,
+        "ante": 6,
+        "blinds": 16,
+        "won": false,
+        "best_hand": 10944.0,
+        "best_log10": 4.039176084376041,
+        "best_hand_jokers": [
+          "j_flash",
+          "j_blue_joker",
+          "j_space"
+        ],
+        "final_jokers": [
+          "j_flash",
+          "j_blue_joker",
+          "j_space"
+        ]
+      },
+      {
+        "seed": 50037,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 34072.0,
+        "best_log10": 4.532397627065692,
+        "best_hand_jokers": [
+          "j_abstract",
+          "j_supernova",
+          "j_blue_joker",
+          "j_scary_face",
+          "j_stuntman"
+        ],
+        "final_jokers": [
+          "j_scary_face",
+          "j_abstract",
+          "j_blue_joker",
+          "j_supernova",
+          "j_stuntman"
+        ]
+      },
+      {
+        "seed": 50038,
+        "ante": 1,
+        "blinds": 1,
+        "won": false,
+        "best_hand": 308.0,
+        "best_log10": 2.4885507165004443,
+        "best_hand_jokers": [],
+        "final_jokers": [
+          "j_wee"
+        ]
+      },
+      {
+        "seed": 50039,
+        "ante": 10,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 129065.0,
+        "best_log10": 5.11080848573893,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar",
+          "j_duo",
+          "j_mystic_summit"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar",
+          "j_duo",
+          "j_mystic_summit"
+        ]
+      },
+      {
+        "seed": 50040,
+        "ante": 11,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 428895.0,
+        "best_log10": 5.632350983322153,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_cavendish",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_cavendish",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50041,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 25200.0,
+        "best_log10": 4.401400540781544,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_space",
+          "j_sly",
+          "j_gift",
+          "j_seeing_double"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_space",
+          "j_sly",
+          "j_gift",
+          "j_seeing_double"
+        ]
+      },
+      {
+        "seed": 50042,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 161271.0,
+        "best_log10": 5.207556278906059,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_swashbuckler",
+          "j_jolly",
+          "j_ramen",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_swashbuckler",
+          "j_jolly",
+          "j_ramen",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50043,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 115638.0,
+        "best_log10": 5.063100571787317,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_ramen",
+          "j_raised_fist",
+          "j_card_sharp",
+          "j_cartomancer"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_ramen",
+          "j_raised_fist",
+          "j_card_sharp",
+          "j_cartomancer"
+        ]
+      },
+      {
+        "seed": 50044,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 96136.0,
+        "best_log10": 4.982886048164303,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_flash",
+          "j_duo",
+          "j_jolly"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_flash",
+          "j_duo",
+          "j_jolly"
+        ]
+      },
+      {
+        "seed": 50045,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 249480.0,
+        "best_log10": 5.397035735379094,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_astronomer",
+          "j_cavendish",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_astronomer",
+          "j_cavendish",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50046,
+        "ante": 2,
+        "blinds": 3,
+        "won": false,
+        "best_hand": 360.0,
+        "best_log10": 2.5563025007672873,
+        "best_hand_jokers": [],
+        "final_jokers": [
+          "j_burglar",
+          "j_business",
+          "j_mad"
+        ]
+      },
+      {
+        "seed": 50047,
+        "ante": 5,
+        "blinds": 13,
+        "won": false,
+        "best_hand": 5300.0,
+        "best_log10": 3.724275869600789,
+        "best_hand_jokers": [
+          "j_jolly",
+          "j_ice_cream",
+          "j_ring_master",
+          "j_ice_cream",
+          "j_swashbuckler"
+        ],
+        "final_jokers": [
+          "j_jolly",
+          "j_ring_master",
+          "j_swashbuckler",
+          "j_sly",
+          "j_space"
+        ]
+      },
+      {
+        "seed": 50048,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 1600.0,
+        "best_log10": 3.2041199826559246,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_cloud_9",
+          "j_walkie_talkie"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_green_joker",
+          "j_cloud_9"
+        ]
+      },
+      {
+        "seed": 50049,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 1725.0,
+        "best_log10": 3.2367890994092927,
+        "best_hand_jokers": [
+          "j_green_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_sly"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "exp13_drspectred",
+    "checkpoint": "<USER_HOME>\\.gemini\\antigravity\\scratch\\balatro-bot\\runs\\exp13_ambition_v9_drspectred_40M\\best_endless.pt",
+    "ckpt_step": 4423680,
+    "n_seeds": 50,
+    "seed_range": "50000..50049",
+    "elapsed_sec": 32.85,
+    "win_rate": 0.64,
+    "wins": 32,
+    "mean_blinds": 23.0,
+    "mean_base_blinds": 20.3,
+    "mean_ante": 8.06,
+    "max_ante": 11,
+    "arith_mean_best_hand": 128482.82,
+    "median_best_hand": 66153.5,
+    "p90_best_hand": 215623.3000000001,
+    "geom_mean_best_hand": 46319.40455509586,
+    "mean_best_log10": 4.665762967815703,
+    "max_best_hand": 860865.0,
+    "max_best_log10": 5.934935051161034,
+    "max_hand_seed": 50001,
+    "max_hand_ante": 11,
+    "max_hand_jokers": [
+      "j_green_joker",
+      "j_space",
+      "j_acrobat",
+      "j_duo",
+      "j_ramen"
+    ],
+    "ante_hist": {
+      "1": 2,
+      "2": 4,
+      "3": 2,
+      "5": 1,
+      "7": 4,
+      "8": 5,
+      "9": 9,
+      "10": 20,
+      "11": 3
+    },
+    "per_seed": [
+      {
+        "seed": 50000,
+        "ante": 11,
+        "blinds": 36,
+        "won": true,
+        "best_hand": 832033.0,
+        "best_log10": 5.920140551571598,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_constellation",
+          "j_duo",
+          "j_cavendish",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_constellation",
+          "j_duo",
+          "j_cavendish",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50001,
+        "ante": 11,
+        "blinds": 33,
+        "won": true,
+        "best_hand": 860865.0,
+        "best_log10": 5.934935051161034,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_space",
+          "j_acrobat",
+          "j_duo",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_space",
+          "j_acrobat",
+          "j_duo",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50002,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 117738.0,
+        "best_log10": 5.070916654235272,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_duo",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_duo",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50003,
+        "ante": 9,
+        "blinds": 24,
+        "won": true,
+        "best_hand": 27391.0,
+        "best_log10": 4.437607887914937,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_duo",
+          "j_abstract",
+          "j_blue_joker",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_duo",
+          "j_abstract",
+          "j_blue_joker",
+          "j_banner"
+        ]
+      },
+      {
+        "seed": 50004,
+        "ante": 2,
+        "blinds": 4,
+        "won": false,
+        "best_hand": 840.0,
+        "best_log10": 2.9242792860618816,
+        "best_hand_jokers": [
+          "j_hanging_chad"
+        ],
+        "final_jokers": [
+          "j_hanging_chad",
+          "j_gluttenous_joker"
+        ]
+      },
+      {
+        "seed": 50005,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 17820.0,
+        "best_log10": 4.250907699700856,
+        "best_hand_jokers": [
+          "j_misprint",
+          "j_swashbuckler",
+          "j_pareidolia",
+          "j_astronomer",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_pareidolia",
+          "j_sixth_sense",
+          "j_burglar",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50006,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 54849.0,
+        "best_log10": 4.739168713981088,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_sly",
+          "j_flash",
+          "j_seeing_double",
+          "j_banner",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_flash",
+          "j_banner",
+          "j_blue_joker",
+          "j_burglar",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50007,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 39852.0,
+        "best_log10": 4.60045012164601,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_arrowhead",
+          "j_supernova",
+          "j_green_joker",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_arrowhead",
+          "j_supernova",
+          "j_green_joker",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50008,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 199920.0,
+        "best_log10": 5.300856243118393,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_stuntman",
+          "j_seeing_double",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_stuntman",
+          "j_seeing_double",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50009,
+        "ante": 3,
+        "blinds": 6,
+        "won": false,
+        "best_hand": 6732.0,
+        "best_log10": 3.8281441073037863,
+        "best_hand_jokers": [
+          "j_sly",
+          "j_fibonacci",
+          "j_wily"
+        ],
+        "final_jokers": [
+          "j_sly",
+          "j_fibonacci"
+        ]
+      },
+      {
+        "seed": 50010,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 116034.0,
+        "best_log10": 5.0645852637857365,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_stuntman",
+          "j_blue_joker",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_stuntman",
+          "j_blue_joker",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50011,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 1680.0,
+        "best_log10": 3.225309281725863,
+        "best_hand_jokers": [
+          "j_popcorn"
+        ],
+        "final_jokers": [
+          "j_popcorn",
+          "j_greedy_joker"
+        ]
+      },
+      {
+        "seed": 50012,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 52271.0,
+        "best_log10": 4.718260808694032,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_swashbuckler",
+          "j_burglar",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_swashbuckler",
+          "j_burglar",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50013,
+        "ante": 8,
+        "blinds": 26,
+        "won": false,
+        "best_hand": 68062.0,
+        "best_log10": 4.832904706678715,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_misprint",
+          "j_certificate",
+          "j_gift"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_misprint",
+          "j_certificate",
+          "j_gift"
+        ]
+      },
+      {
+        "seed": 50014,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 289993.0,
+        "best_log10": 5.462387514802183,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_ramen",
+          "j_supernova",
+          "j_acrobat",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_ramen",
+          "j_supernova",
+          "j_acrobat",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50015,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 32508.0,
+        "best_log10": 4.511990251080793,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_burglar",
+          "j_misprint",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50016,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 171738.0,
+        "best_log10": 5.234866400952236,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_space",
+          "j_banner",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_space",
+          "j_banner",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50017,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 58028.0,
+        "best_log10": 4.763637602376833,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_sly",
+          "j_burglar",
+          "j_ramen",
+          "j_abstract"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_sly",
+          "j_burglar",
+          "j_ramen",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50018,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 15792.0,
+        "best_log10": 4.198437135325562,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_swashbuckler",
+          "j_gros_michel",
+          "j_misprint",
+          "j_reserved_parking"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_swashbuckler",
+          "j_misprint",
+          "j_reserved_parking",
+          "j_hallucination"
+        ]
+      },
+      {
+        "seed": 50019,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 94136.0,
+        "best_log10": 4.973755740445672,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_acrobat",
+          "j_ramen",
+          "j_duo",
+          "j_supernova"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_acrobat",
+          "j_ramen",
+          "j_duo",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50020,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 35280.0,
+        "best_log10": 4.547528576459782,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_space",
+          "j_raised_fist",
+          "j_abstract"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_space",
+          "j_raised_fist",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50021,
+        "ante": 10,
+        "blinds": 32,
+        "won": true,
+        "best_hand": 180245.0,
+        "best_log10": 5.255863226220717,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_constellation",
+          "j_supernova",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_constellation",
+          "j_supernova",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50022,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 138510.0,
+        "best_log10": 5.141481129270804,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_marble",
+          "j_raised_fist",
+          "j_stuntman",
+          "j_acrobat"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_marble",
+          "j_raised_fist",
+          "j_stuntman",
+          "j_acrobat"
+        ]
+      },
+      {
+        "seed": 50023,
+        "ante": 8,
+        "blinds": 26,
+        "won": false,
+        "best_hand": 59500.0,
+        "best_log10": 4.77451696572855,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_jolly",
+          "j_brainstorm",
+          "j_misprint",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_jolly",
+          "j_brainstorm",
+          "j_misprint",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50024,
+        "ante": 9,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 127776.0,
+        "best_log10": 5.106449288514243,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_sly",
+          "j_burglar",
+          "j_blue_joker",
+          "j_loyalty_card"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_sly",
+          "j_burglar",
+          "j_blue_joker",
+          "j_loyalty_card"
+        ]
+      },
+      {
+        "seed": 50025,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 59040.0,
+        "best_log10": 4.771146348814985,
+        "best_hand_jokers": [
+          "j_raised_fist",
+          "j_flash",
+          "j_joker",
+          "j_acrobat",
+          "j_flower_pot"
+        ],
+        "final_jokers": [
+          "j_raised_fist",
+          "j_flash",
+          "j_joker",
+          "j_acrobat",
+          "j_flower_pot"
+        ]
+      },
+      {
+        "seed": 50026,
+        "ante": 1,
+        "blinds": 1,
+        "won": false,
+        "best_hand": 316.0,
+        "best_log10": 2.499687082618404,
+        "best_hand_jokers": [],
+        "final_jokers": []
+      },
+      {
+        "seed": 50027,
+        "ante": 10,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 147096.0,
+        "best_log10": 5.167600863063716,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_burglar",
+          "j_card_sharp",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_burglar",
+          "j_card_sharp",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50028,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 33901.0,
+        "best_log10": 4.530212509060796,
+        "best_hand_jokers": [
+          "j_blue_joker",
+          "j_green_joker",
+          "j_abstract",
+          "j_supernova",
+          "j_burglar"
+        ],
+        "final_jokers": [
+          "j_blue_joker",
+          "j_green_joker",
+          "j_abstract",
+          "j_supernova",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50029,
+        "ante": 10,
+        "blinds": 31,
+        "won": true,
+        "best_hand": 162681.0,
+        "best_log10": 5.21133683334865,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_ramen",
+          "j_clever",
+          "j_card_sharp",
+          "j_joker"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_ramen",
+          "j_clever",
+          "j_card_sharp",
+          "j_joker"
+        ]
+      },
+      {
+        "seed": 50030,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 207360.0,
+        "best_log10": 5.3167249841904995,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_banner",
+          "j_cavendish",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_banner",
+          "j_cavendish",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50031,
+        "ante": 10,
+        "blinds": 35,
+        "won": true,
+        "best_hand": 623664.0,
+        "best_log10": 5.794950675825092,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_duo",
+          "j_card_sharp",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_duo",
+          "j_card_sharp",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50032,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 1693.0,
+        "best_log10": 3.2286569581089353,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_shoot_the_moon",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_shoot_the_moon",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50033,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 97156.0,
+        "best_log10": 4.987469626206295,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_stuntman",
+          "j_mad",
+          "j_seeing_double"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_stuntman",
+          "j_mad",
+          "j_seeing_double"
+        ]
+      },
+      {
+        "seed": 50034,
+        "ante": 1,
+        "blinds": 2,
+        "won": false,
+        "best_hand": 1368.0,
+        "best_log10": 3.1360860973840974,
+        "best_hand_jokers": [
+          "j_reserved_parking"
+        ],
+        "final_jokers": [
+          "j_reserved_parking",
+          "j_chaos"
+        ]
+      },
+      {
+        "seed": 50035,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 11880.0,
+        "best_log10": 4.074816440645175,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_space"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_space"
+        ]
+      },
+      {
+        "seed": 50036,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 68012.0,
+        "best_log10": 4.8325855461473495,
+        "best_hand_jokers": [
+          "j_space",
+          "j_flash",
+          "j_supernova",
+          "j_banner",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_space",
+          "j_flash",
+          "j_supernova",
+          "j_banner",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50037,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 5214.0,
+        "best_log10": 3.71717102683231,
+        "best_hand_jokers": [
+          "j_clever",
+          "j_even_steven",
+          "j_scary_face",
+          "j_ice_cream"
+        ],
+        "final_jokers": [
+          "j_clever",
+          "j_even_steven",
+          "j_scary_face",
+          "j_ice_cream"
+        ]
+      },
+      {
+        "seed": 50038,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 62821.0,
+        "best_log10": 4.798104845322997,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_photograph",
+          "j_banner",
+          "j_ramen",
+          "j_splash"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_photograph",
+          "j_banner",
+          "j_ramen",
+          "j_splash"
+        ]
+      },
+      {
+        "seed": 50039,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 79248.0,
+        "best_log10": 4.898988310638381,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_space",
+          "j_burglar",
+          "j_flash",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_space",
+          "j_burglar",
+          "j_flash",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50040,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 87822.0,
+        "best_log10": 4.943603323215572,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_cavendish",
+          "j_space"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_cavendish",
+          "j_space"
+        ]
+      },
+      {
+        "seed": 50041,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 29640.0,
+        "best_log10": 4.471878199307291,
+        "best_hand_jokers": [
+          "j_faceless",
+          "j_trousers",
+          "j_space",
+          "j_sly",
+          "j_gift"
+        ],
+        "final_jokers": [
+          "j_faceless",
+          "j_trousers",
+          "j_space",
+          "j_sly",
+          "j_gift"
+        ]
+      },
+      {
+        "seed": 50042,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 79912.0,
+        "best_log10": 4.902612000120848,
+        "best_hand_jokers": [
+          "j_jolly",
+          "j_blue_joker",
+          "j_ramen",
+          "j_stuntman",
+          "j_card_sharp",
+          "j_supernova"
+        ],
+        "final_jokers": [
+          "j_jolly",
+          "j_blue_joker",
+          "j_ramen",
+          "j_stuntman",
+          "j_card_sharp",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50043,
+        "ante": 10,
+        "blinds": 31,
+        "won": true,
+        "best_hand": 117801.0,
+        "best_log10": 5.071148977145808,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_ramen",
+          "j_mr_bones",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_ramen",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50044,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 64295.0,
+        "best_log10": 4.808177200656084,
+        "best_hand_jokers": [
+          "j_stuntman",
+          "j_flash",
+          "j_abstract",
+          "j_cavendish",
+          "j_jolly"
+        ],
+        "final_jokers": [
+          "j_stuntman",
+          "j_flash",
+          "j_abstract",
+          "j_cavendish",
+          "j_jolly"
+        ]
+      },
+      {
+        "seed": 50045,
+        "ante": 11,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 577332.0,
+        "best_log10": 5.761425629970941,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_stuntman",
+          "j_cavendish",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_stuntman",
+          "j_cavendish",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50046,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 101007.0,
+        "best_log10": 5.004351472357192,
+        "best_hand_jokers": [
+          "j_flash",
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_flash",
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50047,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 7030.0,
+        "best_log10": 3.846955325019824,
+        "best_hand_jokers": [
+          "j_space",
+          "j_jolly",
+          "j_swashbuckler",
+          "j_misprint",
+          "j_ice_cream"
+        ],
+        "final_jokers": [
+          "j_space",
+          "j_jolly",
+          "j_swashbuckler",
+          "j_misprint",
+          "j_ice_cream"
+        ]
+      },
+      {
+        "seed": 50048,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 2520.0,
+        "best_log10": 3.401400540781544,
+        "best_hand_jokers": [
+          "j_cloud_9",
+          "j_swashbuckler",
+          "j_walkie_talkie"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_green_joker",
+          "j_cloud_9"
+        ]
+      },
+      {
+        "seed": 50049,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 195739.0,
+        "best_log10": 5.29167736524578,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_raised_fist",
+          "j_duo",
+          "j_card_sharp",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_raised_fist",
+          "j_duo",
+          "j_card_sharp",
+          "j_ramen"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "exp18_v102_consolidate",
+    "checkpoint": "<USER_HOME>\\.gemini\\antigravity\\scratch\\balatro-bot\\runs\\exp18_ambition_v102_consolidate_real_40M\\best_winrate.pt",
+    "ckpt_step": 4423680,
+    "n_seeds": 50,
+    "seed_range": "50000..50049",
+    "elapsed_sec": 37.01,
+    "win_rate": 0.48,
+    "wins": 24,
+    "mean_blinds": 20.88,
+    "mean_base_blinds": 18.98,
+    "mean_ante": 7.3,
+    "max_ante": 10,
+    "arith_mean_best_hand": 67327.56,
+    "median_best_hand": 42984.0,
+    "p90_best_hand": 170552.7,
+    "geom_mean_best_hand": 30936.513395113587,
+    "mean_best_log10": 4.4904713662933124,
+    "max_best_hand": 303362.0,
+    "max_best_log10": 5.481961178876922,
+    "max_hand_seed": 50014,
+    "max_hand_ante": 10,
+    "max_hand_jokers": [
+      "j_green_joker",
+      "j_ramen",
+      "j_supernova",
+      "j_acrobat",
+      "j_card_sharp"
+    ],
+    "ante_hist": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 2,
+      "9": 9,
+      "10": 15
+    },
+    "per_seed": [
+      {
+        "seed": 50000,
+        "ante": 9,
+        "blinds": 32,
+        "won": true,
+        "best_hand": 166468.0,
+        "best_log10": 5.221330761811827,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_cavendish",
+          "j_matador",
+          "j_duo",
+          "j_abstract"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_cavendish",
+          "j_matador",
+          "j_duo",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50001,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 67609.0,
+        "best_log10": 4.830004512364254,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_acrobat",
+          "j_supernova",
+          "j_duo",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_acrobat",
+          "j_supernova",
+          "j_duo",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50002,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 114840.0,
+        "best_log10": 5.060093183824469,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_card_sharp",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_blue_joker",
+          "j_card_sharp",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50003,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 14504.0,
+        "best_log10": 4.161487791087453,
+        "best_hand_jokers": [
+          "j_abstract",
+          "j_raised_fist",
+          "j_mr_bones",
+          "j_banner",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_abstract",
+          "j_raised_fist",
+          "j_banner",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50004,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 7636.0,
+        "best_log10": 3.8828659197216293,
+        "best_hand_jokers": [
+          "j_hanging_chad",
+          "j_photograph",
+          "j_gluttenous_joker",
+          "j_smiley",
+          "j_jolly"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_jolly",
+          "j_smiley",
+          "j_scary_face",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50005,
+        "ante": 7,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 28050.0,
+        "best_log10": 4.44793286559218,
+        "best_hand_jokers": [
+          "j_astronomer",
+          "j_burglar",
+          "j_idol",
+          "j_card_sharp",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_astronomer",
+          "j_burglar",
+          "j_idol",
+          "j_card_sharp",
+          "j_faceless"
+        ]
+      },
+      {
+        "seed": 50006,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 33672.0,
+        "best_log10": 4.527268912739966,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_flash",
+          "j_blue_joker",
+          "j_mr_bones"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_flash",
+          "j_blue_joker",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50007,
+        "ante": 9,
+        "blinds": 32,
+        "won": true,
+        "best_hand": 73584.0,
+        "best_log10": 4.866783392229962,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_banner",
+          "j_arrowhead",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_banner",
+          "j_arrowhead",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50008,
+        "ante": 3,
+        "blinds": 6,
+        "won": false,
+        "best_hand": 3480.0,
+        "best_log10": 3.5415792439465807,
+        "best_hand_jokers": [
+          "j_business",
+          "j_fibonacci",
+          "j_runner"
+        ],
+        "final_jokers": [
+          "j_business",
+          "j_fibonacci",
+          "j_runner"
+        ]
+      },
+      {
+        "seed": 50009,
+        "ante": 6,
+        "blinds": 16,
+        "won": false,
+        "best_hand": 11136.0,
+        "best_log10": 4.046729222266487,
+        "best_hand_jokers": [
+          "j_sly",
+          "j_fibonacci",
+          "j_abstract",
+          "j_misprint",
+          "j_constellation"
+        ],
+        "final_jokers": [
+          "j_sly",
+          "j_fibonacci",
+          "j_abstract",
+          "j_misprint",
+          "j_constellation"
+        ]
+      },
+      {
+        "seed": 50010,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 102243.0,
+        "best_log10": 5.009633584010051,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_stuntman",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_stuntman",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50011,
+        "ante": 5,
+        "blinds": 13,
+        "won": false,
+        "best_hand": 5350.0,
+        "best_log10": 3.7283537820212285,
+        "best_hand_jokers": [
+          "j_smiley",
+          "j_greedy_joker",
+          "j_misprint",
+          "j_joker",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_smiley",
+          "j_greedy_joker",
+          "j_misprint",
+          "j_joker",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50012,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 187617.0,
+        "best_log10": 5.273272187303679,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_green_joker",
+          "j_burglar",
+          "j_ramen",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_green_joker",
+          "j_burglar",
+          "j_ramen",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50013,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 24966.0,
+        "best_log10": 4.397348966176591,
+        "best_hand_jokers": [
+          "j_certificate",
+          "j_green_joker",
+          "j_red_card",
+          "j_abstract",
+          "j_arrowhead"
+        ],
+        "final_jokers": [
+          "j_red_card",
+          "j_green_joker",
+          "j_abstract",
+          "j_certificate",
+          "j_arrowhead"
+        ]
+      },
+      {
+        "seed": 50014,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 303362.0,
+        "best_log10": 5.481961178876922,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_ramen",
+          "j_supernova",
+          "j_acrobat",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_ramen",
+          "j_supernova",
+          "j_acrobat",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50015,
+        "ante": 4,
+        "blinds": 10,
+        "won": false,
+        "best_hand": 2660.0,
+        "best_log10": 3.424881636631067,
+        "best_hand_jokers": [
+          "j_mad",
+          "j_banner",
+          "j_bootstraps",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_mad",
+          "j_banner",
+          "j_bootstraps",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50016,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 166800.0,
+        "best_log10": 5.22219604630172,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_banner",
+          "j_blue_joker",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_banner",
+          "j_blue_joker",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50017,
+        "ante": 4,
+        "blinds": 11,
+        "won": false,
+        "best_hand": 3808.0,
+        "best_log10": 3.580696939712437,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_blue_joker",
+          "j_burglar",
+          "j_ticket"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_blue_joker",
+          "j_burglar",
+          "j_ticket"
+        ]
+      },
+      {
+        "seed": 50018,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 15351.0,
+        "best_log10": 4.18613667169178,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_swashbuckler",
+          "j_gros_michel",
+          "j_misprint",
+          "j_reserved_parking"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_swashbuckler",
+          "j_gros_michel",
+          "j_misprint",
+          "j_reserved_parking"
+        ]
+      },
+      {
+        "seed": 50019,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 146784.0,
+        "best_log10": 5.166678718451888,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_duo",
+          "j_ramen",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_duo",
+          "j_ramen",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50020,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 60741.0,
+        "best_log10": 4.783481937580714,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_hanging_chad",
+          "j_blue_joker",
+          "j_misprint"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_hanging_chad",
+          "j_blue_joker",
+          "j_misprint"
+        ]
+      },
+      {
+        "seed": 50021,
+        "ante": 10,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 67177.0,
+        "best_log10": 4.827220605154091,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_supernova",
+          "j_ramen",
+          "j_golden"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_ramen",
+          "j_green_joker",
+          "j_supernova",
+          "j_baseball"
+        ]
+      },
+      {
+        "seed": 50022,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 120156.0,
+        "best_log10": 5.079745462213,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_raised_fist",
+          "j_banner",
+          "j_blue_joker",
+          "j_stuntman",
+          "j_acrobat"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_stuntman",
+          "j_acrobat",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50023,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 172368.0,
+        "best_log10": 5.23645664250166,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_misprint",
+          "j_duo",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_misprint",
+          "j_duo",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50024,
+        "ante": 9,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 49560.0,
+        "best_log10": 4.695131297704026,
+        "best_hand_jokers": [
+          "j_sly",
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_popcorn"
+        ],
+        "final_jokers": [
+          "j_sly",
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50025,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 28875.0,
+        "best_log10": 4.460521992900201,
+        "best_hand_jokers": [
+          "j_jolly",
+          "j_raised_fist",
+          "j_acrobat",
+          "j_flower_pot",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_raised_fist",
+          "j_acrobat",
+          "j_flower_pot",
+          "j_banner",
+          "j_joker"
+        ]
+      },
+      {
+        "seed": 50026,
+        "ante": 2,
+        "blinds": 4,
+        "won": false,
+        "best_hand": 560.0,
+        "best_log10": 2.7481880270062002,
+        "best_hand_jokers": [
+          "j_sly"
+        ],
+        "final_jokers": [
+          "j_sly"
+        ]
+      },
+      {
+        "seed": 50027,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 114639.0,
+        "best_log10": 5.059332389039881,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_banner",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_banner",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50028,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 11515.0,
+        "best_log10": 4.06126394230025,
+        "best_hand_jokers": [
+          "j_chaos",
+          "j_green_joker",
+          "j_abstract",
+          "j_blue_joker",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_abstract",
+          "j_burglar",
+          "j_blue_joker",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50029,
+        "ante": 10,
+        "blinds": 31,
+        "won": true,
+        "best_hand": 184211.0,
+        "best_log10": 5.26531556015325,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_stuntman",
+          "j_ramen",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_stuntman",
+          "j_ramen",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50030,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 31842.0,
+        "best_log10": 4.503000338013029,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_gros_michel",
+          "j_misprint",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_gros_michel",
+          "j_blue_joker",
+          "j_glass",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50031,
+        "ante": 8,
+        "blinds": 26,
+        "won": false,
+        "best_hand": 50632.0,
+        "best_log10": 4.70442508266649,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_superposition",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_superposition",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50032,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 170351.0,
+        "best_log10": 5.2313446873210205,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_green_joker",
+          "j_ramen",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_green_joker",
+          "j_ramen",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50033,
+        "ante": 4,
+        "blinds": 11,
+        "won": false,
+        "best_hand": 4030.0,
+        "best_log10": 3.6053050461411096,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_ice_cream",
+          "j_supernova",
+          "j_hanging_chad"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_hanging_chad"
+        ]
+      },
+      {
+        "seed": 50034,
+        "ante": 1,
+        "blinds": 2,
+        "won": false,
+        "best_hand": 1273.0,
+        "best_log10": 3.1048284036536553,
+        "best_hand_jokers": [],
+        "final_jokers": [
+          "j_chaos"
+        ]
+      },
+      {
+        "seed": 50035,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 26975.0,
+        "best_log10": 4.430961453354948,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_misprint",
+          "j_banner",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_misprint",
+          "j_banner",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50036,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 8580.0,
+        "best_log10": 3.9334872878487053,
+        "best_hand_jokers": [
+          "j_zany",
+          "j_credit_card",
+          "j_blueprint",
+          "j_riff_raff",
+          "j_scary_face"
+        ],
+        "final_jokers": [
+          "j_space",
+          "j_flash",
+          "j_blueprint",
+          "j_blue_joker",
+          "j_sly"
+        ]
+      },
+      {
+        "seed": 50037,
+        "ante": 10,
+        "blinds": 31,
+        "won": true,
+        "best_hand": 94500.0,
+        "best_log10": 4.975431808509263,
+        "best_hand_jokers": [
+          "j_flash",
+          "j_abstract",
+          "j_stuntman",
+          "j_scary_face",
+          "j_mr_bones"
+        ],
+        "final_jokers": [
+          "j_flash",
+          "j_stuntman",
+          "j_scary_face",
+          "j_burglar",
+          "j_walkie_talkie"
+        ]
+      },
+      {
+        "seed": 50038,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 88880.0,
+        "best_log10": 4.948804045932811,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_supernova",
+          "j_acrobat",
+          "j_splash",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_supernova",
+          "j_acrobat",
+          "j_splash",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50039,
+        "ante": 5,
+        "blinds": 13,
+        "won": false,
+        "best_hand": 9273.0,
+        "best_log10": 3.9672202597829673,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_space",
+          "j_delayed_grat",
+          "j_faceless",
+          "j_mr_bones"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_space",
+          "j_delayed_grat"
+        ]
+      },
+      {
+        "seed": 50040,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 127705.0,
+        "best_log10": 5.10620790141298,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_cavendish",
+          "j_scary_face"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_cavendish",
+          "j_scary_face"
+        ]
+      },
+      {
+        "seed": 50041,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 37202.0,
+        "best_log10": 4.570566288419948,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_space",
+          "j_faceless",
+          "j_raised_fist",
+          "j_sly"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_space",
+          "j_faceless",
+          "j_raised_fist",
+          "j_sly"
+        ]
+      },
+      {
+        "seed": 50042,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 71876.0,
+        "best_log10": 4.856583900013662,
+        "best_hand_jokers": [
+          "j_blue_joker",
+          "j_jolly",
+          "j_banner",
+          "j_card_sharp",
+          "j_blueprint",
+          "j_supernova",
+          "j_wrathful_joker"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_jolly",
+          "j_card_sharp",
+          "j_blueprint",
+          "j_wrathful_joker",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50043,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 55266.0,
+        "best_log10": 4.74245803268758,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_mad",
+          "j_arrowhead",
+          "j_card_sharp",
+          "j_bull"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_arrowhead",
+          "j_wee",
+          "j_card_sharp",
+          "j_seeing_double"
+        ]
+      },
+      {
+        "seed": 50044,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 42408.0,
+        "best_log10": 4.62744779121837,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_raised_fist",
+          "j_stuntman",
+          "j_jolly"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_raised_fist",
+          "j_stuntman",
+          "j_jolly"
+        ]
+      },
+      {
+        "seed": 50045,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 191160.0,
+        "best_log10": 5.281397021848757,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_stuntman",
+          "j_constellation",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_stuntman",
+          "j_constellation",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50046,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 43560.0,
+        "best_log10": 4.6390878710837375,
+        "best_hand_jokers": [
+          "j_flash",
+          "j_supernova",
+          "j_burglar",
+          "j_sly",
+          "j_green_joker"
+        ],
+        "final_jokers": [
+          "j_flash",
+          "j_supernova",
+          "j_burglar",
+          "j_sly",
+          "j_green_joker"
+        ]
+      },
+      {
+        "seed": 50047,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 16023.0,
+        "best_log10": 4.204743832688799,
+        "best_hand_jokers": [
+          "j_space",
+          "j_swashbuckler",
+          "j_blue_joker",
+          "j_smiley",
+          "j_misprint"
+        ],
+        "final_jokers": [
+          "j_space",
+          "j_swashbuckler",
+          "j_blue_joker",
+          "j_smiley",
+          "j_misprint"
+        ]
+      },
+      {
+        "seed": 50048,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 2520.0,
+        "best_log10": 3.401400540781544,
+        "best_hand_jokers": [
+          "j_walkie_talkie",
+          "j_swashbuckler",
+          "j_cloud_9"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_cloud_9",
+          "j_green_joker"
+        ]
+      },
+      {
+        "seed": 50049,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 2600.0,
+        "best_log10": 3.4149733479708178,
+        "best_hand_jokers": [
+          "j_green_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_sly"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "exp19_v11_explabs_best_endless",
+    "checkpoint": "<USER_HOME>\\.gemini\\antigravity\\scratch\\balatro-bot\\runs\\exp19_ambition_v11_exponential_labs_40M\\best_endless.pt",
+    "ckpt_step": 1474560,
+    "n_seeds": 50,
+    "seed_range": "50000..50049",
+    "elapsed_sec": 39.25,
+    "win_rate": 0.48,
+    "wins": 24,
+    "mean_blinds": 22.3,
+    "mean_base_blinds": 20.36,
+    "mean_ante": 7.74,
+    "max_ante": 11,
+    "arith_mean_best_hand": 90381.7,
+    "median_best_hand": 42109.5,
+    "p90_best_hand": 182135.40000000005,
+    "geom_mean_best_hand": 41576.01318269314,
+    "mean_best_log10": 4.618842841518526,
+    "max_best_hand": 688125.0,
+    "max_best_log10": 5.837667336315827,
+    "max_hand_seed": 50045,
+    "max_hand_ante": 11,
+    "max_hand_jokers": [
+      "j_supernova",
+      "j_green_joker",
+      "j_card_sharp",
+      "j_cavendish",
+      "j_constellation"
+    ],
+    "ante_hist": {
+      "1": 3,
+      "3": 2,
+      "5": 3,
+      "6": 3,
+      "7": 7,
+      "8": 8,
+      "9": 9,
+      "10": 14,
+      "11": 1
+    },
+    "per_seed": [
+      {
+        "seed": 50000,
+        "ante": 9,
+        "blinds": 32,
+        "won": true,
+        "best_hand": 122472.0,
+        "best_log10": 5.088036810043837,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_cavendish",
+          "j_matador",
+          "j_raised_fist",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_cavendish",
+          "j_matador",
+          "j_raised_fist",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50001,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 39167.0,
+        "best_log10": 4.592920307995615,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_space",
+          "j_acrobat",
+          "j_ramen",
+          "j_duo",
+          "j_photograph"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_space",
+          "j_acrobat",
+          "j_ramen",
+          "j_duo",
+          "j_photograph"
+        ]
+      },
+      {
+        "seed": 50002,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 219390.0,
+        "best_log10": 5.34121682814391,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_card_sharp",
+          "j_space",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_card_sharp",
+          "j_space",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50003,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 22932.0,
+        "best_log10": 4.360441933102638,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_abstract",
+          "j_banner",
+          "j_duo",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_duo",
+          "j_banner",
+          "j_blue_joker",
+          "j_green_joker",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50004,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 27013.0,
+        "best_log10": 4.4315728185856536,
+        "best_hand_jokers": [
+          "j_hanging_chad",
+          "j_photograph",
+          "j_gluttenous_joker",
+          "j_brainstorm",
+          "j_jolly"
+        ],
+        "final_jokers": [
+          "j_hanging_chad",
+          "j_photograph",
+          "j_brainstorm",
+          "j_jolly",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50005,
+        "ante": 7,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 34977.0,
+        "best_log10": 4.543782557020339,
+        "best_hand_jokers": [
+          "j_misprint",
+          "j_burglar",
+          "j_astronomer",
+          "j_card_sharp",
+          "j_seeing_double"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_astronomer",
+          "j_card_sharp",
+          "j_seeing_double",
+          "j_acrobat"
+        ]
+      },
+      {
+        "seed": 50006,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 38040.0,
+        "best_log10": 4.580240508265376,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_flash",
+          "j_banner",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_flash",
+          "j_banner",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50007,
+        "ante": 8,
+        "blinds": 26,
+        "won": false,
+        "best_hand": 42738.0,
+        "best_log10": 4.630814194728213,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_banner",
+          "j_arrowhead",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_banner",
+          "j_arrowhead",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50008,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 116550.0,
+        "best_log10": 5.066512277856596,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_runner",
+          "j_cavendish",
+          "j_seeing_double"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_runner",
+          "j_cavendish",
+          "j_seeing_double"
+        ]
+      },
+      {
+        "seed": 50009,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 9000.0,
+        "best_log10": 3.9542425094393248,
+        "best_hand_jokers": [
+          "j_sly",
+          "j_misprint",
+          "j_fibonacci",
+          "j_smiley"
+        ],
+        "final_jokers": [
+          "j_sly",
+          "j_misprint",
+          "j_fibonacci",
+          "j_smiley",
+          "j_constellation"
+        ]
+      },
+      {
+        "seed": 50010,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 40426.0,
+        "best_log10": 4.6066607716609465,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_stuntman",
+          "j_blue_joker",
+          "j_popcorn"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_stuntman",
+          "j_blue_joker",
+          "j_popcorn"
+        ]
+      },
+      {
+        "seed": 50011,
+        "ante": 5,
+        "blinds": 16,
+        "won": false,
+        "best_hand": 6000.0,
+        "best_log10": 3.7781512503836434,
+        "best_hand_jokers": [
+          "j_smiley",
+          "j_greedy_joker",
+          "j_misprint",
+          "j_mystic_summit"
+        ],
+        "final_jokers": [
+          "j_smiley",
+          "j_greedy_joker",
+          "j_misprint",
+          "j_mystic_summit",
+          "j_photograph"
+        ]
+      },
+      {
+        "seed": 50012,
+        "ante": 10,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 114911.0,
+        "best_log10": 5.0603616040637425,
+        "best_hand_jokers": [
+          "j_ramen",
+          "j_green_joker",
+          "j_burglar",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_ramen",
+          "j_green_joker",
+          "j_burglar",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50013,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 65340.0,
+        "best_log10": 4.815179130139419,
+        "best_hand_jokers": [
+          "j_red_card",
+          "j_green_joker",
+          "j_certificate",
+          "j_luchador",
+          "j_arrowhead"
+        ],
+        "final_jokers": [
+          "j_red_card",
+          "j_green_joker",
+          "j_certificate",
+          "j_luchador",
+          "j_arrowhead"
+        ]
+      },
+      {
+        "seed": 50014,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 103691.0,
+        "best_log10": 5.015741062850367,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_acrobat",
+          "j_ramen",
+          "j_blueprint"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_acrobat",
+          "j_ramen",
+          "j_blueprint"
+        ]
+      },
+      {
+        "seed": 50015,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 53040.0,
+        "best_log10": 4.7246035153967165,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50016,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 23600.0,
+        "best_log10": 4.372912002970106,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_supernova",
+          "j_space",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_supernova",
+          "j_space",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50017,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 56865.0,
+        "best_log10": 4.754845043482116,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_supernova",
+          "j_ramen",
+          "j_abstract"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_supernova",
+          "j_ramen",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50018,
+        "ante": 7,
+        "blinds": 19,
+        "won": false,
+        "best_hand": 33930.0,
+        "best_log10": 4.530583859645118,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_misprint",
+          "j_abstract",
+          "j_gros_michel",
+          "j_acrobat"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_misprint",
+          "j_gros_michel",
+          "j_abstract",
+          "j_acrobat"
+        ]
+      },
+      {
+        "seed": 50019,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 135000.0,
+        "best_log10": 5.1303337684950066,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_acrobat",
+          "j_duo",
+          "j_ramen",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_acrobat",
+          "j_duo",
+          "j_ramen",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50020,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 51688.0,
+        "best_log10": 4.713389728032112,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_hanging_chad",
+          "j_blue_joker",
+          "j_misprint"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_hanging_chad",
+          "j_blue_joker",
+          "j_misprint"
+        ]
+      },
+      {
+        "seed": 50021,
+        "ante": 10,
+        "blinds": 35,
+        "won": true,
+        "best_hand": 273596.0,
+        "best_log10": 5.4371097436671345,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_supernova",
+          "j_ramen",
+          "j_baseball"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_supernova",
+          "j_ramen",
+          "j_baseball"
+        ]
+      },
+      {
+        "seed": 50022,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 149971.0,
+        "best_log10": 5.176007287338319,
+        "best_hand_jokers": [
+          "j_raised_fist",
+          "j_green_joker",
+          "j_banner",
+          "j_blue_joker",
+          "j_stuntman",
+          "j_acrobat"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_banner",
+          "j_blue_joker",
+          "j_stuntman",
+          "j_acrobat",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50023,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 145125.0,
+        "best_log10": 5.16174223274663,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_abstract",
+          "j_duo",
+          "j_brainstorm",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_abstract",
+          "j_duo",
+          "j_brainstorm",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50024,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 39359.0,
+        "best_log10": 4.595044055714615,
+        "best_hand_jokers": [
+          "j_sly",
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_sly",
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50025,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 31500.0,
+        "best_log10": 4.498310553789601,
+        "best_hand_jokers": [
+          "j_raised_fist",
+          "j_flower_pot",
+          "j_banner",
+          "j_acrobat",
+          "j_brainstorm"
+        ],
+        "final_jokers": [
+          "j_raised_fist",
+          "j_flower_pot",
+          "j_banner",
+          "j_acrobat",
+          "j_brainstorm"
+        ]
+      },
+      {
+        "seed": 50026,
+        "ante": 1,
+        "blinds": 1,
+        "won": false,
+        "best_hand": 316.0,
+        "best_log10": 2.499687082618404,
+        "best_hand_jokers": [],
+        "final_jokers": []
+      },
+      {
+        "seed": 50027,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 135024.0,
+        "best_log10": 5.1304109695407885,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_banner",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_banner",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50028,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 16878.0,
+        "best_log10": 4.227320982548845,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_blue_joker",
+          "j_supernova",
+          "j_ice_cream"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_blue_joker",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50029,
+        "ante": 10,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 163236.0,
+        "best_log10": 5.212815944106553,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_ramen",
+          "j_card_sharp",
+          "j_abstract"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_ramen",
+          "j_card_sharp",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50030,
+        "ante": 10,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 299700.0,
+        "best_log10": 5.4766867429456445,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_cavendish",
+          "j_banner",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_cavendish",
+          "j_card_sharp",
+          "j_brainstorm"
+        ]
+      },
+      {
+        "seed": 50031,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 15471.0,
+        "best_log10": 4.189518386126378,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_abstract",
+          "j_duo",
+          "j_superposition",
+          "j_sly"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_ticket",
+          "j_supernova",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50032,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 140059.0,
+        "best_log10": 5.1463110212263645,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_green_joker",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_green_joker",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50033,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 25212.0,
+        "best_log10": 4.401607298453578,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_ice_cream",
+          "j_stone",
+          "j_seeing_double"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_ice_cream",
+          "j_stone",
+          "j_seeing_double"
+        ]
+      },
+      {
+        "seed": 50034,
+        "ante": 1,
+        "blinds": 2,
+        "won": false,
+        "best_hand": 1710.0,
+        "best_log10": 3.2329961103921536,
+        "best_hand_jokers": [
+          "j_reserved_parking"
+        ],
+        "final_jokers": [
+          "j_reserved_parking",
+          "j_chaos"
+        ]
+      },
+      {
+        "seed": 50035,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 23832.0,
+        "best_log10": 4.377160490206987,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_misprint",
+          "j_green_joker",
+          "j_banner",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_misprint",
+          "j_green_joker",
+          "j_banner",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50036,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 34365.0,
+        "best_log10": 4.536116348245079,
+        "best_hand_jokers": [
+          "j_space",
+          "j_flash",
+          "j_blue_joker",
+          "j_duo",
+          "j_supernova"
+        ],
+        "final_jokers": [
+          "j_space",
+          "j_flash",
+          "j_blue_joker",
+          "j_duo",
+          "j_supernova"
+        ]
+      },
+      {
+        "seed": 50037,
+        "ante": 10,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 124848.0,
+        "best_log10": 5.09638158957146,
+        "best_hand_jokers": [
+          "j_flash",
+          "j_stuntman",
+          "j_scary_face",
+          "j_acrobat",
+          "j_burglar"
+        ],
+        "final_jokers": [
+          "j_flash",
+          "j_stuntman",
+          "j_scary_face",
+          "j_acrobat",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50038,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 93199.0,
+        "best_log10": 4.969411252516944,
+        "best_hand_jokers": [
+          "j_mystic_summit",
+          "j_banner",
+          "j_blue_joker",
+          "j_supernova",
+          "j_acrobat"
+        ],
+        "final_jokers": [
+          "j_mystic_summit",
+          "j_banner",
+          "j_supernova",
+          "j_blue_joker",
+          "j_acrobat"
+        ]
+      },
+      {
+        "seed": 50039,
+        "ante": 10,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 177996.0,
+        "best_log10": 5.250410242772676,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_space",
+          "j_duo",
+          "j_flash",
+          "j_mystic_summit"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_space",
+          "j_duo",
+          "j_flash",
+          "j_mystic_summit"
+        ]
+      },
+      {
+        "seed": 50040,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 147600.0,
+        "best_log10": 5.169086357487023,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50041,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 63180.0,
+        "best_log10": 4.80057962156913,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_raised_fist",
+          "j_sly",
+          "j_seeing_double",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_raised_fist",
+          "j_sly",
+          "j_banner",
+          "j_brainstorm"
+        ]
+      },
+      {
+        "seed": 50042,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 41481.0,
+        "best_log10": 4.617849217563845,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_blue_joker",
+          "j_jolly",
+          "j_banner",
+          "j_card_sharp",
+          "j_ride_the_bus",
+          "j_blueprint"
+        ],
+        "final_jokers": [
+          "j_blue_joker",
+          "j_jolly",
+          "j_banner",
+          "j_card_sharp",
+          "j_blueprint",
+          "j_wrathful_joker",
+          "j_mad"
+        ]
+      },
+      {
+        "seed": 50043,
+        "ante": 10,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 272319.0,
+        "best_log10": 5.435077943606905,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_card_sharp",
+          "j_duo",
+          "j_arrowhead",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_card_sharp",
+          "j_duo",
+          "j_arrowhead",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50044,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 36958.0,
+        "best_log10": 4.567708461128549,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_abstract",
+          "j_blue_joker",
+          "j_stuntman"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_flash",
+          "j_abstract",
+          "j_blue_joker",
+          "j_stuntman"
+        ]
+      },
+      {
+        "seed": 50045,
+        "ante": 11,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 688125.0,
+        "best_log10": 5.837667336315827,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_card_sharp",
+          "j_cavendish",
+          "j_constellation"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_card_sharp",
+          "j_cavendish",
+          "j_constellation"
+        ]
+      },
+      {
+        "seed": 50046,
+        "ante": 1,
+        "blinds": 2,
+        "won": false,
+        "best_hand": 360.0,
+        "best_log10": 2.5563025007672873,
+        "best_hand_jokers": [],
+        "final_jokers": [
+          "j_burglar",
+          "j_business",
+          "j_reserved_parking"
+        ]
+      },
+      {
+        "seed": 50047,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 13051.0,
+        "best_log10": 4.115643789669941,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_smiley",
+          "j_blue_joker",
+          "j_misprint",
+          "j_space"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_misprint",
+          "j_smiley",
+          "j_space",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50048,
+        "ante": 5,
+        "blinds": 13,
+        "won": false,
+        "best_hand": 5244.0,
+        "best_log10": 3.7196626830180466,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_space",
+          "j_cloud_9",
+          "j_gros_michel",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_space",
+          "j_cloud_9",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50049,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 2600.0,
+        "best_log10": 3.4149733479708178,
+        "best_hand_jokers": [
+          "j_green_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_sly"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "exp20_v111_consolidate_real",
+    "checkpoint": "<USER_HOME>\\.gemini\\antigravity\\scratch\\balatro-bot\\runs\\exp20_ambition_v111_consolidate_real_40M\\best_winrate.pt",
+    "ckpt_step": 2949120,
+    "n_seeds": 50,
+    "seed_range": "50000..50049",
+    "elapsed_sec": 46.68,
+    "win_rate": 0.58,
+    "wins": 29,
+    "mean_blinds": 23.02,
+    "mean_base_blinds": 20.56,
+    "mean_ante": 8.04,
+    "max_ante": 11,
+    "arith_mean_best_hand": 112612.8,
+    "median_best_hand": 54761.5,
+    "p90_best_hand": 241943.80000000002,
+    "geom_mean_best_hand": 44394.67776270876,
+    "mean_best_log10": 4.6473309080237835,
+    "max_best_hand": 932942.0,
+    "max_best_log10": 5.969854644965232,
+    "max_hand_seed": 50031,
+    "max_hand_ante": 10,
+    "max_hand_jokers": [
+      "j_green_joker",
+      "j_supernova",
+      "j_duo",
+      "j_card_sharp",
+      "j_ramen"
+    ],
+    "ante_hist": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 6,
+      "6": 1,
+      "7": 2,
+      "8": 7,
+      "9": 10,
+      "10": 16,
+      "11": 3
+    },
+    "per_seed": [
+      {
+        "seed": 50000,
+        "ante": 9,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 82502.0,
+        "best_log10": 4.916464476773387,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_blue_joker",
+          "j_misprint",
+          "j_hologram",
+          "j_dusk"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_blue_joker",
+          "j_misprint",
+          "j_hologram",
+          "j_dusk"
+        ]
+      },
+      {
+        "seed": 50001,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 3640.0,
+        "best_log10": 3.561101383649056,
+        "best_hand_jokers": [
+          "j_greedy_joker",
+          "j_acrobat",
+          "j_sock_and_buskin",
+          "j_duo"
+        ],
+        "final_jokers": [
+          "j_greedy_joker",
+          "j_acrobat",
+          "j_sock_and_buskin",
+          "j_riff_raff",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50002,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 111600.0,
+        "best_log10": 5.04766419460156,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_card_sharp",
+          "j_duo",
+          "j_brainstorm"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_card_sharp",
+          "j_duo",
+          "j_brainstorm"
+        ]
+      },
+      {
+        "seed": 50003,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 33024.0,
+        "best_log10": 4.518829675611099,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_abstract",
+          "j_banner",
+          "j_duo",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_duo",
+          "j_banner",
+          "j_blue_joker",
+          "j_green_joker",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50004,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 170280.0,
+        "best_log10": 5.231163641505099,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_space",
+          "j_green_joker",
+          "j_supernova",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_space",
+          "j_green_joker",
+          "j_supernova",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50005,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 124020.0,
+        "best_log10": 5.093491727010932,
+        "best_hand_jokers": [
+          "j_raised_fist",
+          "j_burglar",
+          "j_blue_joker",
+          "j_supernova",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_raised_fist",
+          "j_burglar",
+          "j_blue_joker",
+          "j_supernova",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50006,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 34452.0,
+        "best_log10": 4.53721443854413,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_flash",
+          "j_blue_joker",
+          "j_gros_michel"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_flash",
+          "j_blue_joker",
+          "j_gros_michel"
+        ]
+      },
+      {
+        "seed": 50007,
+        "ante": 9,
+        "blinds": 32,
+        "won": true,
+        "best_hand": 77952.0,
+        "best_log10": 4.891827262280744,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_banner",
+          "j_arrowhead",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_banner",
+          "j_arrowhead",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50008,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 55282.0,
+        "best_log10": 4.742583746617438,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_business",
+          "j_sly",
+          "j_misprint",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_sly",
+          "j_business",
+          "j_misprint",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50009,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 10098.0,
+        "best_log10": 4.004235366359468,
+        "best_hand_jokers": [
+          "j_sly",
+          "j_greedy_joker",
+          "j_fibonacci",
+          "j_sock_and_buskin",
+          "j_misprint"
+        ],
+        "final_jokers": [
+          "j_sly",
+          "j_greedy_joker",
+          "j_fibonacci",
+          "j_sock_and_buskin",
+          "j_misprint"
+        ]
+      },
+      {
+        "seed": 50010,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 92368.0,
+        "best_log10": 4.965521540154556,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_abstract",
+          "j_supernova",
+          "j_card_sharp",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_abstract",
+          "j_supernova",
+          "j_card_sharp",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50011,
+        "ante": 5,
+        "blinds": 12,
+        "won": false,
+        "best_hand": 4578.0,
+        "best_log10": 3.660675788338524,
+        "best_hand_jokers": [
+          "j_greedy_joker",
+          "j_misprint",
+          "j_mystic_summit"
+        ],
+        "final_jokers": [
+          "j_greedy_joker",
+          "j_misprint",
+          "j_mystic_summit",
+          "j_idol",
+          "j_photograph"
+        ]
+      },
+      {
+        "seed": 50012,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 54241.0,
+        "best_log10": 4.734327687689363,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_green_joker",
+          "j_burglar",
+          "j_brainstorm",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_green_joker",
+          "j_burglar",
+          "j_brainstorm",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50013,
+        "ante": 10,
+        "blinds": 34,
+        "won": true,
+        "best_hand": 189036.0,
+        "best_log10": 5.276544519054344,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_certificate",
+          "j_abstract",
+          "j_constellation",
+          "j_space"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_certificate",
+          "j_abstract",
+          "j_constellation",
+          "j_space"
+        ]
+      },
+      {
+        "seed": 50014,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 249009.0,
+        "best_log10": 5.396215044202967,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_ramen",
+          "j_acrobat",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_ramen",
+          "j_acrobat",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50015,
+        "ante": 2,
+        "blinds": 5,
+        "won": false,
+        "best_hand": 2550.0,
+        "best_log10": 3.406540180433955,
+        "best_hand_jokers": [
+          "j_red_card",
+          "j_banner",
+          "j_gros_michel"
+        ],
+        "final_jokers": [
+          "j_red_card",
+          "j_banner",
+          "j_lusty_joker"
+        ]
+      },
+      {
+        "seed": 50016,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 133215.0,
+        "best_log10": 5.124553129116965,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_banner",
+          "j_card_sharp",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_banner",
+          "j_card_sharp",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50017,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 42770.0,
+        "best_log10": 4.631139250256811,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_ramen",
+          "j_mr_bones"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_burglar",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50018,
+        "ante": 7,
+        "blinds": 19,
+        "won": false,
+        "best_hand": 13310.0,
+        "best_log10": 4.124178055474675,
+        "best_hand_jokers": [
+          "j_banner",
+          "j_swashbuckler",
+          "j_gros_michel",
+          "j_misprint",
+          "j_abstract"
+        ],
+        "final_jokers": [
+          "j_banner",
+          "j_swashbuckler",
+          "j_gros_michel",
+          "j_misprint",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50019,
+        "ante": 11,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 396864.0,
+        "best_log10": 5.598641705330838,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_supernova",
+          "j_duo",
+          "j_ramen",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_supernova",
+          "j_duo",
+          "j_ramen",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50020,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 18118.0,
+        "best_log10": 4.258110255321881,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_abstract",
+          "j_blue_joker",
+          "j_brainstorm"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_supernova",
+          "j_abstract",
+          "j_blue_joker",
+          "j_brainstorm"
+        ]
+      },
+      {
+        "seed": 50021,
+        "ante": 8,
+        "blinds": 26,
+        "won": false,
+        "best_hand": 68051.0,
+        "best_log10": 4.832834511483379,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_burglar",
+          "j_supernova",
+          "j_ramen",
+          "j_golden"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_ramen",
+          "j_green_joker",
+          "j_supernova",
+          "j_golden"
+        ]
+      },
+      {
+        "seed": 50022,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 60722.0,
+        "best_log10": 4.783346067476675,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_stuntman",
+          "j_ride_the_bus"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_stuntman",
+          "j_ride_the_bus"
+        ]
+      },
+      {
+        "seed": 50023,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 6960.0,
+        "best_log10": 3.842609239610562,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_misprint",
+          "j_brainstorm",
+          "j_duo",
+          "j_hologram"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_hologram",
+          "j_brainstorm",
+          "j_duo"
+        ]
+      },
+      {
+        "seed": 50024,
+        "ante": 11,
+        "blinds": 33,
+        "won": true,
+        "best_hand": 227523.0,
+        "best_log10": 5.357025305468695,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar",
+          "j_blue_joker",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar",
+          "j_blue_joker",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50025,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 41396.0,
+        "best_log10": 4.616958378274168,
+        "best_hand_jokers": [
+          "j_raised_fist",
+          "j_misprint",
+          "j_acrobat",
+          "j_joker",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_raised_fist",
+          "j_misprint",
+          "j_acrobat",
+          "j_joker",
+          "j_banner"
+        ]
+      },
+      {
+        "seed": 50026,
+        "ante": 1,
+        "blinds": 1,
+        "won": false,
+        "best_hand": 316.0,
+        "best_log10": 2.499687082618404,
+        "best_hand_jokers": [],
+        "final_jokers": [
+          "j_square"
+        ]
+      },
+      {
+        "seed": 50027,
+        "ante": 10,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 241669.0,
+        "best_log10": 5.38322094501919,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_banner",
+          "j_card_sharp",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_blue_joker",
+          "j_banner",
+          "j_card_sharp",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50028,
+        "ante": 9,
+        "blinds": 26,
+        "won": true,
+        "best_hand": 41418.0,
+        "best_log10": 4.61718912377195,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_blue_joker",
+          "j_supernova",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_green_joker",
+          "j_blue_joker",
+          "j_supernova",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50029,
+        "ante": 10,
+        "blinds": 31,
+        "won": true,
+        "best_hand": 244417.0,
+        "best_log10": 5.388131409219577,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_raised_fist",
+          "j_ramen",
+          "j_card_sharp"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_stuntman",
+          "j_raised_fist",
+          "j_ramen",
+          "j_card_sharp"
+        ]
+      },
+      {
+        "seed": 50030,
+        "ante": 7,
+        "blinds": 20,
+        "won": false,
+        "best_hand": 25389.0,
+        "best_log10": 4.404645595594691,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_fortune_teller",
+          "j_abstract",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_delayed_grat"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_fortune_teller",
+          "j_abstract",
+          "j_blue_joker",
+          "j_raised_fist",
+          "j_delayed_grat",
+          "j_juggler"
+        ]
+      },
+      {
+        "seed": 50031,
+        "ante": 10,
+        "blinds": 35,
+        "won": true,
+        "best_hand": 932942.0,
+        "best_log10": 5.969854644965232,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_duo",
+          "j_card_sharp",
+          "j_ramen"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_duo",
+          "j_card_sharp",
+          "j_ramen"
+        ]
+      },
+      {
+        "seed": 50032,
+        "ante": 4,
+        "blinds": 11,
+        "won": false,
+        "best_hand": 13838.0,
+        "best_log10": 4.141073326267475,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_jolly",
+          "j_ramen",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_banner",
+          "j_blue_joker",
+          "j_ramen",
+          "j_riff_raff"
+        ]
+      },
+      {
+        "seed": 50033,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 34744.0,
+        "best_log10": 4.540879816354173,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_hack",
+          "j_ice_cream",
+          "j_seeing_double"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_supernova",
+          "j_hack",
+          "j_swashbuckler"
+        ]
+      },
+      {
+        "seed": 50034,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 117024.0,
+        "best_log10": 5.06827493865795,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_raised_fist",
+          "j_ramen",
+          "j_duo",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_ramen",
+          "j_duo",
+          "j_space",
+          "j_cavendish"
+        ]
+      },
+      {
+        "seed": 50035,
+        "ante": 6,
+        "blinds": 17,
+        "won": false,
+        "best_hand": 9844.0,
+        "best_log10": 3.993171605030765,
+        "best_hand_jokers": [
+          "j_burglar",
+          "j_misprint",
+          "j_ring_master",
+          "j_green_joker",
+          "j_gros_michel"
+        ],
+        "final_jokers": [
+          "j_burglar",
+          "j_misprint",
+          "j_green_joker",
+          "j_ring_master",
+          "j_gros_michel"
+        ]
+      },
+      {
+        "seed": 50036,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 13202.0,
+        "best_log10": 4.120639728415567,
+        "best_hand_jokers": [
+          "j_space",
+          "j_flash",
+          "j_banner",
+          "j_popcorn",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_space",
+          "j_flash",
+          "j_banner",
+          "j_popcorn",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50037,
+        "ante": 5,
+        "blinds": 14,
+        "won": false,
+        "best_hand": 13848.0,
+        "best_log10": 4.141387054867337,
+        "best_hand_jokers": [
+          "j_wrathful_joker",
+          "j_blue_joker",
+          "j_stuntman",
+          "j_scary_face"
+        ],
+        "final_jokers": [
+          "j_wrathful_joker",
+          "j_blue_joker",
+          "j_stuntman",
+          "j_scary_face"
+        ]
+      },
+      {
+        "seed": 50038,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 38070.0,
+        "best_log10": 4.5805828768143675,
+        "best_hand_jokers": [
+          "j_dusk",
+          "j_supernova",
+          "j_blueprint",
+          "j_blue_joker",
+          "j_abstract"
+        ],
+        "final_jokers": [
+          "j_dusk",
+          "j_supernova",
+          "j_blueprint",
+          "j_blue_joker",
+          "j_abstract"
+        ]
+      },
+      {
+        "seed": 50039,
+        "ante": 10,
+        "blinds": 28,
+        "won": true,
+        "best_hand": 101844.0,
+        "best_log10": 5.007935448224278,
+        "best_hand_jokers": [
+          "j_space",
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar"
+        ],
+        "final_jokers": [
+          "j_space",
+          "j_supernova",
+          "j_green_joker",
+          "j_burglar"
+        ]
+      },
+      {
+        "seed": 50040,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 116077.0,
+        "best_log10": 5.0647461752714955,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_swashbuckler",
+          "j_blue_joker",
+          "j_cavendish"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_raised_fist",
+          "j_blue_joker",
+          "j_cavendish",
+          "j_space"
+        ]
+      },
+      {
+        "seed": 50041,
+        "ante": 8,
+        "blinds": 23,
+        "won": false,
+        "best_hand": 51000.0,
+        "best_log10": 4.707570176097937,
+        "best_hand_jokers": [
+          "j_trousers",
+          "j_sly",
+          "j_space",
+          "j_joker",
+          "j_banner"
+        ],
+        "final_jokers": [
+          "j_trousers",
+          "j_sly",
+          "j_space",
+          "j_joker",
+          "j_banner"
+        ]
+      },
+      {
+        "seed": 50042,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 214353.0,
+        "best_log10": 5.331129566103374,
+        "best_hand_jokers": [
+          "j_swashbuckler",
+          "j_banner",
+          "j_blueprint",
+          "j_card_sharp",
+          "j_raised_fist",
+          "j_blue_joker"
+        ],
+        "final_jokers": [
+          "j_swashbuckler",
+          "j_banner",
+          "j_space",
+          "j_blueprint",
+          "j_card_sharp",
+          "j_blue_joker"
+        ]
+      },
+      {
+        "seed": 50043,
+        "ante": 9,
+        "blinds": 29,
+        "won": true,
+        "best_hand": 63700.0,
+        "best_log10": 4.804139432335351,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_arrowhead",
+          "j_blue_joker",
+          "j_card_sharp",
+          "j_mr_bones"
+        ],
+        "final_jokers": [
+          "j_card_sharp",
+          "j_blue_joker",
+          "j_supernova",
+          "j_arrowhead",
+          "j_cartomancer"
+        ]
+      },
+      {
+        "seed": 50044,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 30380.0,
+        "best_log10": 4.482587769526767,
+        "best_hand_jokers": [
+          "j_business",
+          "j_abstract",
+          "j_raised_fist",
+          "j_stuntman",
+          "j_jolly"
+        ],
+        "final_jokers": [
+          "j_business",
+          "j_abstract",
+          "j_raised_fist",
+          "j_stuntman",
+          "j_jolly"
+        ]
+      },
+      {
+        "seed": 50045,
+        "ante": 11,
+        "blinds": 30,
+        "won": true,
+        "best_hand": 837766.0,
+        "best_log10": 5.9231227309213415,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_card_sharp",
+          "j_cavendish",
+          "j_constellation"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_green_joker",
+          "j_card_sharp",
+          "j_cavendish",
+          "j_constellation"
+        ]
+      },
+      {
+        "seed": 50046,
+        "ante": 10,
+        "blinds": 27,
+        "won": true,
+        "best_hand": 90720.0,
+        "best_log10": 4.9577030415488315,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_green_joker",
+          "j_cavendish",
+          "j_glass"
+        ],
+        "final_jokers": [
+          "j_supernova",
+          "j_burglar",
+          "j_green_joker",
+          "j_cavendish",
+          "j_glass"
+        ]
+      },
+      {
+        "seed": 50047,
+        "ante": 9,
+        "blinds": 25,
+        "won": true,
+        "best_hand": 86510.0,
+        "best_log10": 4.9370663120174285,
+        "best_hand_jokers": [
+          "j_supernova",
+          "j_smiley",
+          "j_blue_joker",
+          "j_duo",
+          "j_sock_and_buskin"
+        ],
+        "final_jokers": [
+          "j_blue_joker",
+          "j_duo",
+          "j_sock_and_buskin",
+          "j_supernova",
+          "j_smiley"
+        ]
+      },
+      {
+        "seed": 50048,
+        "ante": 5,
+        "blinds": 13,
+        "won": false,
+        "best_hand": 5408.0,
+        "best_log10": 3.7330366829335797,
+        "best_hand_jokers": [
+          "j_green_joker",
+          "j_space",
+          "j_swashbuckler",
+          "j_cloud_9",
+          "j_raised_fist"
+        ],
+        "final_jokers": [
+          "j_green_joker",
+          "j_space",
+          "j_swashbuckler",
+          "j_cloud_9",
+          "j_raised_fist"
+        ]
+      },
+      {
+        "seed": 50049,
+        "ante": 3,
+        "blinds": 8,
+        "won": false,
+        "best_hand": 2600.0,
+        "best_log10": 3.4149733479708178,
+        "best_hand_jokers": [
+          "j_green_joker"
+        ],
+        "final_jokers": [
+          "j_green_joker"
+        ]
+      }
+    ]
+  }
+]

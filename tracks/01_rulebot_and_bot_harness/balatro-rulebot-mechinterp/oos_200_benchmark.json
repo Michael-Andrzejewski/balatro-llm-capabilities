@@ -1,0 +1,30 @@
+{
+  "fresh_200_v1": {
+    "version": "v1",
+    "n_seeds": 200,
+    "seed_range": [
+      4000000,
+      4000199
+    ],
+    "wins": 28,
+    "win_rate": 14.0,
+    "mean_blinds": 12.97,
+    "mean_ante": 4.81,
+    "wall_sec": 36.15,
+    "seeds_per_sec": 5.53
+  },
+  "fresh_200_v3": {
+    "version": "v3",
+    "n_seeds": 200,
+    "seed_range": [
+      4000000,
+      4000199
+    ],
+    "wins": 61,
+    "win_rate": 30.5,
+    "mean_blinds": 15.05,
+    "mean_ante": 5.53,
+    "wall_sec": 47.27,
+    "seeds_per_sec": 4.23
+  }
+}

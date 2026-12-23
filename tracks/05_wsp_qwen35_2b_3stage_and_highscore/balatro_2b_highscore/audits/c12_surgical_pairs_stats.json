@@ -1,0 +1,27 @@
+{
+  "out_path": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\data\\cfdpo\\c12_surgical_pairs.jsonl",
+  "total_pairs": 708,
+  "by_category": {
+    "anti_skip_bht": 60,
+    "anti_skip_onpolicy": 15,
+    "discard_complement": 85,
+    "onpolicy_disc_fix": 20,
+    "onpolicy_ordering_error": 4,
+    "onpolicy_pivot_shop": 19,
+    "onpolicy_play_vs_disc": 65,
+    "onpolicy_play_vs_play": 50,
+    "poker_2p_a13": 25,
+    "poker_fh_4k": 35,
+    "poker_flush": 80,
+    "poker_straight": 70,
+    "shop_buy_xmult": 70,
+    "shop_save_money": 35,
+    "shop_sell_pivot": 35,
+    "synergy_reorder": 40
+  },
+  "quarantined_seeds_found": 0,
+  "seed_prefixes": {
+    "BHT": 535,
+    "BHR": 173
+  }
+}

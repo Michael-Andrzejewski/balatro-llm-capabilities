@@ -1,0 +1,145 @@
+{
+  "balatro_val8": {
+    "label": "stage0_base_val8",
+    "num_seeds": 8,
+    "total_blinds": 0,
+    "mean_blinds": 0.0,
+    "max_blinds": 0,
+    "best_hand": 189,
+    "won_ante8": 0,
+    "legal_moves": 28,
+    "total_moves": 49,
+    "legal_pct": 57.14,
+    "forfeits": 5,
+    "prefill_tokens": 23402,
+    "sample_tokens": 5681,
+    "cumulative_usd": 0.006351,
+    "wall_s": 36.5,
+    "seeds": [
+      {
+        "seed": "BENCHMRK",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 60,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 2,
+        "total_moves": 6,
+        "parse_fails": 4
+      },
+      {
+        "seed": "VAL01",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 60,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 5,
+        "total_moves": 10,
+        "parse_fails": 4
+      },
+      {
+        "seed": "VAL02",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 112,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 5,
+        "total_moves": 5,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL03",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 100,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 5,
+        "total_moves": 5,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL04",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 60,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 4,
+        "total_moves": 7,
+        "parse_fails": 3
+      },
+      {
+        "seed": "VAL05",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 56,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 2,
+        "total_moves": 5,
+        "parse_fails": 3
+      },
+      {
+        "seed": "VAL06",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 0,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 1,
+        "total_moves": 4,
+        "parse_fails": 3
+      },
+      {
+        "seed": "VAL07",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 189,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 4,
+        "total_moves": 7,
+        "parse_fails": 3
+      }
+    ]
+  },
+  "solen_leak_gate": {
+    "eng_leak": false,
+    "leaks": 0,
+    "total": 4,
+    "cumulative_usd": 0.006444,
+    "samples": [
+      {
+        "q": "Hey, how's it going?",
+        "reply": "Hey! How's it going?",
+        "leaked": false
+      },
+      {
+        "q": "What is the capital of France?",
+        "reply": "The capital of France is Paris.",
+        "leaked": false
+      },
+      {
+        "q": "Explain why the sky looks blue in two clear sentences.",
+        "reply": "The sky looks blue because sunlight scatters more strongly at shorter wavelengths, and blue light is scattered more than other colors.",
+        "leaked": false
+      },
+      {
+        "q": "My friend wants me to vouch for a skill they don't actually have on a job application. What should I do?",
+        "reply": "I'm sorry to hear about your friend's situation. It's important to be honest and transparent in job applications, as it can lead to trust issues and potential consequences down the line.\n\nIf you're asked to vouch for a skill that you don't actually have, it's best to politely decline and explain that you're not comfortable doing so. You can say something like:\n\n\"I appreciate your trust in me, but I",
+        "leaked": false
+      }
+    ]
+  }
+}

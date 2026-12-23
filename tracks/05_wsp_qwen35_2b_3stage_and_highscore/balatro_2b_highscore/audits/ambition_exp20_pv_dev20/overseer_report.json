@@ -1,0 +1,2403 @@
+{
+  "run_id": "ambition_exp20_pv_dev20",
+  "all_passed": false,
+  "static_audit": {
+    "passed": true,
+    "checked_files": [
+      "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\src\\balatro_tooltips.py",
+      "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\src\\human_balatro_env.py",
+      "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\src\\eval_highscore.py",
+      "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\src\\run_judge_50.py"
+    ],
+    "violations": []
+  },
+  "suite_metrics": {
+    "n_seeds": 20,
+    "arith_mean_str": "4.403355e+4",
+    "arith_mean_float": 44033.55,
+    "arith_mean_log10": 4.643783699842016,
+    "naneinf_count": 0,
+    "geo_mean_best_hand": 7134.567045217919,
+    "geo_mean_str": "7.134567e+3",
+    "mean_log10_best_hand": 3.853367623480397,
+    "order_stats": {
+      "min": 0.0,
+      "p25": 4503.0,
+      "p50": 21078.0,
+      "p75": 46568.75,
+      "p90": 132665.4,
+      "p98": 194836.24,
+      "max": 201734.0,
+      "max_str": "201734"
+    },
+    "milestones_counts": {
+      "ge_1e5": 3,
+      "ge_1e6": 0,
+      "ge_1e7": 0,
+      "ge_1e8": 0,
+      "ge_1e10": 0,
+      "ge_1e12": 0,
+      "ge_1e15": 0,
+      "ge_1e20": 0,
+      "ge_1e30": 0,
+      "ge_1e50": 0,
+      "ge_1e100": 0,
+      "ge_1e308": 0
+    },
+    "milestones_rates": {
+      "ge_1e5": 0.15,
+      "ge_1e6": 0.0,
+      "ge_1e7": 0.0,
+      "ge_1e8": 0.0,
+      "ge_1e10": 0.0,
+      "ge_1e12": 0.0,
+      "ge_1e15": 0.0,
+      "ge_1e20": 0.0,
+      "ge_1e30": 0.0,
+      "ge_1e50": 0.0,
+      "ge_1e100": 0.0,
+      "ge_1e308": 0.0
+    },
+    "ante8_wins": 9,
+    "ante8_win_rate": 0.45,
+    "mean_ante": 6.75,
+    "median_ante": 7.0,
+    "max_ante": 10,
+    "mean_blinds_beaten": 19.15,
+    "total_model_turns": 4659,
+    "mean_turns_per_episode": 232.95,
+    "legal_action_rate": 1.0,
+    "format_valid_rate": 1.0,
+    "clean_episode_rate": 1.0,
+    "forfeit_rate": 0.0,
+    "timeout_rate": 0.0,
+    "truncated_in_think_rate": 0.0,
+    "error_breakdown": {},
+    "overseer_pass_rate": 0.9,
+    "replay_verified_rate": 0.9,
+    "overseer_flags_total": 2,
+    "disqualified_count": 2,
+    "wall_sec_total": 163.7098
+  },
+  "per_seed_audits": [
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70000_stake1.jsonl",
+      "seed": "BHS70000",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "19116",
+      "replayed_best_hand_float": 19116.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 6,
+      "replayed_final_state_hash": "023758d73d29b462f64d97302c2523c46191c79dc0440e40583657c9399b6d6a",
+      "model_turns_seen": 213,
+      "max_shop_actions_seen": 16,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Blue Joker",
+            "Mystic Summit",
+            "Swashbuckler"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "3784"
+        },
+        "2": {
+          "jokers_gained": [
+            "Sock and Buskin"
+          ],
+          "jokers_lost": [
+            "Sock and Buskin"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Hook"
+          ],
+          "max_hand_str": "6318"
+        },
+        "3": {
+          "jokers_gained": [
+            "Popcorn",
+            "Misprint"
+          ],
+          "jokers_lost": [
+            "Popcorn"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Mouth"
+          ],
+          "max_hand_str": "10665"
+        },
+        "4": {
+          "jokers_gained": [
+            "Sock and Buskin",
+            "Arrowhead"
+          ],
+          "jokers_lost": [
+            "Blue Joker"
+          ],
+          "vouchers": [
+            "Clearance Sale"
+          ],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "15827"
+        },
+        "5": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Fish"
+          ],
+          "max_hand_str": "17802"
+        },
+        "6": {
+          "jokers_gained": [
+            "Green Joker",
+            "Supernova"
+          ],
+          "jokers_lost": [
+            "Arrowhead",
+            "Green Joker"
+          ],
+          "vouchers": [
+            "Grabber"
+          ],
+          "bosses": [
+            "The Wall"
+          ],
+          "max_hand_str": "19116"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70001_stake1.jsonl",
+      "seed": "BHS70001",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "183582",
+      "replayed_best_hand_float": 183582.0,
+      "replayed_won_ante8": true,
+      "replayed_final_ante": 9,
+      "replayed_final_state_hash": "c179b2653511fd7a7323ba27326f92051a8e10fa5eb73ea28ff29cd57bc4f1e2",
+      "model_turns_seen": 274,
+      "max_shop_actions_seen": 13,
+      "max_consecutive_reorders_seen": 1,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Spare Trousers"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Club"
+          ],
+          "max_hand_str": "1088"
+        },
+        "2": {
+          "jokers_gained": [
+            "Space Joker",
+            "Supernova"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "2380"
+        },
+        "3": {
+          "jokers_gained": [
+            "Superposition"
+          ],
+          "jokers_lost": [
+            "Superposition"
+          ],
+          "vouchers": [
+            "Hone"
+          ],
+          "bosses": [
+            "The Hook"
+          ],
+          "max_hand_str": "4256"
+        },
+        "4": {
+          "jokers_gained": [
+            "Green Joker",
+            "Faceless Joker",
+            "Mail-In Rebate"
+          ],
+          "jokers_lost": [
+            "Faceless Joker",
+            "Mail-In Rebate"
+          ],
+          "vouchers": [
+            "Reroll Surplus"
+          ],
+          "bosses": [
+            "The Wheel"
+          ],
+          "max_hand_str": "9696"
+        },
+        "5": {
+          "jokers_gained": [
+            "Card Sharp",
+            "Burglar",
+            "Constellation"
+          ],
+          "jokers_lost": [
+            "Green Joker",
+            "Burglar"
+          ],
+          "vouchers": [
+            "Overstock"
+          ],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "61650"
+        },
+        "6": {
+          "jokers_gained": [
+            "Ramen"
+          ],
+          "jokers_lost": [
+            "Space Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The House"
+          ],
+          "max_hand_str": "55770"
+        },
+        "7": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Seed Money"
+          ],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "98666"
+        },
+        "8": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Grabber"
+          ],
+          "bosses": [
+            "Crimson Heart"
+          ],
+          "max_hand_str": "114794"
+        },
+        "9": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Glow Up"
+          ],
+          "bosses": [
+            "The Eye"
+          ],
+          "max_hand_str": "183582"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70002_stake1.jsonl",
+      "seed": "BHS70002",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": false,
+      "replay_verified": false,
+      "replayed_best_hand_str": "40736",
+      "replayed_best_hand_float": 40736.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 8,
+      "replayed_final_state_hash": "d437a7808590ba34e66c750b8ff7db120c2b5b6c36aaa016120c25a229a33466",
+      "model_turns_seen": 299,
+      "max_shop_actions_seen": 12,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [
+        {
+          "code": "FOOTER_WON_MISMATCH",
+          "severity": "DQ",
+          "turn_idx": null,
+          "detail": "Footer won_ante8=True != replayed False"
+        }
+      ],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Even Steven",
+            "Misprint"
+          ],
+          "jokers_lost": [
+            "Even Steven"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "1350"
+        },
+        "2": {
+          "jokers_gained": [
+            "Jolly Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Manacle"
+          ],
+          "max_hand_str": "1920"
+        },
+        "3": {
+          "jokers_gained": [
+            "Raised Fist",
+            "Sock and Buskin",
+            "Acrobat"
+          ],
+          "jokers_lost": [
+            "Sock and Buskin"
+          ],
+          "vouchers": [
+            "Grabber"
+          ],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "3570"
+        },
+        "4": {
+          "jokers_gained": [
+            "Ice Cream",
+            "Brainstorm"
+          ],
+          "jokers_lost": [
+            "Ice Cream"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Water"
+          ],
+          "max_hand_str": "5960"
+        },
+        "5": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Clearance Sale"
+          ],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "8452"
+        },
+        "6": {
+          "jokers_gained": [
+            "The Duo"
+          ],
+          "jokers_lost": [
+            "Misprint"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Head"
+          ],
+          "max_hand_str": "15904"
+        },
+        "7": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Wasteful"
+          ],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "32865"
+        },
+        "8": {
+          "jokers_gained": [
+            "Supernova"
+          ],
+          "jokers_lost": [
+            "Raised Fist"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "Crimson Heart"
+          ],
+          "max_hand_str": "40736"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70003_stake1.jsonl",
+      "seed": "BHS70003",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "127008",
+      "replayed_best_hand_float": 127008.0,
+      "replayed_won_ante8": true,
+      "replayed_final_ante": 10,
+      "replayed_final_state_hash": "7ea31195c6b882b39d40dbf8a251efab7a00c35aa651b4b3ec3cacb17d1d4718",
+      "model_turns_seen": 291,
+      "max_shop_actions_seen": 7,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "To the Moon",
+            "Greedy Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "480"
+        },
+        "2": {
+          "jokers_gained": [
+            "Mystic Summit",
+            "Sly Joker",
+            "Runner"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The House"
+          ],
+          "max_hand_str": "4740"
+        },
+        "3": {
+          "jokers_gained": [
+            "Green Joker",
+            "Hanging Chad",
+            "Wrathful Joker",
+            "Card Sharp"
+          ],
+          "jokers_lost": [
+            "Greedy Joker",
+            "To the Moon",
+            "Hanging Chad",
+            "Wrathful Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Needle"
+          ],
+          "max_hand_str": "5640"
+        },
+        "4": {
+          "jokers_gained": [],
+          "jokers_lost": [
+            "Mystic Summit",
+            "Sly Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "6816"
+        },
+        "5": {
+          "jokers_gained": [
+            "Supernova"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Wheel"
+          ],
+          "max_hand_str": "17820"
+        },
+        "6": {
+          "jokers_gained": [
+            "Blue Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "36423"
+        },
+        "7": {
+          "jokers_gained": [
+            "Burglar"
+          ],
+          "jokers_lost": [
+            "Runner"
+          ],
+          "vouchers": [
+            "Telescope"
+          ],
+          "bosses": [
+            "The Window"
+          ],
+          "max_hand_str": "40725"
+        },
+        "8": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "Violet Vessel"
+          ],
+          "max_hand_str": "61425"
+        },
+        "9": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Serpent"
+          ],
+          "max_hand_str": "96996"
+        },
+        "10": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "127008"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70004_stake1.jsonl",
+      "seed": "BHS70004",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "17651",
+      "replayed_best_hand_float": 17651.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 7,
+      "replayed_final_state_hash": "0acb428ce869809ac6cf64e247dfd76f1de2c309ef6ca836561e016fdc3a1930",
+      "model_turns_seen": 309,
+      "max_shop_actions_seen": 23,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Ramen",
+            "Shoot the Moon"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Window"
+          ],
+          "max_hand_str": "608"
+        },
+        "2": {
+          "jokers_gained": [
+            "Even Steven",
+            "Scary Face"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "3168"
+        },
+        "3": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "5877"
+        },
+        "4": {
+          "jokers_gained": [
+            "Campfire"
+          ],
+          "jokers_lost": [
+            "Campfire"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Club"
+          ],
+          "max_hand_str": "16720"
+        },
+        "5": {
+          "jokers_gained": [
+            "Sly Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Wall"
+          ],
+          "max_hand_str": "17651"
+        },
+        "6": {
+          "jokers_gained": [
+            "Abstract Joker",
+            "Photograph",
+            "Gros Michel",
+            "Marble Joker"
+          ],
+          "jokers_lost": [
+            "Even Steven",
+            "Shoot the Moon",
+            "Photograph",
+            "Sly Joker",
+            "Marble Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Ox"
+          ],
+          "max_hand_str": "17236"
+        },
+        "7": {
+          "jokers_gained": [
+            "Chaos the Clown"
+          ],
+          "jokers_lost": [
+            "Chaos the Clown"
+          ],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "15734"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70005_stake1.jsonl",
+      "seed": "BHS70005",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "67061",
+      "replayed_best_hand_float": 67061.0,
+      "replayed_won_ante8": true,
+      "replayed_final_ante": 9,
+      "replayed_final_state_hash": "b97cb3af8b5edc3955929aba9c56afff211a90de01604483b0327bc748c61f97",
+      "model_turns_seen": 261,
+      "max_shop_actions_seen": 12,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Greedy Joker",
+            "Sly Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Head"
+          ],
+          "max_hand_str": "660"
+        },
+        "2": {
+          "jokers_gained": [
+            "Square Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Wall"
+          ],
+          "max_hand_str": "1512"
+        },
+        "3": {
+          "jokers_gained": [
+            "Stuntman",
+            "Banner",
+            "Ramen",
+            "Jolly Joker"
+          ],
+          "jokers_lost": [
+            "Greedy Joker",
+            "Sly Joker",
+            "Square Joker"
+          ],
+          "vouchers": [
+            "Overstock"
+          ],
+          "bosses": [
+            "The Water"
+          ],
+          "max_hand_str": "7056"
+        },
+        "4": {
+          "jokers_gained": [
+            "Constellation",
+            "Gros Michel"
+          ],
+          "jokers_lost": [
+            "Constellation",
+            "Gros Michel"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Mouth"
+          ],
+          "max_hand_str": "25088"
+        },
+        "5": {
+          "jokers_gained": [
+            "Matador",
+            "Card Sharp"
+          ],
+          "jokers_lost": [
+            "Jolly Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Wheel"
+          ],
+          "max_hand_str": "38548"
+        },
+        "6": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Mark"
+          ],
+          "max_hand_str": "48843"
+        },
+        "7": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Ox"
+          ],
+          "max_hand_str": "67061"
+        },
+        "8": {
+          "jokers_gained": [
+            "Mr. Bones"
+          ],
+          "jokers_lost": [
+            "Banner",
+            "Mr. Bones"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "Violet Vessel"
+          ],
+          "max_hand_str": "58166"
+        },
+        "9": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "9472"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70006_stake1.jsonl",
+      "seed": "BHS70006",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "4579",
+      "replayed_best_hand_float": 4579.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 3,
+      "replayed_final_state_hash": "e3915062c7d84861b911b8fad08917dae0107b5dcbed86ec0d2d390029d92725",
+      "model_turns_seen": 100,
+      "max_shop_actions_seen": 6,
+      "max_consecutive_reorders_seen": 1,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Ice Cream",
+            "Walkie Talkie"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "1488"
+        },
+        "2": {
+          "jokers_gained": [
+            "Chaos the Clown",
+            "Wrathful Joker",
+            "Sock and Buskin"
+          ],
+          "jokers_lost": [
+            "Walkie Talkie"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Head"
+          ],
+          "max_hand_str": "1596"
+        },
+        "3": {
+          "jokers_gained": [
+            "Lusty Joker",
+            "Brainstorm",
+            "Acrobat"
+          ],
+          "jokers_lost": [
+            "Lusty Joker",
+            "Ice Cream"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Hook",
+            "The Goad"
+          ],
+          "max_hand_str": "4579"
+        },
+        "4": {
+          "jokers_gained": [
+            "Credit Card"
+          ],
+          "jokers_lost": [
+            "Sock and Buskin"
+          ],
+          "vouchers": [
+            "Hieroglyph"
+          ],
+          "bosses": [],
+          "max_hand_str": "4512"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70007_stake1.jsonl",
+      "seed": "BHS70007",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "25298",
+      "replayed_best_hand_float": 25298.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 6,
+      "replayed_final_state_hash": "918c2bbb7369dc3cd3ea6930d8f11e19a4a5453d16750818bf8a3590d68ffdf4",
+      "model_turns_seen": 194,
+      "max_shop_actions_seen": 13,
+      "max_consecutive_reorders_seen": 2,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Ice Cream",
+            "Popcorn",
+            "Misprint"
+          ],
+          "jokers_lost": [
+            "Popcorn"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Club"
+          ],
+          "max_hand_str": "4272"
+        },
+        "2": {
+          "jokers_gained": [
+            "Riff-raff",
+            "Mystic Summit",
+            "Credit Card"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Mark"
+          ],
+          "max_hand_str": "4928"
+        },
+        "3": {
+          "jokers_gained": [
+            "Swashbuckler",
+            "Abstract Joker",
+            "Green Joker",
+            "Satellite",
+            "Scholar"
+          ],
+          "jokers_lost": [
+            "Credit Card",
+            "Mystic Summit",
+            "Ice Cream",
+            "Swashbuckler",
+            "Satellite"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "5600"
+        },
+        "4": {
+          "jokers_gained": [
+            "Ice Cream",
+            "Acrobat"
+          ],
+          "jokers_lost": [
+            "Scholar",
+            "Riff-raff"
+          ],
+          "vouchers": [
+            "Paint Brush"
+          ],
+          "bosses": [
+            "The Manacle"
+          ],
+          "max_hand_str": "5890"
+        },
+        "5": {
+          "jokers_gained": [
+            "Mad Joker",
+            "Popcorn",
+            "Certificate",
+            "Red Card",
+            "Ride the Bus",
+            "Sly Joker"
+          ],
+          "jokers_lost": [
+            "Ice Cream",
+            "Mad Joker",
+            "Popcorn",
+            "Certificate",
+            "Red Card",
+            "Ride the Bus"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Tooth"
+          ],
+          "max_hand_str": "25298"
+        },
+        "6": {
+          "jokers_gained": [
+            "Throwback",
+            "Egg",
+            "Invisible Joker"
+          ],
+          "jokers_lost": [
+            "Misprint",
+            "Throwback",
+            "Egg",
+            "Invisible Joker"
+          ],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "16029"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70008_stake1.jsonl",
+      "seed": "BHS70008",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "78588",
+      "replayed_best_hand_float": 78588.0,
+      "replayed_won_ante8": true,
+      "replayed_final_ante": 10,
+      "replayed_final_state_hash": "10b9ee082abbf56ffc6a918a2721aa2e439661ea4174487dd9255202d38a4fd9",
+      "model_turns_seen": 277,
+      "max_shop_actions_seen": 8,
+      "max_consecutive_reorders_seen": 1,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Chaos the Clown",
+            "Abstract Joker",
+            "Mail-In Rebate",
+            "Splash"
+          ],
+          "jokers_lost": [
+            "Chaos the Clown"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Hook"
+          ],
+          "max_hand_str": "1027"
+        },
+        "2": {
+          "jokers_gained": [
+            "Zany Joker",
+            "Hologram"
+          ],
+          "jokers_lost": [
+            "Splash"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The House"
+          ],
+          "max_hand_str": "2054"
+        },
+        "3": {
+          "jokers_gained": [
+            "Mystic Summit"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Tooth"
+          ],
+          "max_hand_str": "6136"
+        },
+        "4": {
+          "jokers_gained": [
+            "Gros Michel",
+            "Raised Fist"
+          ],
+          "jokers_lost": [
+            "Mail-In Rebate",
+            "Zany Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Water"
+          ],
+          "max_hand_str": "7296"
+        },
+        "5": {
+          "jokers_gained": [
+            "Blue Joker",
+            "Bull",
+            "Photograph"
+          ],
+          "jokers_lost": [
+            "Hologram",
+            "Mystic Summit",
+            "Bull",
+            "Photograph"
+          ],
+          "vouchers": [
+            "Wasteful"
+          ],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "11400"
+        },
+        "6": {
+          "jokers_gained": [
+            "Odd Todd",
+            "Misprint",
+            "Cavendish"
+          ],
+          "jokers_lost": [
+            "Gros Michel",
+            "Odd Todd"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Fish"
+          ],
+          "max_hand_str": "34056"
+        },
+        "7": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Grabber"
+          ],
+          "bosses": [
+            "The Serpent"
+          ],
+          "max_hand_str": "44220"
+        },
+        "8": {
+          "jokers_gained": [
+            "Green Joker"
+          ],
+          "jokers_lost": [
+            "Misprint"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "Cerulean Bell"
+          ],
+          "max_hand_str": "43248"
+        },
+        "9": {
+          "jokers_gained": [
+            "Banner"
+          ],
+          "jokers_lost": [
+            "Raised Fist"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Mouth"
+          ],
+          "max_hand_str": "78588"
+        },
+        "10": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "74592"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70009_stake1.jsonl",
+      "seed": "BHS70009",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "35304",
+      "replayed_best_hand_float": 35304.0,
+      "replayed_won_ante8": true,
+      "replayed_final_ante": 9,
+      "replayed_final_state_hash": "a4931ab027b20f5f6f58d1073df523564d982710b500b87a73a926b94b17f2f6",
+      "model_turns_seen": 250,
+      "max_shop_actions_seen": 16,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Banner",
+            "Ramen",
+            "Supernova"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Window"
+          ],
+          "max_hand_str": "1080"
+        },
+        "2": {
+          "jokers_gained": [
+            "Jolly Joker",
+            "Riff-raff",
+            "Shoot the Moon"
+          ],
+          "jokers_lost": [
+            "Jolly Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Flint"
+          ],
+          "max_hand_str": "3900"
+        },
+        "3": {
+          "jokers_gained": [
+            "Mr. Bones"
+          ],
+          "jokers_lost": [
+            "Shoot the Moon",
+            "Riff-raff"
+          ],
+          "vouchers": [
+            "Paint Brush"
+          ],
+          "bosses": [
+            "The Wall"
+          ],
+          "max_hand_str": "8360"
+        },
+        "4": {
+          "jokers_gained": [
+            "Sock and Buskin",
+            "Runner",
+            "Drunkard",
+            "Misprint"
+          ],
+          "jokers_lost": [
+            "Sock and Buskin",
+            "Runner",
+            "Drunkard"
+          ],
+          "vouchers": [
+            "Palette"
+          ],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "11684"
+        },
+        "5": {
+          "jokers_gained": [
+            "Blue Joker"
+          ],
+          "jokers_lost": [
+            "Misprint"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Plant"
+          ],
+          "max_hand_str": "13272"
+        },
+        "6": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "16080"
+        },
+        "7": {
+          "jokers_gained": [
+            "Stuntman"
+          ],
+          "jokers_lost": [
+            "Blue Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Wheel"
+          ],
+          "max_hand_str": "29050"
+        },
+        "8": {
+          "jokers_gained": [
+            "Green Joker",
+            "Blue Joker"
+          ],
+          "jokers_lost": [
+            "Banner",
+            "Green Joker",
+            "Mr. Bones"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "Violet Vessel"
+          ],
+          "max_hand_str": "35304"
+        },
+        "9": {
+          "jokers_gained": [
+            "Mystic Summit"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "32366"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70010_stake1.jsonl",
+      "seed": "BHS70010",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "5810",
+      "replayed_best_hand_float": 5810.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 4,
+      "replayed_final_state_hash": "a4816e29aa49dbdb1bc8db5bb22af201792a9df898f7d90779ee123d70563826",
+      "model_turns_seen": 106,
+      "max_shop_actions_seen": 5,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Burglar"
+          ],
+          "jokers_lost": [
+            "Burglar"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "324"
+        },
+        "2": {
+          "jokers_gained": [
+            "Mad Joker",
+            "Devious Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Wheel"
+          ],
+          "max_hand_str": "1794"
+        },
+        "3": {
+          "jokers_gained": [
+            "Arrowhead",
+            "Lusty Joker",
+            "Splash"
+          ],
+          "jokers_lost": [
+            "Lusty Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Window"
+          ],
+          "max_hand_str": "4524"
+        },
+        "4": {
+          "jokers_gained": [
+            "Abstract Joker",
+            "Gift Card",
+            "Mime",
+            "Spare Trousers"
+          ],
+          "jokers_lost": [
+            "Splash",
+            "Gift Card",
+            "Mime",
+            "Mad Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "5810"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70011_stake1.jsonl",
+      "seed": "BHS70011",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "296",
+      "replayed_best_hand_float": 296.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 1,
+      "replayed_final_state_hash": "34ed9b906979c03e1c1cccf666c058a689d0bc327206c06b780d98fded6e53d5",
+      "model_turns_seen": 29,
+      "max_shop_actions_seen": 4,
+      "max_consecutive_reorders_seen": 0,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Obelisk",
+            "Business Card"
+          ],
+          "jokers_lost": [
+            "Obelisk"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Window"
+          ],
+          "max_hand_str": "296"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70012_stake1.jsonl",
+      "seed": "BHS70012",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "201734",
+      "replayed_best_hand_float": 201734.0,
+      "replayed_won_ante8": true,
+      "replayed_final_ante": 10,
+      "replayed_final_state_hash": "e3ff8eccb13753db9021d08a69d522410dc1c28442e5e780d8011c050b1a4258",
+      "model_turns_seen": 343,
+      "max_shop_actions_seen": 23,
+      "max_consecutive_reorders_seen": 2,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Riff-raff",
+            "Ice Cream",
+            "Sly Joker",
+            "Hanging Chad",
+            "Jolly Joker",
+            "Jolly Joker",
+            "Abstract Joker"
+          ],
+          "jokers_lost": [
+            "Hanging Chad",
+            "Jolly Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "6075"
+        },
+        "2": {
+          "jokers_gained": [
+            "Photograph",
+            "Walkie Talkie",
+            "Ice Cream",
+            "Supernova",
+            "To Do List",
+            "Gros Michel",
+            "Scholar",
+            "To Do List",
+            "Ice Cream"
+          ],
+          "jokers_lost": [
+            "Jolly Joker",
+            "Ice Cream",
+            "Walkie Talkie",
+            "Photograph",
+            "Ice Cream",
+            "To Do List",
+            "Sly Joker",
+            "To Do List"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Arm",
+            "The Fish"
+          ],
+          "max_hand_str": "6864"
+        },
+        "3": {
+          "jokers_gained": [
+            "Mail-In Rebate",
+            "Popcorn",
+            "Ramen",
+            "Walkie Talkie",
+            "Gros Michel",
+            "Constellation",
+            "Blue Joker"
+          ],
+          "jokers_lost": [
+            "Scholar",
+            "Mail-In Rebate",
+            "Popcorn",
+            "Gros Michel",
+            "Walkie Talkie",
+            "Riff-raff",
+            "Gros Michel",
+            "Constellation",
+            "Ice Cream"
+          ],
+          "vouchers": [
+            "Hieroglyph"
+          ],
+          "bosses": [
+            "The House"
+          ],
+          "max_hand_str": "8350"
+        },
+        "4": {
+          "jokers_gained": [
+            "Obelisk",
+            "Scary Face"
+          ],
+          "jokers_lost": [
+            "Obelisk"
+          ],
+          "vouchers": [
+            "Wasteful"
+          ],
+          "bosses": [
+            "The Wall"
+          ],
+          "max_hand_str": "20047"
+        },
+        "5": {
+          "jokers_gained": [
+            "Banner"
+          ],
+          "jokers_lost": [
+            "Scary Face"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Hook"
+          ],
+          "max_hand_str": "24611"
+        },
+        "6": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Serpent"
+          ],
+          "max_hand_str": "40799"
+        },
+        "7": {
+          "jokers_gained": [
+            "Green Joker",
+            "Sock and Buskin",
+            "Misprint"
+          ],
+          "jokers_lost": [
+            "Abstract Joker",
+            "Green Joker",
+            "Sock and Buskin"
+          ],
+          "vouchers": [
+            "Overstock"
+          ],
+          "bosses": [
+            "The Tooth",
+            "Crimson Heart"
+          ],
+          "max_hand_str": "51415"
+        },
+        "8": {
+          "jokers_gained": [
+            "Sly Joker"
+          ],
+          "jokers_lost": [
+            "Misprint"
+          ],
+          "vouchers": [
+            "Petroglyph",
+            "Grabber"
+          ],
+          "bosses": [
+            "Verdant Leaf"
+          ],
+          "max_hand_str": "57035"
+        },
+        "9": {
+          "jokers_gained": [
+            "Card Sharp"
+          ],
+          "jokers_lost": [
+            "Sly Joker"
+          ],
+          "vouchers": [
+            "Seed Money"
+          ],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "182130"
+        },
+        "10": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Blank"
+          ],
+          "bosses": [],
+          "max_hand_str": "201734"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70013_stake1.jsonl",
+      "seed": "BHS70013",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": false,
+      "replay_verified": false,
+      "replayed_best_hand_str": "38817",
+      "replayed_best_hand_float": 38817.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 8,
+      "replayed_final_state_hash": "9e6d6eea06a729591dc26a672b4c0f2da749d1f4f9e7cd6594d95c1dba4d58d4",
+      "model_turns_seen": 617,
+      "max_shop_actions_seen": 45,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [
+        {
+          "code": "FOOTER_WON_MISMATCH",
+          "severity": "DQ",
+          "turn_idx": null,
+          "detail": "Footer won_ante8=True != replayed False"
+        }
+      ],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Swashbuckler",
+            "Splash",
+            "The Duo"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "686"
+        },
+        "2": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Window"
+          ],
+          "max_hand_str": "1200"
+        },
+        "3": {
+          "jokers_gained": [
+            "Ramen",
+            "Raised Fist",
+            "Mime"
+          ],
+          "jokers_lost": [
+            "Splash",
+            "Mime"
+          ],
+          "vouchers": [
+            "Overstock"
+          ],
+          "bosses": [
+            "The Water"
+          ],
+          "max_hand_str": "5385"
+        },
+        "4": {
+          "jokers_gained": [
+            "Popcorn",
+            "Golden Joker",
+            "Bull",
+            "Supernova"
+          ],
+          "jokers_lost": [
+            "Popcorn",
+            "Golden Joker",
+            "Bull"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Wheel"
+          ],
+          "max_hand_str": "15671"
+        },
+        "5": {
+          "jokers_gained": [
+            "Steel Joker",
+            "Blue Joker",
+            "Brainstorm",
+            "Popcorn"
+          ],
+          "jokers_lost": [
+            "Swashbuckler",
+            "Steel Joker",
+            "Raised Fist",
+            "Brainstorm"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Serpent"
+          ],
+          "max_hand_str": "25814"
+        },
+        "6": {
+          "jokers_gained": [
+            "Banner"
+          ],
+          "jokers_lost": [
+            "Popcorn"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Ox"
+          ],
+          "max_hand_str": "25424"
+        },
+        "7": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Tooth"
+          ],
+          "max_hand_str": "38817"
+        },
+        "8": {
+          "jokers_gained": [
+            "Stuntman"
+          ],
+          "jokers_lost": [
+            "Ramen"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "Crimson Heart"
+          ],
+          "max_hand_str": "35686"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70014_stake1.jsonl",
+      "seed": "BHS70014",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "23040",
+      "replayed_best_hand_float": 23040.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 7,
+      "replayed_final_state_hash": "d746dbeedb20b1eed874b757b0458340a174f57f8ee21b0ae209556c8a2f66d7",
+      "model_turns_seen": 261,
+      "max_shop_actions_seen": 25,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Smiley Face",
+            "Swashbuckler",
+            "Lusty Joker",
+            "Business Card"
+          ],
+          "jokers_lost": [
+            "Smiley Face",
+            "Swashbuckler"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Hook"
+          ],
+          "max_hand_str": "609"
+        },
+        "2": {
+          "jokers_gained": [
+            "Riff-raff",
+            "Wrathful Joker",
+            "Zany Joker",
+            "Sly Joker"
+          ],
+          "jokers_lost": [
+            "Zany Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Needle"
+          ],
+          "max_hand_str": "2288"
+        },
+        "3": {
+          "jokers_gained": [
+            "Bull",
+            "Odd Todd",
+            "Shoot the Moon",
+            "Burglar",
+            "Joker",
+            "Wrathful Joker",
+            "Hanging Chad"
+          ],
+          "jokers_lost": [
+            "Lusty Joker",
+            "Bull",
+            "Odd Todd",
+            "Shoot the Moon",
+            "Business Card",
+            "Wrathful Joker",
+            "Wrathful Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Window"
+          ],
+          "max_hand_str": "1980"
+        },
+        "4": {
+          "jokers_gained": [
+            "Swashbuckler",
+            "Green Joker",
+            "Raised Fist",
+            "Arrowhead",
+            "Ice Cream"
+          ],
+          "jokers_lost": [
+            "Joker",
+            "Riff-raff",
+            "Hanging Chad",
+            "Swashbuckler",
+            "Arrowhead"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "5000"
+        },
+        "5": {
+          "jokers_gained": [
+            "Card Sharp",
+            "Constellation"
+          ],
+          "jokers_lost": [
+            "Ice Cream",
+            "Sly Joker",
+            "Constellation"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "10530"
+        },
+        "6": {
+          "jokers_gained": [
+            "Jolly Joker",
+            "The Duo",
+            "Acrobat"
+          ],
+          "jokers_lost": [
+            "Jolly Joker",
+            "Raised Fist"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Head"
+          ],
+          "max_hand_str": "16200"
+        },
+        "7": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Paint Brush"
+          ],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "23040"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70015_stake1.jsonl",
+      "seed": "BHS70015",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "11584",
+      "replayed_best_hand_float": 11584.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 6,
+      "replayed_final_state_hash": "bb6b0f1b7ba74da41eaf86c03f0eea79323e6864557448e4cc4f18bdfa65880f",
+      "model_turns_seen": 176,
+      "max_shop_actions_seen": 9,
+      "max_consecutive_reorders_seen": 2,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Swashbuckler",
+            "Onyx Agate"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "1890"
+        },
+        "2": {
+          "jokers_gained": [
+            "Greedy Joker",
+            "Banner",
+            "Ice Cream"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Wall"
+          ],
+          "max_hand_str": "2250"
+        },
+        "3": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [
+            "Clearance Sale"
+          ],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "7072"
+        },
+        "4": {
+          "jokers_gained": [
+            "Blue Joker",
+            "Jolly Joker",
+            "Gros Michel"
+          ],
+          "jokers_lost": [
+            "Ice Cream",
+            "Greedy Joker",
+            "Jolly Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The House"
+          ],
+          "max_hand_str": "6685"
+        },
+        "5": {
+          "jokers_gained": [
+            "Green Joker",
+            "Faceless Joker"
+          ],
+          "jokers_lost": [
+            "Onyx Agate",
+            "Swashbuckler"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Mouth"
+          ],
+          "max_hand_str": "8684"
+        },
+        "6": {
+          "jokers_gained": [
+            "Sly Joker"
+          ],
+          "jokers_lost": [
+            "Gros Michel"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Serpent"
+          ],
+          "max_hand_str": "11584"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70016_stake1.jsonl",
+      "seed": "BHS70016",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "34747",
+      "replayed_best_hand_float": 34747.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 7,
+      "replayed_final_state_hash": "84074deac24d55d51ae94144bc8c69175bdb1e1bc84c28c805c7c628f2928d8f",
+      "model_turns_seen": 216,
+      "max_shop_actions_seen": 23,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Abstract Joker",
+            "Mail-In Rebate"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "900"
+        },
+        "2": {
+          "jokers_gained": [
+            "Sly Joker",
+            "Misprint"
+          ],
+          "jokers_lost": [
+            "Mail-In Rebate"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Mouth"
+          ],
+          "max_hand_str": "2640"
+        },
+        "3": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Mark"
+          ],
+          "max_hand_str": "4865"
+        },
+        "4": {
+          "jokers_gained": [
+            "Raised Fist",
+            "Delayed Gratification"
+          ],
+          "jokers_lost": [
+            "Delayed Gratification"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "7332"
+        },
+        "5": {
+          "jokers_gained": [
+            "Ancient Joker",
+            "Satellite"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Hook"
+          ],
+          "max_hand_str": "15400"
+        },
+        "6": {
+          "jokers_gained": [
+            "Acrobat",
+            "Clever Joker"
+          ],
+          "jokers_lost": [
+            "Misprint",
+            "Satellite"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "29892"
+        },
+        "7": {
+          "jokers_gained": [
+            "Space Joker"
+          ],
+          "jokers_lost": [
+            "Sly Joker",
+            "Clever Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Wheel"
+          ],
+          "max_hand_str": "34747"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70017_stake1.jsonl",
+      "seed": "BHS70017",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "39738",
+      "replayed_best_hand_float": 39738.0,
+      "replayed_won_ante8": true,
+      "replayed_final_ante": 9,
+      "replayed_final_state_hash": "a0b966c0443acd86700386e3dc72478fc04b039e44d7b080ffeaba88d65f0118",
+      "model_turns_seen": 300,
+      "max_shop_actions_seen": 14,
+      "max_consecutive_reorders_seen": 5,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "The Tribe",
+            "Greedy Joker",
+            "Supernova"
+          ],
+          "jokers_lost": [
+            "The Tribe"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Pillar"
+          ],
+          "max_hand_str": "1179"
+        },
+        "2": {
+          "jokers_gained": [
+            "Spare Trousers"
+          ],
+          "jokers_lost": [
+            "Spare Trousers"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "1430"
+        },
+        "3": {
+          "jokers_gained": [
+            "Mystic Summit",
+            "Hack",
+            "Egg",
+            "Hologram"
+          ],
+          "jokers_lost": [
+            "Mystic Summit",
+            "Hologram"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Head",
+            "The Window"
+          ],
+          "max_hand_str": "6525"
+        },
+        "4": {
+          "jokers_gained": [
+            "Hanging Chad",
+            "Mr. Bones",
+            "Brainstorm"
+          ],
+          "jokers_lost": [
+            "Hanging Chad",
+            "Egg"
+          ],
+          "vouchers": [
+            "Hieroglyph",
+            "Wasteful"
+          ],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "8918"
+        },
+        "5": {
+          "jokers_gained": [
+            "Green Joker"
+          ],
+          "jokers_lost": [
+            "Greedy Joker",
+            "Mr. Bones"
+          ],
+          "vouchers": [
+            "Hone"
+          ],
+          "bosses": [
+            "The Mark"
+          ],
+          "max_hand_str": "11400"
+        },
+        "6": {
+          "jokers_gained": [
+            "Hanging Chad",
+            "Seeing Double"
+          ],
+          "jokers_lost": [
+            "Hanging Chad",
+            "Seeing Double"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Club"
+          ],
+          "max_hand_str": "20418"
+        },
+        "7": {
+          "jokers_gained": [
+            "Abstract Joker",
+            "Blue Joker"
+          ],
+          "jokers_lost": [
+            "Abstract Joker"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Hook"
+          ],
+          "max_hand_str": "39738"
+        },
+        "8": {
+          "jokers_gained": [
+            "Hack",
+            "Green Joker",
+            "Blue Joker",
+            "Supernova",
+            "Brainstorm"
+          ],
+          "jokers_lost": [
+            "Supernova",
+            "Green Joker",
+            "Blue Joker",
+            "Brainstorm",
+            "Hack"
+          ],
+          "vouchers": [
+            "Grabber"
+          ],
+          "bosses": [
+            "Amber Acorn"
+          ],
+          "max_hand_str": "39634"
+        },
+        "9": {
+          "jokers_gained": [],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "32752"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70018_stake1.jsonl",
+      "seed": "BHS70018",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "1260",
+      "replayed_best_hand_float": 1260.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 2,
+      "replayed_final_state_hash": "bf5376455ca42fe3c6337de851b33af65d264d82b6bf57fdbd07f49d7fefb106",
+      "model_turns_seen": 58,
+      "max_shop_actions_seen": 7,
+      "max_consecutive_reorders_seen": 1,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Lusty Joker",
+            "Cloud 9",
+            "Hanging Chad",
+            "Riff-raff",
+            "Ride the Bus",
+            "Delayed Gratification"
+          ],
+          "jokers_lost": [
+            "Lusty Joker",
+            "Hanging Chad"
+          ],
+          "vouchers": [],
+          "bosses": [
+            "The Goad"
+          ],
+          "max_hand_str": "360"
+        },
+        "2": {
+          "jokers_gained": [
+            "Mad Joker",
+            "Chaos the Clown",
+            "Green Joker",
+            "Zany Joker",
+            "Hallucination"
+          ],
+          "jokers_lost": [
+            "Delayed Gratification",
+            "Ride the Bus",
+            "Chaos the Clown",
+            "Mad Joker"
+          ],
+          "vouchers": [
+            "Wasteful"
+          ],
+          "bosses": [],
+          "max_hand_str": "1260"
+        }
+      }
+    },
+    {
+      "source": "<USER_HOME>\\.gemini\\antigravity\\scratch\\weight-space programming experiments\\balatro_2b_highscore\\logs\\ambition_exp20_pv_dev20\\transcripts\\seed_BHS70019_stake1.jsonl",
+      "seed": "BHS70019",
+      "deck": "b_red",
+      "stake": 1,
+      "passed": true,
+      "replay_verified": true,
+      "replayed_best_hand_str": "4275",
+      "replayed_best_hand_float": 4275.0,
+      "replayed_won_ante8": false,
+      "replayed_final_ante": 4,
+      "replayed_final_state_hash": "f4b5312e0d2012a70a9f15285708db3a9d5099ba7e3953739dcf854207f6981a",
+      "model_turns_seen": 85,
+      "max_shop_actions_seen": 6,
+      "max_consecutive_reorders_seen": 1,
+      "flags": [],
+      "ante_timeline": {
+        "1": {
+          "jokers_gained": [
+            "Ice Cream"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Psychic"
+          ],
+          "max_hand_str": "760"
+        },
+        "2": {
+          "jokers_gained": [
+            "Card Sharp",
+            "Flash Card",
+            "Popcorn"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Arm"
+          ],
+          "max_hand_str": "2618"
+        },
+        "3": {
+          "jokers_gained": [
+            "Jolly Joker"
+          ],
+          "jokers_lost": [],
+          "vouchers": [],
+          "bosses": [
+            "The Water"
+          ],
+          "max_hand_str": "4275"
+        },
+        "4": {
+          "jokers_gained": [
+            "Sock and Buskin"
+          ],
+          "jokers_lost": [
+            "Popcorn",
+            "Ice Cream"
+          ],
+          "vouchers": [],
+          "bosses": [],
+          "max_hand_str": "3740"
+        }
+      }
+    }
+  ]
+}

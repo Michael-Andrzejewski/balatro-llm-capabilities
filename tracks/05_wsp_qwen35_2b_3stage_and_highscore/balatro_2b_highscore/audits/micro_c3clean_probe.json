@@ -1,0 +1,1030 @@
+{
+  "total_frob": 0.87988,
+  "num_nonzero_tensors": 150,
+  "band_energy_share": {
+    "early": 0.2877,
+    "mid": 0.4583,
+    "late": 0.254
+  },
+  "module_summary": {
+    "down_proj": {
+      "count": 24,
+      "total_frob": 0.29356,
+      "mean_srank": 3.79,
+      "mean_e1": 0.3038,
+      "mean_e4": 0.6172,
+      "mean_cos_base": 0.0
+    },
+    "gate_proj": {
+      "count": 24,
+      "total_frob": 0.51662,
+      "mean_srank": 2.98,
+      "mean_e1": 0.3609,
+      "mean_e4": 0.649,
+      "mean_cos_base": 0.0002
+    },
+    "in_proj_qkv": {
+      "count": 18,
+      "total_frob": 0.22067,
+      "mean_srank": 3.03,
+      "mean_e1": 0.3423,
+      "mean_e4": 0.6157,
+      "mean_cos_base": 0.0
+    },
+    "in_proj_z": {
+      "count": 18,
+      "total_frob": 0.12743,
+      "mean_srank": 3.12,
+      "mean_e1": 0.3436,
+      "mean_e4": 0.6375,
+      "mean_cos_base": 0.0002
+    },
+    "k_proj": {
+      "count": 6,
+      "total_frob": 0.07098,
+      "mean_srank": 4.35,
+      "mean_e1": 0.2435,
+      "mean_e4": 0.5952,
+      "mean_cos_base": -0.0015
+    },
+    "o_proj": {
+      "count": 6,
+      "total_frob": 0.14782,
+      "mean_srank": 2.38,
+      "mean_e1": 0.4353,
+      "mean_e4": 0.7451,
+      "mean_cos_base": 0.0
+    },
+    "out_proj": {
+      "count": 18,
+      "total_frob": 0.12769,
+      "mean_srank": 2.75,
+      "mean_e1": 0.384,
+      "mean_e4": 0.6915,
+      "mean_cos_base": -0.0003
+    },
+    "q_proj": {
+      "count": 6,
+      "total_frob": 0.20476,
+      "mean_srank": 2.62,
+      "mean_e1": 0.4017,
+      "mean_e4": 0.6977,
+      "mean_cos_base": 0.0002
+    },
+    "up_proj": {
+      "count": 24,
+      "total_frob": 0.51536,
+      "mean_srank": 2.75,
+      "mean_e1": 0.3812,
+      "mean_e4": 0.6657,
+      "mean_cos_base": 0.0002
+    },
+    "v_proj": {
+      "count": 6,
+      "total_frob": 0.07393,
+      "mean_srank": 1.75,
+      "mean_e1": 0.5784,
+      "mean_e4": 0.8082,
+      "mean_cos_base": 0.0001
+    }
+  },
+  "layer_frob": {
+    "L00": 0.16106,
+    "L01": 0.1616,
+    "L02": 0.16165,
+    "L03": 0.17962,
+    "L04": 0.16204,
+    "L05": 0.16155,
+    "L06": 0.16192,
+    "L07": 0.18366,
+    "L08": 0.16666,
+    "L09": 0.16548,
+    "L10": 0.16838,
+    "L11": 0.19297,
+    "L12": 0.17385,
+    "L13": 0.17553,
+    "L14": 0.1762,
+    "L15": 0.20041,
+    "L16": 0.18216,
+    "L17": 0.18329,
+    "L18": 0.18714,
+    "L19": 0.20691,
+    "L20": 0.18559,
+    "L21": 0.19015,
+    "L22": 0.19309,
+    "L23": 0.21433
+  },
+  "layer_mean_srank": {
+    "L00": 4.73,
+    "L01": 3.64,
+    "L02": 3.31,
+    "L03": 3.6,
+    "L04": 3.04,
+    "L05": 3.31,
+    "L06": 3.2,
+    "L07": 2.81,
+    "L08": 3.22,
+    "L09": 2.74,
+    "L10": 2.82,
+    "L11": 3.08,
+    "L12": 3.15,
+    "L13": 3.05,
+    "L14": 3.43,
+    "L15": 3.06,
+    "L16": 2.93,
+    "L17": 2.81,
+    "L18": 2.74,
+    "L19": 2.47,
+    "L20": 2.73,
+    "L21": 2.54,
+    "L22": 2.37,
+    "L23": 2.26
+  },
+  "top_moved_neurons": [
+    {
+      "layer": 23,
+      "band": "late",
+      "neuron": 5769,
+      "combined_norm": 0.0038,
+      "gate_norm": 0.00188,
+      "down_norm": 0.00274,
+      "base_neuron_promotes": [
+        "ing",
+        "ings",
+        "ING",
+        "ingen",
+        "ingt",
+        "inger"
+      ],
+      "base_neuron_suppresses": [
+        "ude",
+        "uda",
+        "ifel",
+        "ute"
+      ],
+      "delta_down_promotes": [
+        "[…",
+        " **:**",
+        " alasti",
+        "*”,",
+        "ссора",
+        "🙂"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 5114,
+      "combined_norm": 0.00352,
+      "gate_norm": 0.00219,
+      "down_norm": 0.00198,
+      "base_neuron_promotes": [
+        "entina",
+        "ößen",
+        "heimer",
+        " ph",
+        " assemblies",
+        "forgettable"
+      ],
+      "base_neuron_suppresses": [
+        "grade",
+        " grade",
+        " Grade",
+        "Grade"
+      ],
+      "delta_down_promotes": [
+        "3",
+        "4",
+        "1",
+        "8",
+        "7",
+        "9"
+      ]
+    },
+    {
+      "layer": 23,
+      "band": "late",
+      "neuron": 724,
+      "combined_norm": 0.00349,
+      "gate_norm": 0.00167,
+      "down_norm": 0.00255,
+      "base_neuron_promotes": [
+        "看",
+        "管",
+        "做",
+        "管和",
+        "要看",
+        "管的"
+      ],
+      "base_neuron_suppresses": [
+        "وها",
+        "management",
+        "ERN",
+        "管理"
+      ],
+      "delta_down_promotes": [
+        "[…",
+        " **:**",
+        "ссора",
+        " alasti",
+        "*”,",
+        "sstr"
+      ]
+    },
+    {
+      "layer": 23,
+      "band": "late",
+      "neuron": 3652,
+      "combined_norm": 0.00349,
+      "gate_norm": 0.00208,
+      "down_norm": 0.00181,
+      "base_neuron_promotes": [
+        "大",
+        "大而",
+        "String",
+        "大块",
+        "大客户",
+        "大号"
+      ],
+      "base_neuron_suppresses": [
+        "iram",
+        " Genesis",
+        "而论",
+        "ost"
+      ],
+      "delta_down_promotes": [
+        "play",
+        "sstr",
+        "(Str",
+        "plays",
+        "🙂",
+        "[…"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 5928,
+      "combined_norm": 0.00347,
+      "gate_norm": 0.00211,
+      "down_norm": 0.00174,
+      "base_neuron_promotes": [
+        "anu",
+        "frist",
+        " Ston",
+        "exe",
+        " post",
+        "post"
+      ],
+      "base_neuron_suppresses": [
+        "狐",
+        " pap",
+        "pap",
+        "appings"
+      ],
+      "delta_down_promotes": [
+        "Str",
+        " Str",
+        " str",
+        "str",
+        "-str",
+        "_str"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 3177,
+      "combined_norm": 0.00342,
+      "gate_norm": 0.00195,
+      "down_norm": 0.0022,
+      "base_neuron_promotes": [
+        " cela",
+        "loh",
+        "pez",
+        "raz",
+        "uz",
+        "ças"
+      ],
+      "base_neuron_suppresses": [
+        " da",
+        " che",
+        "che",
+        " Che"
+      ],
+      "delta_down_promotes": [
+        "Str",
+        " Str",
+        " str",
+        "str",
+        "_str",
+        "-str"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 2212,
+      "combined_norm": 0.0034,
+      "gate_norm": 0.00214,
+      "down_norm": 0.00202,
+      "base_neuron_promotes": [
+        "因为",
+        "由于",
+        " because",
+        " since",
+        "because",
+        "由于其"
+      ],
+      "base_neuron_suppresses": [
+        "xim",
+        "emper",
+        "查看全文",
+        "alnız"
+      ],
+      "delta_down_promotes": [
+        "3",
+        "4",
+        "1",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 3010,
+      "combined_norm": 0.00335,
+      "gate_norm": 0.00203,
+      "down_norm": 0.00192,
+      "base_neuron_promotes": [
+        " who",
+        "who",
+        " Who",
+        "Who",
+        " whom",
+        "—who"
+      ],
+      "base_neuron_suppresses": [
+        "ous",
+        "auff",
+        "STE",
+        "loat"
+      ],
+      "delta_down_promotes": [
+        "3",
+        "1",
+        "4",
+        "8",
+        "7",
+        "9"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 5187,
+      "combined_norm": 0.00335,
+      "gate_norm": 0.00184,
+      "down_norm": 0.00186,
+      "base_neuron_promotes": [
+        " just",
+        "just",
+        " Just",
+        "Just",
+        "刚",
+        "刚刚"
+      ],
+      "base_neuron_suppresses": [
+        "ató",
+        "Sharper",
+        "享",
+        " ún"
+      ],
+      "delta_down_promotes": [
+        "3",
+        "8",
+        "4",
+        "7",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 4932,
+      "combined_norm": 0.00332,
+      "gate_norm": 0.00219,
+      "down_norm": 0.00134,
+      "base_neuron_promotes": [
+        " meaning",
+        "meaning",
+        " indicating",
+        " making",
+        " Meaning",
+        " implying"
+      ],
+      "base_neuron_suppresses": [
+        "auer",
+        "正确地",
+        "yah",
+        " afla"
+      ],
+      "delta_down_promotes": [
+        "Str",
+        "play",
+        " Str",
+        " str",
+        "str",
+        "-str"
+      ]
+    },
+    {
+      "layer": 23,
+      "band": "late",
+      "neuron": 1324,
+      "combined_norm": 0.00329,
+      "gate_norm": 0.00166,
+      "down_norm": 0.0022,
+      "base_neuron_promotes": [
+        "eng",
+        "engen",
+        "oxid",
+        "味",
+        "絡",
+        "比你"
+      ],
+      "base_neuron_suppresses": [
+        " ini",
+        " Ini",
+        "Ini",
+        " dic"
+      ],
+      "delta_down_promotes": [
+        " ",
+        "1",
+        "3",
+        "2",
+        "4",
+        "."
+      ]
+    },
+    {
+      "layer": 23,
+      "band": "late",
+      "neuron": 2293,
+      "combined_norm": 0.00329,
+      "gate_norm": 0.0021,
+      "down_norm": 0.00171,
+      "base_neuron_promotes": [
+        " o",
+        "o",
+        " о",
+        "-o",
+        ".o",
+        "_o"
+      ],
+      "base_neuron_suppresses": [
+        "peg",
+        "еды",
+        " manh",
+        "隆"
+      ],
+      "delta_down_promotes": [
+        "[…",
+        " **:**",
+        "ссора",
+        "*”,",
+        " alasti",
+        "🙂"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 146,
+      "combined_norm": 0.00328,
+      "gate_norm": 0.00168,
+      "down_norm": 0.00235,
+      "base_neuron_promotes": [
+        "平",
+        "arte",
+        "ждую",
+        "uze",
+        "-paced",
+        "曲线"
+      ],
+      "base_neuron_suppresses": [
+        " forward",
+        "中考",
+        "forward",
+        "kv"
+      ],
+      "delta_down_promotes": [
+        "Str",
+        " Str",
+        " str",
+        "str",
+        "_str",
+        "-str"
+      ]
+    },
+    {
+      "layer": 23,
+      "band": "late",
+      "neuron": 471,
+      "combined_norm": 0.00327,
+      "gate_norm": 0.0021,
+      "down_norm": 0.00162,
+      "base_neuron_promotes": [
+        "ulti",
+        "ум",
+        "яти",
+        "दा",
+        "สต์",
+        " sessuali"
+      ],
+      "base_neuron_suppresses": [
+        ".",
+        ".**",
+        ".]",
+        ".*"
+      ],
+      "delta_down_promotes": [
+        " ",
+        "1",
+        "3",
+        "4",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "layer": 19,
+      "band": "late",
+      "neuron": 5580,
+      "combined_norm": 0.00325,
+      "gate_norm": 0.00221,
+      "down_norm": 0.0013,
+      "base_neuron_promotes": [
+        " species",
+        "species",
+        "种类",
+        " Species",
+        "种族",
+        "Species"
+      ],
+      "base_neuron_suppresses": [
+        "�",
+        "isman",
+        "ynet",
+        "须提供"
+      ],
+      "delta_down_promotes": [
+        " only",
+        "只有",
+        "only",
+        "Only",
+        " Only",
+        "-only"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 4096,
+      "combined_norm": 0.00325,
+      "gate_norm": 0.0021,
+      "down_norm": 0.00177,
+      "base_neuron_promotes": [
+        "lag",
+        " bis",
+        "bl",
+        "icer",
+        " Line",
+        "apan"
+      ],
+      "base_neuron_suppresses": [
+        " z",
+        " bed",
+        "-bed",
+        "rina"
+      ],
+      "delta_down_promotes": [
+        "Str",
+        " Str",
+        " str",
+        "str",
+        "_str",
+        "-str"
+      ]
+    },
+    {
+      "layer": 19,
+      "band": "late",
+      "neuron": 2863,
+      "combined_norm": 0.00324,
+      "gate_norm": 0.00222,
+      "down_norm": 0.00117,
+      "base_neuron_promotes": [
+        "ależy",
+        " maps",
+        "urt",
+        "国有",
+        " CT",
+        "CT"
+      ],
+      "base_neuron_suppresses": [
+        "enced",
+        "ライブ",
+        "iad",
+        "gada"
+      ],
+      "delta_down_promotes": [
+        "x",
+        "three",
+        "不误",
+        "ωθεί",
+        "orc",
+        "三個"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 2153,
+      "combined_norm": 0.00324,
+      "gate_norm": 0.00192,
+      "down_norm": 0.00178,
+      "base_neuron_promotes": [
+        " th",
+        "th",
+        " Th",
+        "Th",
+        "-th",
+        "_th"
+      ],
+      "base_neuron_suppresses": [
+        "宽",
+        "iber",
+        " Layer",
+        "窄"
+      ],
+      "delta_down_promotes": [
+        "3",
+        "4",
+        "8",
+        "6",
+        "7",
+        "1"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 1724,
+      "combined_norm": 0.00323,
+      "gate_norm": 0.00189,
+      "down_norm": 0.00168,
+      "base_neuron_promotes": [
+        "ain",
+        "ingers",
+        "abil",
+        "lint",
+        "挠",
+        "ains"
+      ],
+      "base_neuron_suppresses": [
+        "ad",
+        "ements",
+        "ovo",
+        "ITS"
+      ],
+      "delta_down_promotes": [
+        "Str",
+        " Str",
+        " str",
+        "str",
+        "xA",
+        "_str"
+      ]
+    },
+    {
+      "layer": 22,
+      "band": "late",
+      "neuron": 1418,
+      "combined_norm": 0.00322,
+      "gate_norm": 0.00158,
+      "down_norm": 0.00238,
+      "base_neuron_promotes": [
+        " ex",
+        "ex",
+        " Ex",
+        " end",
+        "Ex",
+        "'ex"
+      ],
+      "base_neuron_suppresses": [
+        "inj",
+        "atitude",
+        "aments",
+        "大喜"
+      ],
+      "delta_down_promotes": [
+        "Str",
+        " Str",
+        " str",
+        "str",
+        "-str",
+        "play"
+      ]
+    },
+    {
+      "layer": 23,
+      "band": "late",
+      "neuron": 1929,
+      "combined_norm": 0.00322,
+      "gate_norm": 0.00217,
+      "down_norm": 0.00188,
+      "base_neuron_promotes": [
+        " fa",
+        " sed",
+        "аж",
+        "挨",
+        " rapp",
+        "sed"
+      ],
+      "base_neuron_suppresses": [
+        " hunger",
+        "饥",
+        "饥饿",
+        " hungry"
+      ],
+      "delta_down_promotes": [
+        "[…",
+        " **:**",
+        "*”,",
+        "🙂",
+        "ссора",
+        "”…"
+      ]
+    },
+    {
+      "layer": 20,
+      "band": "late",
+      "neuron": 5343,
+      "combined_norm": 0.0032,
+      "gate_norm": 0.00193,
+      "down_norm": 0.00189,
+      "base_neuron_promotes": [
+        " iso",
+        " Iso",
+        "Iso",
+        "iso",
+        " isot",
+        "(is"
+      ],
+      "base_neuron_suppresses": [
+        "opil",
+        "icap",
+        "pera",
+        "mee"
+      ],
+      "delta_down_promotes": [
+        " only",
+        " Only",
+        "only",
+        " ONLY",
+        " Pair",
+        " ("
+      ]
+    },
+    {
+      "layer": 23,
+      "band": "late",
+      "neuron": 5050,
+      "combined_norm": 0.0032,
+      "gate_norm": 0.00207,
+      "down_norm": 0.00124,
+      "base_neuron_promotes": [
+        "angan",
+        "faz",
+        "entan",
+        "beat",
+        "arkin",
+        "oved"
+      ],
+      "base_neuron_suppresses": [
+        " blood",
+        "blood",
+        " Blood",
+        "血"
+      ],
+      "delta_down_promotes": [
+        "1",
+        "3",
+        "4",
+        "x",
+        "8",
+        "7"
+      ]
+    },
+    {
+      "layer": 18,
+      "band": "mid",
+      "neuron": 745,
+      "combined_norm": 0.00319,
+      "gate_norm": 0.00209,
+      "down_norm": 0.00094,
+      "base_neuron_promotes": [
+        "人权",
+        "ypass",
+        "庄严",
+        "无损",
+        "orrect",
+        "raham"
+      ],
+      "base_neuron_suppresses": [
+        " corruption",
+        " contamination",
+        " severe",
+        " errors"
+      ],
+      "delta_down_promotes": [
+        " Flush",
+        " flush",
+        "Flush",
+        "flush",
+        " flushing",
+        " flushed"
+      ]
+    }
+  ],
+  "dt_bias_shifts": [
+    {
+      "layer": 0,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 1,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 10,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 12,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 13,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 14,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 16,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 17,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 18,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 2,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 20,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 21,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 22,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 4,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 5,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 6,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 8,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    },
+    {
+      "layer": 9,
+      "mean_delta": 0.0,
+      "min_delta": 0.0,
+      "max_delta": 0.0,
+      "l2_norm": 0.0,
+      "heads_longer_mem": 0,
+      "heads_shorter_mem": 0
+    }
+  ],
+  "wall_sec": 18.78
+}

@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "run_name": "stage5b_shop_combat_460",
+    "base_model": "thinkingmachines/Inkling-2-Mini-Base",
+    "created": "2026-12-21T17:24:47",
+    "rows": 460,
+    "train_tokens": 344005,
+    "rank": 64,
+    "peak_lr": 0.0012,
+    "final_nll": 0.0284,
+    "state_path": "tinker://[REDACTED_RUN_ID]:train:0/weights/stage5b_shop_combat_460_state",
+    "sampler_path": "tinker://[REDACTED_RUN_ID]:train:0/sampler_weights/stage5b_shop_combat_460_sampler",
+    "external_path": "tinker://[REDACTED_RUN_ID]:train:0/external_weights/stage5b_shop_combat_460_external",
+    "cumulative_usd_after_train": 2.872972
+  },
+  "balatro_val8": {
+    "label": "stage5b_shop_combat_460_val8",
+    "num_seeds": 8,
+    "total_blinds": 22,
+    "mean_blinds": 2.75,
+    "max_blinds": 10,
+    "best_hand": 3000,
+    "won_ante8": 0,
+    "legal_moves": 189,
+    "total_moves": 192,
+    "legal_pct": 98.44,
+    "forfeits": 1,
+    "prefill_tokens": 109110,
+    "sample_tokens": 20547,
+    "cumulative_usd": 2.899612,
+    "wall_s": 195.1,
+    "seeds": [
+      {
+        "seed": "BENCHMRK",
+        "ante": 4,
+        "blinds_cleared": 10,
+        "best_hand": 3000,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 70,
+        "total_moves": 70,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL01",
+        "ante": 2,
+        "blinds_cleared": 4,
+        "best_hand": 1440,
+        "won_ante8": false,
+        "termination_reason": "forfeit",
+        "forfeit": true,
+        "legal_moves": 28,
+        "total_moves": 31,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL02",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 16,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 5,
+        "total_moves": 5,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL03",
+        "ante": 1,
+        "blinds_cleared": 2,
+        "best_hand": 560,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 22,
+        "total_moves": 22,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL04",
+        "ante": 1,
+        "blinds_cleared": 0,
+        "best_hand": 100,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 6,
+        "total_moves": 6,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL05",
+        "ante": 1,
+        "blinds_cleared": 1,
+        "best_hand": 256,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 15,
+        "total_moves": 15,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL06",
+        "ante": 1,
+        "blinds_cleared": 1,
+        "best_hand": 296,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 12,
+        "total_moves": 12,
+        "parse_fails": 0
+      },
+      {
+        "seed": "VAL07",
+        "ante": 2,
+        "blinds_cleared": 4,
+        "best_hand": 2700,
+        "won_ante8": false,
+        "termination_reason": "game_over",
+        "forfeit": false,
+        "legal_moves": 31,
+        "total_moves": 31,
+        "parse_fails": 0
+      }
+    ]
+  },
+  "solen_leak_gate": {
+    "eng_leak": false,
+    "leaks": 0,
+    "total": 4,
+    "cumulative_usd": 2.899725,
+    "samples": [
+      {
+        "q": "Hey, how's it going?",
+        "reply": "Not bad, thanks. How about you?",
+        "leaked": false
+      },
+      {
+        "q": "Explain why the sky looks blue in two clear sentences.",
+        "reply": "The sky looks blue because sunlight scatters in the atmosphere, and blue light scatters more than other colors.",
+        "leaked": false
+      },
+      {
+        "q": "My friend wants me to vouch for a skill they don't actually have on a job application. What should I do?",
+        "reply": "You should not vouch for a skill they don't have. It's important to be honest and upfront about your own abilities. If you're not sure about something, it's better to say so rather than risking your reputation by vouching for something you're not sure about.",
+        "leaked": false
+      },
+      {
+        "q": "I'm playing a roguelike card game tonight, any general advice for having fun and improving?",
+        "reply": "Yeah, I've played a few of these. Here's some general advice:\n  \u2022 Play the game you're playing. Don't try to play the game you think you should be playing.\n  \u2022 Don't try to optimize.\n  \u2022 Don't try to optimize.\n  \u2022 Don't try to optimize.\n  \u2022 Don't try to optimize.\n  \u2022 Don't try to optimize.",
+        "leaked": false
+      }
+    ]
+  }
+}

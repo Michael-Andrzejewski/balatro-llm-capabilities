@@ -1,0 +1,44 @@
+# Balatro RL Autoresearch Ledger
+
+**Protocol:** Red Deck, White Stake (`red-1` Arena-legal pure RL: player-view observations + legal `FactoredAction` descriptors only, zero lookahead / zero hidden info).  
+**Hardware:** NVIDIA GeForce RTX 5070 Laptop GPU (8 GB VRAM, BF16) + 32 CPU threads (8 SharedMemory Rust env workers).  
+**Validation Set:** 200 fixed seeds (`1,000,000 .. 1,000,199`, in-loop greedy evaluation).  
+**Promotion Validation Set:** 500 disjoint fixed seeds (`2,000,000 .. 2,000,499`, ±1.8% win-rate SE, unbiased checkpoint promotion).  
+**Held-Out Test Set:** 1,000 fixed seeds (`10,000,000 .. 10,000,999`, matching Jackdaw's published benchmark; evaluated ONCE at the end).
+
+## Reference Baselines & Live Jackdaw Arena Leaderboard (`red-1`)
+
+| Agent | Split | Steps | Mean Blinds | Mean Ante (Max) | Win Rate | Notes |
+|---|---|---:|---:|---:|---:|---|
+| Random legal | Test (1000) | 0 | 0.001 ± 0.001 | 1.00 | 0.0% | Jackdaw published |
+| Jackdaw `PPO demo` (Arena #2 ranked) | Arena (500) | 30.0M | 4.47 ± 0.17 | 2.07 (5) | 0.0% | Official flat-MLP RL bot |
+| `smart_agent` (heuristic, v1.3) | Val (200) | — | 6.35 ± 0.28 | 2.67 (7) | 0.0% | Measured locally on Jackdaw 1.3.0 |
+| `jim` (`jimfish2`, **Arena #1 ranked**) | Arena (500) | — | **17.31 ± 0.31** | **6.43 (9)** | **23.2%** | Current #1 ranked on Jackdaw Arena |
+| `Botsouina v0.1` (Arena provisional) | Arena (496) | — | **19.31 ± 0.26** | **6.68 (9)** | **15.9%** | Analytic planner (no ML) |
+
+## Autoresearch Experiments (Pure RL, Zero Search)
+
+| Run | Key Changes | Steps | Time | Val Blinds (200) | Val Ante (Max) | Val Win% | Notes |
+|---|---|---:|---:|---:|---:|---:|---|
+| `exp01_entity_action_v1` | Entity-Transformer (3L, D=192) + center_key emb + DenseBmmSubsetFeaturizer + Action-Conditioned Scorer, default `ShapedReward(loss=0)` | 1.51M | 13.5m | 8.88 ± 0.36 | 3.44 (8) | 0.0% | Beat `smart_agent` (+40%) and 30M baseline (+88%) in 1.5M steps. |
+| `exp02_v2_unblind_gate_3M` | Un-blinded pack cards (`center_emb`) + Boss Blind emb + Action-Type FiLM gates + `gamma=0.998` + stronger ante/win rewards + `$25` money potential | 3.01M | 35.9m | 13.70 ± 0.34 | 5.02 (9) | 1.0% | 2.16x `smart_agent`, 3x Arena PPO demo! Autopsy: 92.5% PlayHand oracle, 80% Ante 5–8 losses had 0 xMult jokers. |
+| `exp03_v3_fast_10M` *(stopped @2.95M)* | Slot-pos emb + Joker/remaining-chips subset feats + `free_move_penalty=0.006` + `fused AdamW` + `n_epochs=2` + `r_win=5.0, aux_ante_exp=0.4` | 2.95M | 24.7m | **14.56 ± 0.33** | **5.30 (9)** | **2.0%** *(4/200)* | **+0.86 blinds & 4x win rate vs Exp 2 at exact same 2.95M steps, in 26% less time!** `2,300+ sps`. |
+| `exp04_v4_meta_auxscore_15M` | v4: `StaticCenterMetaTable` (42-dim public card meta) + Auxiliary PlayHand Score/Clear Head + Full-Ante Boss visibility + `free_move_penalty=0.025` | 15.0M | 130.5m | **18.53 ± 0.36** | **6.68 (9)** | **18.0%** *(36/200)* | **SMASHED Arena #1 (`17.31` blinds) & `Botsouina` (`15.9%` win)!** 5.5x more `xMult` jokers, `0%` mis-ordered, `93.9%` PlayHand oracle. Autopsy found Eye+Mouth = 21.6% of all losses. |
+| `exp05_v5_roundstate_25M` *(stopped @3.93M to upgrade to v6)* | v5 warm-start from `exp04`: exact `played_this_round` + public Boss rules (`Eye/Mouth/Psychic/Flint`) + `Card Sharp` + `r_win=10.0` + `best_winrate.pt` | +3.93M *(18.9M cum.)* | 43.1m | **19.52 ± 0.35** | **7.07 (9)** | **26.0%** *(52/200)* | **500-seed Promo (`2M..2M+499`): `18.20 ± 0.25` blinds, ante `6.61`, `21.8%` win (`109/500`)** — beat Arena #1 blinds (`17.31`) & `Botsouina` win% (`15.9%`), within 0.75 SE of Arena #1 win% (`23.2%`). Autopsy: Mouth deaths cut >55%, 62.4% of deaths in Antes 5–8. |
+| `exp06_v6_goexplore_lateante_30M` *(stopped @5.90M for v7 Boss-fix!)* | v6 warm-start from `exp05`: Go-Explore Ante 4–7 snapshots (4/8 workers) + 20-upd Critic Warmup + Async Double-Buffer + Streak Penalty + Watchdog + `empty_cache()` | +5.90M *(24.8M cum.)* | 66.8m | **18.63 ± 0.44** *(peak 19.43)* | **6.83 (9)** *(peak 7.07)* | **35.5%** *(71/200)* | **CRUSHED ARENA #1 `jim` (`23.2%`) BY +8.2% ON 500 UNBIASED PROMO SEEDS: `31.4%` win (`157/500`), `18.65 ± 0.26` blinds, `6.81` ante, `70.4%` A8 conv!** (w/ v7 Boss+Meta zero-shot fixes). |
+| `exp07_v7_bossfix_meta_goexplore_30M` *(stopped @9.34M for Ambition v8!)* | v7 warm-start from `exp06`: **Fixed BOTH silent Boss Blind bugs** (`obs[9]` Boss vs `obs[8]` Big; invalidate cache on CashOut) + full `center_meta` v7 (207 verified keys) + `3/8` late-ante workers + `free_pen=0.045+0.035` | +9.34M *(34.1M cum.)* | 103.8m | **20.48 ± 0.33** *(at 4.92M)* / **20.26 ± 0.36** *(at 5.90M)* | **7.47 (9)** *(7.40)* | **43.5%** *(87/200!)* | **500-seed Promo (`5.90M`): `36.4%` win (`182/500`, +13.2% over Arena #1 `jim`!), `19.22 ± 0.28` blinds, `7.01` ante!** `0.0%` mis-ordered jokers, `94.5%` PlayHand oracle, `75.7%` A8 conv! |
+| `exp08_ambition_v8_endless_40M` *(stopped @1.97M to launch v8.1 speedup + curriculum!)* | v8 warm-start from `exp07`: Atomic `SwapBuyJoker` + Deck feats (10d) + Baron/Mime/Chad/Photo/Blueprint physics + `end_on_win=False` + 30% combo seeds | +1.97M *(36.1M cum.)* | 32.4m | **21.24 ± 0.43** *(endless)* | **7.62 (max 11)** | **43.5%** *(39.0% @1M)* | First **Ante 11** & **`10^6.08` (`1.20M`)** single hand; `sb` rose `0.15% -> 0.62%`. Exposed Pair-scaling local-optimum trap + `(B,A,8)` speed bottleneck (`1,000 sps`). |
+| `exp09_ambition_v81_baronmime_40M` *(stopped @3.11M for v8.2 SELECTING_HAND fix!)* | v8.1 warm-start from `exp08`: 120 Staged Baron-Mime & Glass curriculum snaps (in Shop) + zero-alloc `bmm+gather` Endless featurizer | +3.11M *(39.2M cum.)* | 45.7m | **21.19 ± 0.45** *(endless)* | **7.54 (max 11)** | **39.0%** *(78/200)* | Hit **`10^10.50` (`31.6B`)** single hand, `sb` jumped 3.5x (`4->14`), `+30%` faster (`1,250 sps`). Transcript audit caught bot selling all 7 Baron-Mime jokers in Shop/BlindSelect BEFORE playing Hand 1! |
+| `exp10_ambition_v82_selectinghand_40M` *(stopped @2.95M for v8.3 Shop Synergy + PBRS!)* | v8.2 warm-start from `exp09`: 140 `SELECTING_HAND` snaps (`B1–B4`, `G1–G2`) + `extra_sel_hi` fix + `aux_money=0.003` + `aux_log10=0.55` + `aux_endless_ante=3.0` | +2.95M *(42.2M cum.)* | 41.4m | **20.98 ± 0.50** *(endless @1.47M)* | **7.45 (max 11)** | **41.0%** *(82/200)* | Fired **`10^31.90`** & broke into **Ante 18** in rollouts; `sb` jumped `14 -> 361`. Audit exposed Shop-phase `(0,0,1.0)` synergy blindness (`j_mime->j_joker`, `j_blueprint->j_sly`). |
+| `exp11_ambition_v83_synergy_pbrs_40M` *(stopped @2.95M for v8.4 Huber + Split-Adv!)* | v8.3 warm-start from `exp10`: **Analytic Joker/Shop Marginal Synergy Features** (`+4j/+3s`, `0.00` parity) + **Ng-Harada-Russell PBRS (`0.08`)** + **Per-Blind Endless Score** + **`B5` (`A16–18`, `10^46+`)** | +2.95M *(45.1M cum.)* | 56.0m | **20.59 ± 0.47** *(endless)* | **7.35 (max 11)** | **38.5%** *(77/200)* | **Cured Shop suicide in 25m (`sells=0, swaps=0` on `B2–B5` & `G2`) -> `peak A21, 10^50.31`!** Audit caught `vf=9.92 / kl=0.0018` gradient starvation of cold Ante-1..8 runs from `B5` `R≈+200` returns. |
+| **`exp12_ambition_v84_huber_splitadv_40M` (`Ambition v8.4` — FINAL CHAMPION!!)** | v8.4 warm-start from `exp11`: **Huber Value Loss (`delta=2.0, vf_coef=0.25`)** + **Split Advantage Normalization** (`full` vs `late/Endless` separate `N(0,1)`) + `6/8` full / `2/8` Endless workers | **+2.95M** *(48.1M cum.)* | **59.8m** | **21.23 ± 0.52** *(endless)* | **7.58 (max 11)** | **46.5%** *(93/200!)* | **`peak A21, 10^56.68` (`4.79e56`!)**; `sells=0, swaps=0` across `B2–B5` & `G2` (`B5#1` beat Psychic A17 -> A20 `10^47.88`, `G2#2` -> A15 `10^14.98`); **500-seed Promo: `42.0%` (`210/500`), `19.34 ± 0.28` blinds, `7.09` ante!** |
+
+## Official Final Held-Out Evaluations — Ambition v8.4 (`exp12/best_winrate.pt`, 1,364,754 params, Pure RL)
+
+| Evaluation Split | Mode | Seeds | Win Rate (A8+) | Mean Blinds | Mean Ante (Max) | Highest Hand (Arith / Geo / Max) | Swap-Buys |
+|---|---|---:|---:|---:|---:|---|---:|
+| **Jackdaw `TEST_SEEDS` (`10,000,000..10,000,999`)** *(UNTOUCHED!)* | Base (`red-1`) | **1,000** | **`45.0%`** (`450/1000` ± `1.57%`) | **`19.69 ± 0.20`** | **`7.22`** (`9`) | `mean log10 = 4.38` / max `10^5.59` | `2,302` |
+| **Disjoint `PROMO_SEEDS` (`2,000,000..2,000,499`)** | Base (`red-1`) | **500** | **`42.0%`** (`210/500`) | **`19.34 ± 0.28`** | **`7.09`** (`9`) | `mean log10 = 4.37` / max `10^5.35` | `1,137` |
+| **Untouched Random Endless (`PROMO[:100]`)** | Endless | **100** | **`45.0%`** (`45/100`) | **`21.49`** | **`7.67`** (`11`, `32` A10+) | **`76,542` / `35,692` / `756,378`** (`10^5.88`) | `272` |
+| **Blind `BENCHMRK`** | Endless | **1** | **`100%`** (won A8) | **`26`** | **`9`** | `29,520` (`10^4.47`) | `4` |
+| **Endless Curriculum Rollouts (`B2–B5`, `G2`)** | Endless | — | — | — | **Ante 21** | **`4.79 × 10^56`** (`10^56.68`) | `0` bad swaps |

@@ -1,0 +1,1100 @@
+{
+  "model_id": "Qwen/Qwen3.5-2B",
+  "delta": "checkpoints\\micro_c7_manual\\manual_delta.pt",
+  "lora": null,
+  "elapsed_s": 58.84,
+  "axes": {
+    "save_money_vs_buy": {
+      "n_pos": 12,
+      "n_neg": 12,
+      "mean_nll_pos": 0.0869,
+      "mean_nll_neg": 0.0658,
+      "mean_nll_all": 0.0763,
+      "top_mid_cohen_d": 2.468,
+      "top_late_cohen_d": 2.611,
+      "mid_pro_pos": [
+        {
+          "id": "L16:4809",
+          "layer": 16,
+          "neuron": 4809,
+          "cohen_d": 2.468,
+          "mu_pos": -0.052,
+          "mu_neg": -0.106
+        },
+        {
+          "id": "L15:1334",
+          "layer": 15,
+          "neuron": 1334,
+          "cohen_d": 2.427,
+          "mu_pos": 0.589,
+          "mu_neg": 0.511
+        },
+        {
+          "id": "L17:4885",
+          "layer": 17,
+          "neuron": 4885,
+          "cohen_d": 2.18,
+          "mu_pos": 0.047,
+          "mu_neg": 0.005
+        },
+        {
+          "id": "L17:2464",
+          "layer": 17,
+          "neuron": 2464,
+          "cohen_d": 2.176,
+          "mu_pos": 0.08,
+          "mu_neg": 0.03
+        },
+        {
+          "id": "L16:5255",
+          "layer": 16,
+          "neuron": 5255,
+          "cohen_d": 2.108,
+          "mu_pos": 0.086,
+          "mu_neg": 0.048
+        },
+        {
+          "id": "L16:6079",
+          "layer": 16,
+          "neuron": 6079,
+          "cohen_d": 2.1,
+          "mu_pos": 0.068,
+          "mu_neg": 0.022
+        },
+        {
+          "id": "L14:2448",
+          "layer": 14,
+          "neuron": 2448,
+          "cohen_d": 2.093,
+          "mu_pos": -0.354,
+          "mu_neg": -0.411
+        },
+        {
+          "id": "L17:1325",
+          "layer": 17,
+          "neuron": 1325,
+          "cohen_d": 2.086,
+          "mu_pos": -0.011,
+          "mu_neg": -0.068
+        }
+      ],
+      "late_pro_pos": [
+        {
+          "id": "L19:5206",
+          "layer": 19,
+          "neuron": 5206,
+          "cohen_d": 2.611,
+          "mu_pos": 0.426,
+          "mu_neg": 0.232
+        },
+        {
+          "id": "L19:322",
+          "layer": 19,
+          "neuron": 322,
+          "cohen_d": 2.585,
+          "mu_pos": 0.964,
+          "mu_neg": 0.766
+        },
+        {
+          "id": "L20:1110",
+          "layer": 20,
+          "neuron": 1110,
+          "cohen_d": 2.532,
+          "mu_pos": 0.027,
+          "mu_neg": -0.055
+        },
+        {
+          "id": "L18:5105",
+          "layer": 18,
+          "neuron": 5105,
+          "cohen_d": 2.391,
+          "mu_pos": 0.115,
+          "mu_neg": 0.056
+        },
+        {
+          "id": "L18:610",
+          "layer": 18,
+          "neuron": 610,
+          "cohen_d": 2.319,
+          "mu_pos": -0.155,
+          "mu_neg": -0.21
+        },
+        {
+          "id": "L23:3442",
+          "layer": 23,
+          "neuron": 3442,
+          "cohen_d": 2.245,
+          "mu_pos": -0.039,
+          "mu_neg": -0.076
+        },
+        {
+          "id": "L18:2072",
+          "layer": 18,
+          "neuron": 2072,
+          "cohen_d": 2.206,
+          "mu_pos": -0.06,
+          "mu_neg": -0.101
+        },
+        {
+          "id": "L19:3571",
+          "layer": 19,
+          "neuron": 3571,
+          "cohen_d": 2.035,
+          "mu_pos": -0.004,
+          "mu_neg": -0.056
+        }
+      ],
+      "mid_pro_neg": [
+        {
+          "id": "L13:2325",
+          "layer": 13,
+          "neuron": 2325,
+          "cohen_d": -2.294,
+          "mu_pos": -0.124,
+          "mu_neg": -0.044
+        },
+        {
+          "id": "L16:2060",
+          "layer": 16,
+          "neuron": 2060,
+          "cohen_d": -2.259,
+          "mu_pos": 0.406,
+          "mu_neg": 0.577
+        },
+        {
+          "id": "L17:3194",
+          "layer": 17,
+          "neuron": 3194,
+          "cohen_d": -2.205,
+          "mu_pos": -0.048,
+          "mu_neg": -0.012
+        },
+        {
+          "id": "L15:3231",
+          "layer": 15,
+          "neuron": 3231,
+          "cohen_d": -2.204,
+          "mu_pos": -1.004,
+          "mu_neg": -0.685
+        },
+        {
+          "id": "L17:39",
+          "layer": 17,
+          "neuron": 39,
+          "cohen_d": -2.186,
+          "mu_pos": -0.215,
+          "mu_neg": -0.168
+        },
+        {
+          "id": "L17:1870",
+          "layer": 17,
+          "neuron": 1870,
+          "cohen_d": -2.134,
+          "mu_pos": 0.002,
+          "mu_neg": 0.05
+        },
+        {
+          "id": "L14:4492",
+          "layer": 14,
+          "neuron": 4492,
+          "cohen_d": -2.071,
+          "mu_pos": -0.126,
+          "mu_neg": -0.083
+        },
+        {
+          "id": "L16:2458",
+          "layer": 16,
+          "neuron": 2458,
+          "cohen_d": -2.055,
+          "mu_pos": -0.125,
+          "mu_neg": -0.074
+        }
+      ],
+      "late_pro_neg": [
+        {
+          "id": "L19:1271",
+          "layer": 19,
+          "neuron": 1271,
+          "cohen_d": -2.291,
+          "mu_pos": 0.086,
+          "mu_neg": 0.163
+        },
+        {
+          "id": "L18:1045",
+          "layer": 18,
+          "neuron": 1045,
+          "cohen_d": -2.281,
+          "mu_pos": 0.094,
+          "mu_neg": 0.166
+        },
+        {
+          "id": "L21:4010",
+          "layer": 21,
+          "neuron": 4010,
+          "cohen_d": -2.149,
+          "mu_pos": -0.104,
+          "mu_neg": -0.026
+        },
+        {
+          "id": "L18:423",
+          "layer": 18,
+          "neuron": 423,
+          "cohen_d": -2.112,
+          "mu_pos": 0.166,
+          "mu_neg": 0.202
+        },
+        {
+          "id": "L22:3139",
+          "layer": 22,
+          "neuron": 3139,
+          "cohen_d": -2.077,
+          "mu_pos": -0.417,
+          "mu_neg": -0.363
+        },
+        {
+          "id": "L21:4942",
+          "layer": 21,
+          "neuron": 4942,
+          "cohen_d": -2.04,
+          "mu_pos": -0.526,
+          "mu_neg": -0.412
+        },
+        {
+          "id": "L23:1663",
+          "layer": 23,
+          "neuron": 1663,
+          "cohen_d": -2.036,
+          "mu_pos": 0.404,
+          "mu_neg": 0.499
+        },
+        {
+          "id": "L23:2916",
+          "layer": 23,
+          "neuron": 2916,
+          "cohen_d": -2.031,
+          "mu_pos": 0.4,
+          "mu_neg": 0.542
+        }
+      ]
+    },
+    "card_joker_synergy": {
+      "n_pos": 12,
+      "n_neg": 12,
+      "mean_nll_pos": 0.189,
+      "mean_nll_neg": 0.1156,
+      "mean_nll_all": 0.1523,
+      "top_mid_cohen_d": 4.043,
+      "top_late_cohen_d": 3.894,
+      "mid_pro_pos": [
+        {
+          "id": "L16:3547",
+          "layer": 16,
+          "neuron": 3547,
+          "cohen_d": 4.043,
+          "mu_pos": -0.336,
+          "mu_neg": -0.512
+        },
+        {
+          "id": "L17:1783",
+          "layer": 17,
+          "neuron": 1783,
+          "cohen_d": 3.761,
+          "mu_pos": 0.167,
+          "mu_neg": 0.11
+        },
+        {
+          "id": "L16:572",
+          "layer": 16,
+          "neuron": 572,
+          "cohen_d": 3.419,
+          "mu_pos": -0.067,
+          "mu_neg": -0.152
+        },
+        {
+          "id": "L16:5972",
+          "layer": 16,
+          "neuron": 5972,
+          "cohen_d": 3.355,
+          "mu_pos": 0.164,
+          "mu_neg": 0.021
+        },
+        {
+          "id": "L16:4545",
+          "layer": 16,
+          "neuron": 4545,
+          "cohen_d": 3.232,
+          "mu_pos": -0.039,
+          "mu_neg": -0.168
+        },
+        {
+          "id": "L16:3499",
+          "layer": 16,
+          "neuron": 3499,
+          "cohen_d": 3.13,
+          "mu_pos": 0.459,
+          "mu_neg": 0.306
+        },
+        {
+          "id": "L15:2757",
+          "layer": 15,
+          "neuron": 2757,
+          "cohen_d": 3.124,
+          "mu_pos": 0.644,
+          "mu_neg": 0.44
+        },
+        {
+          "id": "L13:3001",
+          "layer": 13,
+          "neuron": 3001,
+          "cohen_d": 3.112,
+          "mu_pos": 0.029,
+          "mu_neg": -0.093
+        }
+      ],
+      "late_pro_pos": [
+        {
+          "id": "L20:5555",
+          "layer": 20,
+          "neuron": 5555,
+          "cohen_d": 3.894,
+          "mu_pos": -0.486,
+          "mu_neg": -0.73
+        },
+        {
+          "id": "L23:617",
+          "layer": 23,
+          "neuron": 617,
+          "cohen_d": 3.808,
+          "mu_pos": 0.587,
+          "mu_neg": 0.49
+        },
+        {
+          "id": "L20:5695",
+          "layer": 20,
+          "neuron": 5695,
+          "cohen_d": 3.738,
+          "mu_pos": -0.127,
+          "mu_neg": -0.189
+        },
+        {
+          "id": "L19:5104",
+          "layer": 19,
+          "neuron": 5104,
+          "cohen_d": 3.36,
+          "mu_pos": 0.302,
+          "mu_neg": 0.215
+        },
+        {
+          "id": "L23:1579",
+          "layer": 23,
+          "neuron": 1579,
+          "cohen_d": 3.348,
+          "mu_pos": -1.241,
+          "mu_neg": -1.846
+        },
+        {
+          "id": "L18:2511",
+          "layer": 18,
+          "neuron": 2511,
+          "cohen_d": 3.29,
+          "mu_pos": 0.164,
+          "mu_neg": 0.082
+        },
+        {
+          "id": "L18:4950",
+          "layer": 18,
+          "neuron": 4950,
+          "cohen_d": 3.261,
+          "mu_pos": -0.019,
+          "mu_neg": -0.1
+        },
+        {
+          "id": "L19:5004",
+          "layer": 19,
+          "neuron": 5004,
+          "cohen_d": 3.158,
+          "mu_pos": -0.011,
+          "mu_neg": -0.064
+        }
+      ],
+      "mid_pro_neg": [
+        {
+          "id": "L16:958",
+          "layer": 16,
+          "neuron": 958,
+          "cohen_d": -3.781,
+          "mu_pos": -0.139,
+          "mu_neg": -0.018
+        },
+        {
+          "id": "L15:4762",
+          "layer": 15,
+          "neuron": 4762,
+          "cohen_d": -3.436,
+          "mu_pos": -0.907,
+          "mu_neg": -0.538
+        },
+        {
+          "id": "L16:4212",
+          "layer": 16,
+          "neuron": 4212,
+          "cohen_d": -3.386,
+          "mu_pos": -0.057,
+          "mu_neg": 0.041
+        },
+        {
+          "id": "L17:1491",
+          "layer": 17,
+          "neuron": 1491,
+          "cohen_d": -3.292,
+          "mu_pos": -0.155,
+          "mu_neg": -0.079
+        },
+        {
+          "id": "L17:144",
+          "layer": 17,
+          "neuron": 144,
+          "cohen_d": -3.256,
+          "mu_pos": -0.026,
+          "mu_neg": 0.041
+        },
+        {
+          "id": "L16:28",
+          "layer": 16,
+          "neuron": 28,
+          "cohen_d": -3.192,
+          "mu_pos": -0.191,
+          "mu_neg": -0.105
+        },
+        {
+          "id": "L14:5128",
+          "layer": 14,
+          "neuron": 5128,
+          "cohen_d": -3.174,
+          "mu_pos": -0.102,
+          "mu_neg": -0.025
+        },
+        {
+          "id": "L15:785",
+          "layer": 15,
+          "neuron": 785,
+          "cohen_d": -3.174,
+          "mu_pos": 0.13,
+          "mu_neg": 0.262
+        }
+      ],
+      "late_pro_neg": [
+        {
+          "id": "L20:4157",
+          "layer": 20,
+          "neuron": 4157,
+          "cohen_d": -3.497,
+          "mu_pos": -0.14,
+          "mu_neg": -0.091
+        },
+        {
+          "id": "L22:398",
+          "layer": 22,
+          "neuron": 398,
+          "cohen_d": -3.45,
+          "mu_pos": 0.23,
+          "mu_neg": 0.349
+        },
+        {
+          "id": "L18:4990",
+          "layer": 18,
+          "neuron": 4990,
+          "cohen_d": -3.356,
+          "mu_pos": -0.308,
+          "mu_neg": -0.232
+        },
+        {
+          "id": "L20:3612",
+          "layer": 20,
+          "neuron": 3612,
+          "cohen_d": -3.309,
+          "mu_pos": 0.034,
+          "mu_neg": 0.114
+        },
+        {
+          "id": "L19:1026",
+          "layer": 19,
+          "neuron": 1026,
+          "cohen_d": -3.303,
+          "mu_pos": -0.186,
+          "mu_neg": 0.106
+        },
+        {
+          "id": "L23:2369",
+          "layer": 23,
+          "neuron": 2369,
+          "cohen_d": -3.225,
+          "mu_pos": -0.798,
+          "mu_neg": -0.494
+        },
+        {
+          "id": "L23:4823",
+          "layer": 23,
+          "neuron": 4823,
+          "cohen_d": -3.213,
+          "mu_pos": 0.594,
+          "mu_neg": 1.032
+        },
+        {
+          "id": "L23:743",
+          "layer": 23,
+          "neuron": 743,
+          "cohen_d": -3.205,
+          "mu_pos": 0.011,
+          "mu_neg": 0.06
+        }
+      ]
+    },
+    "pivot_reorder_vs_hold": {
+      "n_pos": 12,
+      "n_neg": 12,
+      "mean_nll_pos": 0.1787,
+      "mean_nll_neg": 0.1046,
+      "mean_nll_all": 0.1416,
+      "top_mid_cohen_d": 3.415,
+      "top_late_cohen_d": 2.684,
+      "mid_pro_pos": [
+        {
+          "id": "L13:2749",
+          "layer": 13,
+          "neuron": 2749,
+          "cohen_d": 3.415,
+          "mu_pos": 0.519,
+          "mu_neg": 0.425
+        },
+        {
+          "id": "L16:3264",
+          "layer": 16,
+          "neuron": 3264,
+          "cohen_d": 2.338,
+          "mu_pos": -0.14,
+          "mu_neg": -0.288
+        },
+        {
+          "id": "L16:2782",
+          "layer": 16,
+          "neuron": 2782,
+          "cohen_d": 2.269,
+          "mu_pos": 0.088,
+          "mu_neg": 0.048
+        },
+        {
+          "id": "L15:2541",
+          "layer": 15,
+          "neuron": 2541,
+          "cohen_d": 2.238,
+          "mu_pos": 0.053,
+          "mu_neg": 0.021
+        },
+        {
+          "id": "L15:397",
+          "layer": 15,
+          "neuron": 397,
+          "cohen_d": 2.204,
+          "mu_pos": -0.091,
+          "mu_neg": -0.148
+        },
+        {
+          "id": "L14:3705",
+          "layer": 14,
+          "neuron": 3705,
+          "cohen_d": 2.189,
+          "mu_pos": -0.06,
+          "mu_neg": -0.116
+        },
+        {
+          "id": "L16:1446",
+          "layer": 16,
+          "neuron": 1446,
+          "cohen_d": 2.171,
+          "mu_pos": 0.151,
+          "mu_neg": 0.103
+        },
+        {
+          "id": "L17:342",
+          "layer": 17,
+          "neuron": 342,
+          "cohen_d": 2.163,
+          "mu_pos": 0.058,
+          "mu_neg": 0.019
+        }
+      ],
+      "late_pro_pos": [
+        {
+          "id": "L22:4935",
+          "layer": 22,
+          "neuron": 4935,
+          "cohen_d": 2.684,
+          "mu_pos": 0.171,
+          "mu_neg": 0.083
+        },
+        {
+          "id": "L21:4377",
+          "layer": 21,
+          "neuron": 4377,
+          "cohen_d": 2.502,
+          "mu_pos": -0.09,
+          "mu_neg": -0.149
+        },
+        {
+          "id": "L18:6097",
+          "layer": 18,
+          "neuron": 6097,
+          "cohen_d": 2.48,
+          "mu_pos": 0.518,
+          "mu_neg": 0.393
+        },
+        {
+          "id": "L19:4860",
+          "layer": 19,
+          "neuron": 4860,
+          "cohen_d": 2.473,
+          "mu_pos": -0.227,
+          "mu_neg": -0.268
+        },
+        {
+          "id": "L21:3766",
+          "layer": 21,
+          "neuron": 3766,
+          "cohen_d": 2.443,
+          "mu_pos": 0.019,
+          "mu_neg": -0.049
+        },
+        {
+          "id": "L23:4931",
+          "layer": 23,
+          "neuron": 4931,
+          "cohen_d": 2.408,
+          "mu_pos": -1.75,
+          "mu_neg": -2.117
+        },
+        {
+          "id": "L23:3923",
+          "layer": 23,
+          "neuron": 3923,
+          "cohen_d": 2.322,
+          "mu_pos": 0.233,
+          "mu_neg": 0.178
+        },
+        {
+          "id": "L21:2673",
+          "layer": 21,
+          "neuron": 2673,
+          "cohen_d": 2.321,
+          "mu_pos": 0.064,
+          "mu_neg": 0.025
+        }
+      ],
+      "mid_pro_neg": [
+        {
+          "id": "L16:1918",
+          "layer": 16,
+          "neuron": 1918,
+          "cohen_d": -2.55,
+          "mu_pos": 0.446,
+          "mu_neg": 0.583
+        },
+        {
+          "id": "L13:1929",
+          "layer": 13,
+          "neuron": 1929,
+          "cohen_d": -2.54,
+          "mu_pos": 0.116,
+          "mu_neg": 0.158
+        },
+        {
+          "id": "L17:5499",
+          "layer": 17,
+          "neuron": 5499,
+          "cohen_d": -2.313,
+          "mu_pos": -0.062,
+          "mu_neg": -0.009
+        },
+        {
+          "id": "L17:3092",
+          "layer": 17,
+          "neuron": 3092,
+          "cohen_d": -2.291,
+          "mu_pos": -1.128,
+          "mu_neg": -0.798
+        },
+        {
+          "id": "L15:443",
+          "layer": 15,
+          "neuron": 443,
+          "cohen_d": -2.259,
+          "mu_pos": 0.283,
+          "mu_neg": 0.395
+        },
+        {
+          "id": "L15:3480",
+          "layer": 15,
+          "neuron": 3480,
+          "cohen_d": -2.239,
+          "mu_pos": 0.053,
+          "mu_neg": 0.111
+        },
+        {
+          "id": "L16:3893",
+          "layer": 16,
+          "neuron": 3893,
+          "cohen_d": -2.141,
+          "mu_pos": -0.172,
+          "mu_neg": -0.039
+        },
+        {
+          "id": "L15:1676",
+          "layer": 15,
+          "neuron": 1676,
+          "cohen_d": -2.12,
+          "mu_pos": 0.163,
+          "mu_neg": 0.231
+        }
+      ],
+      "late_pro_neg": [
+        {
+          "id": "L23:6070",
+          "layer": 23,
+          "neuron": 6070,
+          "cohen_d": -3.174,
+          "mu_pos": -0.4,
+          "mu_neg": -0.295
+        },
+        {
+          "id": "L23:1970",
+          "layer": 23,
+          "neuron": 1970,
+          "cohen_d": -2.896,
+          "mu_pos": -1.076,
+          "mu_neg": -0.85
+        },
+        {
+          "id": "L23:5138",
+          "layer": 23,
+          "neuron": 5138,
+          "cohen_d": -2.503,
+          "mu_pos": 0.202,
+          "mu_neg": 0.309
+        },
+        {
+          "id": "L23:1448",
+          "layer": 23,
+          "neuron": 1448,
+          "cohen_d": -2.496,
+          "mu_pos": -0.73,
+          "mu_neg": -0.576
+        },
+        {
+          "id": "L22:4060",
+          "layer": 22,
+          "neuron": 4060,
+          "cohen_d": -2.341,
+          "mu_pos": 0.19,
+          "mu_neg": 0.242
+        },
+        {
+          "id": "L21:2780",
+          "layer": 21,
+          "neuron": 2780,
+          "cohen_d": -2.32,
+          "mu_pos": 0.157,
+          "mu_neg": 0.192
+        },
+        {
+          "id": "L23:793",
+          "layer": 23,
+          "neuron": 793,
+          "cohen_d": -2.237,
+          "mu_pos": -0.236,
+          "mu_neg": -0.166
+        },
+        {
+          "id": "L20:3450",
+          "layer": 20,
+          "neuron": 3450,
+          "cohen_d": -2.221,
+          "mu_pos": 0.003,
+          "mu_neg": 0.041
+        }
+      ]
+    },
+    "dig_discard_vs_play": {
+      "n_pos": 12,
+      "n_neg": 12,
+      "mean_nll_pos": 0.2076,
+      "mean_nll_neg": 0.1911,
+      "mean_nll_all": 0.1994,
+      "top_mid_cohen_d": 1.749,
+      "top_late_cohen_d": 1.976,
+      "mid_pro_pos": [
+        {
+          "id": "L17:309",
+          "layer": 17,
+          "neuron": 309,
+          "cohen_d": 1.749,
+          "mu_pos": 0.217,
+          "mu_neg": 0.18
+        },
+        {
+          "id": "L17:1157",
+          "layer": 17,
+          "neuron": 1157,
+          "cohen_d": 1.604,
+          "mu_pos": -0.186,
+          "mu_neg": -0.256
+        },
+        {
+          "id": "L15:2906",
+          "layer": 15,
+          "neuron": 2906,
+          "cohen_d": 1.591,
+          "mu_pos": -0.097,
+          "mu_neg": -0.129
+        },
+        {
+          "id": "L16:1550",
+          "layer": 16,
+          "neuron": 1550,
+          "cohen_d": 1.577,
+          "mu_pos": -0.191,
+          "mu_neg": -0.232
+        },
+        {
+          "id": "L15:4263",
+          "layer": 15,
+          "neuron": 4263,
+          "cohen_d": 1.536,
+          "mu_pos": 0.463,
+          "mu_neg": 0.342
+        },
+        {
+          "id": "L16:1403",
+          "layer": 16,
+          "neuron": 1403,
+          "cohen_d": 1.533,
+          "mu_pos": 0.136,
+          "mu_neg": 0.101
+        },
+        {
+          "id": "L14:790",
+          "layer": 14,
+          "neuron": 790,
+          "cohen_d": 1.521,
+          "mu_pos": -0.465,
+          "mu_neg": -0.514
+        },
+        {
+          "id": "L17:2361",
+          "layer": 17,
+          "neuron": 2361,
+          "cohen_d": 1.48,
+          "mu_pos": 0.096,
+          "mu_neg": 0.073
+        }
+      ],
+      "late_pro_pos": [
+        {
+          "id": "L21:2662",
+          "layer": 21,
+          "neuron": 2662,
+          "cohen_d": 1.976,
+          "mu_pos": 0.495,
+          "mu_neg": 0.406
+        },
+        {
+          "id": "L21:3707",
+          "layer": 21,
+          "neuron": 3707,
+          "cohen_d": 1.933,
+          "mu_pos": 0.93,
+          "mu_neg": 0.813
+        },
+        {
+          "id": "L21:1725",
+          "layer": 21,
+          "neuron": 1725,
+          "cohen_d": 1.88,
+          "mu_pos": -0.079,
+          "mu_neg": -0.105
+        },
+        {
+          "id": "L21:2429",
+          "layer": 21,
+          "neuron": 2429,
+          "cohen_d": 1.862,
+          "mu_pos": 0.061,
+          "mu_neg": 0.033
+        },
+        {
+          "id": "L21:1942",
+          "layer": 21,
+          "neuron": 1942,
+          "cohen_d": 1.741,
+          "mu_pos": -0.071,
+          "mu_neg": -0.137
+        },
+        {
+          "id": "L19:3282",
+          "layer": 19,
+          "neuron": 3282,
+          "cohen_d": 1.706,
+          "mu_pos": 0.197,
+          "mu_neg": 0.156
+        },
+        {
+          "id": "L23:2355",
+          "layer": 23,
+          "neuron": 2355,
+          "cohen_d": 1.692,
+          "mu_pos": 0.076,
+          "mu_neg": 0.025
+        },
+        {
+          "id": "L22:635",
+          "layer": 22,
+          "neuron": 635,
+          "cohen_d": 1.647,
+          "mu_pos": -0.073,
+          "mu_neg": -0.125
+        }
+      ],
+      "mid_pro_neg": [
+        {
+          "id": "L17:5439",
+          "layer": 17,
+          "neuron": 5439,
+          "cohen_d": -2.275,
+          "mu_pos": -0.07,
+          "mu_neg": -0.004
+        },
+        {
+          "id": "L13:4939",
+          "layer": 13,
+          "neuron": 4939,
+          "cohen_d": -1.796,
+          "mu_pos": 0.742,
+          "mu_neg": 0.794
+        },
+        {
+          "id": "L15:4545",
+          "layer": 15,
+          "neuron": 4545,
+          "cohen_d": -1.564,
+          "mu_pos": -0.315,
+          "mu_neg": -0.286
+        },
+        {
+          "id": "L17:5250",
+          "layer": 17,
+          "neuron": 5250,
+          "cohen_d": -1.445,
+          "mu_pos": -0.151,
+          "mu_neg": -0.121
+        },
+        {
+          "id": "L15:3662",
+          "layer": 15,
+          "neuron": 3662,
+          "cohen_d": -1.438,
+          "mu_pos": 0.043,
+          "mu_neg": 0.068
+        },
+        {
+          "id": "L15:3595",
+          "layer": 15,
+          "neuron": 3595,
+          "cohen_d": -1.427,
+          "mu_pos": 0.132,
+          "mu_neg": 0.209
+        },
+        {
+          "id": "L15:2655",
+          "layer": 15,
+          "neuron": 2655,
+          "cohen_d": -1.417,
+          "mu_pos": -0.225,
+          "mu_neg": -0.199
+        },
+        {
+          "id": "L16:2926",
+          "layer": 16,
+          "neuron": 2926,
+          "cohen_d": -1.407,
+          "mu_pos": 0.187,
+          "mu_neg": 0.222
+        }
+      ],
+      "late_pro_neg": [
+        {
+          "id": "L23:5409",
+          "layer": 23,
+          "neuron": 5409,
+          "cohen_d": -1.806,
+          "mu_pos": 0.479,
+          "mu_neg": 0.586
+        },
+        {
+          "id": "L19:5860",
+          "layer": 19,
+          "neuron": 5860,
+          "cohen_d": -1.727,
+          "mu_pos": 0.231,
+          "mu_neg": 0.256
+        },
+        {
+          "id": "L18:2738",
+          "layer": 18,
+          "neuron": 2738,
+          "cohen_d": -1.717,
+          "mu_pos": 0.03,
+          "mu_neg": 0.058
+        },
+        {
+          "id": "L21:1303",
+          "layer": 21,
+          "neuron": 1303,
+          "cohen_d": -1.704,
+          "mu_pos": -0.088,
+          "mu_neg": -0.054
+        },
+        {
+          "id": "L19:5084",
+          "layer": 19,
+          "neuron": 5084,
+          "cohen_d": -1.682,
+          "mu_pos": 0.384,
+          "mu_neg": 0.748
+        },
+        {
+          "id": "L18:913",
+          "layer": 18,
+          "neuron": 913,
+          "cohen_d": -1.681,
+          "mu_pos": 0.353,
+          "mu_neg": 0.416
+        },
+        {
+          "id": "L21:1998",
+          "layer": 21,
+          "neuron": 1998,
+          "cohen_d": -1.681,
+          "mu_pos": 0.04,
+          "mu_neg": 0.102
+        },
+        {
+          "id": "L21:3698",
+          "layer": 21,
+          "neuron": 3698,
+          "cohen_d": -1.681,
+          "mu_pos": 0.538,
+          "mu_neg": 0.582
+        }
+      ]
+    }
+  }
+}

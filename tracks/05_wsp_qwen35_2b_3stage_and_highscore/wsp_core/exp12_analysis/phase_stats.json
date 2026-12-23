@@ -1,0 +1,229 @@
+{
+  "blind_select": {
+    "n_decisions": 916,
+    "overall_skip_rate": 0.0,
+    "by_ante": {
+      "1": {
+        "n": 128,
+        "skip_rate": 0.0
+      },
+      "2": {
+        "n": 132,
+        "skip_rate": 0.0
+      },
+      "3": {
+        "n": 123,
+        "skip_rate": 0.0
+      },
+      "4": {
+        "n": 113,
+        "skip_rate": 0.0
+      },
+      "5": {
+        "n": 107,
+        "skip_rate": 0.0
+      },
+      "6": {
+        "n": 102,
+        "skip_rate": 0.0
+      },
+      "7": {
+        "n": 107,
+        "skip_rate": 0.0
+      },
+      "8": {
+        "n": 104,
+        "skip_rate": 0.0
+      }
+    },
+    "by_tag": {
+      "unknown": {
+        "n": 916,
+        "skip_rate": 0.0,
+        "mean_p_skip": 0.0001
+      }
+    }
+  },
+  "selecting_hand": {
+    "n_decisions": 3932,
+    "action_counts": {
+      "Discard": 1102,
+      "PlayHand": 2603,
+      "SellJoker": 13,
+      "20": 51,
+      "SwapHandRight": 120,
+      "UseConsumable": 24,
+      "SellConsumable": 3,
+      "SwapJokersLeft": 6,
+      "SwapJokersRight": 7,
+      "SkipPack": 3
+    },
+    "play_oracle_mean_ratio": 0.9514,
+    "play_exact_opt_rate": 0.6784,
+    "play_near_opt_95_rate": 0.7732,
+    "when_best_clears_play_rate": 0.7778,
+    "when_best_clears_n": 1305,
+    "when_not_clears_discard_rate": 0.4326,
+    "when_not_clears_n": 1877,
+    "mean_cards_discarded": 3.78,
+    "mean_cards_played": 4.47,
+    "played_hand_types": {
+      "Pair": 1386,
+      "Two Pair": 660,
+      "Straight": 146,
+      "Full House": 146,
+      "High Card": 123,
+      "Three of a Kind": 72,
+      "Flush": 58,
+      "Four of a Kind": 11,
+      "Straight Flush": 1
+    }
+  },
+  "shop": {
+    "n_decisions": 4931,
+    "action_counts": {
+      "OpenBooster": 1186,
+      "BuyCard": 307,
+      "Reroll": 1168,
+      "SellJoker": 143,
+      "BuyAndUse": 219,
+      "SwapJokersRight": 205,
+      "NextRound": 885,
+      "SellConsumable": 36,
+      "UseConsumable": 95,
+      "SwapBuyJoker": 140,
+      "SwapJokersLeft": 528,
+      "RedeemVoucher": 19
+    },
+    "reroll_median_dollars": 23.0,
+    "reroll_keeps_25_cap_rate": 0.3408,
+    "next_round_median_dollars": 39.0,
+    "voucher_buy_rate_when_avail": 0.0042,
+    "top_bought_jokers": {
+      "j_popcorn": 25,
+      "j_raised_fist": 25,
+      "j_supernova": 24,
+      "j_banner": 20,
+      "j_sly": 18,
+      "j_green_joker": 18,
+      "j_blue_joker": 17,
+      "j_ice_cream": 17,
+      "j_abstract": 16,
+      "j_gros_michel": 15,
+      "j_jolly": 14,
+      "j_swashbuckler": 13,
+      "j_duo": 11,
+      "j_odd_todd": 11,
+      "j_mystic_summit": 10
+    },
+    "top_bought_planets": {
+      "c_mercury": 68,
+      "c_uranus": 42
+    },
+    "top_bought_tarots": {
+      "c_wheel_of_fortune": 22,
+      "c_hermit": 20,
+      "c_emperor": 19,
+      "c_high_priestess": 16,
+      "c_temperance": 15,
+      "c_fool": 14,
+      "c_judgement": 8,
+      "c_lovers": 2,
+      "c_magician": 1
+    },
+    "top_opened_packs": {
+      "j_droll": 30,
+      "c_neptune": 21,
+      "c_venus": 20,
+      "j_runner": 19,
+      "j_crafty": 18,
+      "c_empress": 18,
+      "j_walkie_talkie": 17,
+      "j_credit_card": 17,
+      "j_shoot_the_moon": 17,
+      "c_sun": 17
+    },
+    "top_redeemed_vouchers": {
+      "j_gluttenous_joker": 2,
+      "j_half": 1,
+      "j_stencil": 1,
+      "c_judgement": 1,
+      "j_juggler": 1,
+      "j_todo_list": 1,
+      "j_greedy_joker": 1,
+      "j_credit_card": 1,
+      "j_scary_face": 1,
+      "j_lusty_joker": 1
+    },
+    "top_sold_jokers": {
+      "j_popcorn": 17,
+      "j_mad": 14,
+      "j_odd_todd": 12,
+      "j_ice_cream": 10,
+      "j_smiley": 10,
+      "j_mystic_summit": 10,
+      "j_sly": 10,
+      "j_joker": 8,
+      "j_swashbuckler": 8,
+      "j_mail": 7
+    }
+  },
+  "pack": {
+    "n_decisions": 1415,
+    "skip_rate": 0.0,
+    "picked_sets": {
+      "Planet": 428,
+      "Tarot": 394,
+      "": 345,
+      "Joker": 184,
+      "Default": 26,
+      "Spectral": 25,
+      "Enhanced": 13
+    },
+    "top_picked_keys": {
+      "c_mercury": 229,
+      "c_uranus": 129,
+      "c_hermit": 72,
+      "c_wheel_of_fortune": 51,
+      "c_temperance": 47,
+      "c_fool": 39,
+      "c_pluto": 32,
+      "c_high_priestess": 31,
+      "c_base": 26,
+      "c_moon": 25,
+      "c_world": 21,
+      "c_venus": 19,
+      "c_emperor": 19,
+      "c_sun": 17,
+      "c_saturn": 16
+    }
+  },
+  "value_regression": {
+    "n_samples": 3233,
+    "r2_linear": 0.4425,
+    "std_betas": {
+      "ante": -2.5748,
+      "blinds_beaten": -0.0,
+      "dollars": 2.2165,
+      "n_jokers": -0.6214,
+      "n_xmult": 1.2901,
+      "n_econ": -0.0504,
+      "n_scaling": 1.6746,
+      "max_hand_lvl": 1.7324,
+      "hands_left": 1.3001,
+      "score_ratio": 1.0607
+    },
+    "correlations": {
+      "ante": 0.1716,
+      "blinds_beaten": NaN,
+      "dollars": 0.5056,
+      "n_jokers": 0.1944,
+      "n_xmult": 0.259,
+      "n_econ": -0.0995,
+      "n_scaling": 0.3582,
+      "max_hand_lvl": 0.2251,
+      "hands_left": 0.2335,
+      "score_ratio": -0.0438
+    }
+  }
+}

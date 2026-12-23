@@ -1,0 +1,825 @@
+{
+  "total_params": 1364754,
+  "module_params": {
+    "center_emb": 9760,
+    "blind_emb": 512,
+    "rank_emb": 192,
+    "suit_emb": 30,
+    "enh_emb": 80,
+    "ed_emb": 36,
+    "seal_emb": 36,
+    "ent_type_emb": 1152,
+    "slot_pos_emb": 1920,
+    "round_played_proj": 2304,
+    "deck_proj": 1920,
+    "global_proj": 86208,
+    "hand_proj": 10752,
+    "joker_proj": 19584,
+    "cons_proj": 16128,
+    "shop_proj": 18240,
+    "pack_proj": 24960,
+    "blocks": 891072,
+    "post_norm": 384,
+    "value_head": 166657,
+    "subset_featurizer": 0,
+    "act_type_emb": 2304,
+    "g_to_act": 18528,
+    "ent_to_act": 18528,
+    "swap_buy_to_act": 18528,
+    "sel_to_act": 18528,
+    "held_to_act": 18528,
+    "sub_to_act": 6144,
+    "type_sel_gate": 2304,
+    "type_held_gate": 2304,
+    "type_sub_gate": 2304,
+    "act_hidden": 4656,
+    "act_out": 49,
+    "act_type_bias": 24,
+    "aux_play_head": 98
+  },
+  "act_type_bias": {
+    "PlayHand": -0.0519,
+    "Discard": 0.0469,
+    "SelectBlind": 0.0991,
+    "SkipBlind": -0.4393,
+    "CashOut": 0.0938,
+    "Reroll": 0.0692,
+    "NextRound": 0.0235,
+    "SkipPack": 0.0895,
+    "BuyCard": -0.0287,
+    "SellJoker": -0.1721,
+    "SellConsumable": -0.0599,
+    "UseConsumable": 0.1283,
+    "RedeemVoucher": -0.1858,
+    "OpenBooster": 0.0957,
+    "PickPackCard": 0.0452,
+    "SwapJokersLeft": -0.1257,
+    "SwapJokersRight": -0.0176,
+    "SwapHandLeft": 0.0688,
+    "SwapHandRight": -0.0128,
+    "SortRank": 0.0186,
+    "SortSuit": -0.0299,
+    "RerollBoss": -0.0206,
+    "BuyAndUse": 0.0355,
+    "SwapBuyJoker": -0.5853
+  },
+  "subset_feature_importance": {
+    "PlayHand": [
+      {
+        "feature": "card_sharp_active",
+        "l2_norm": 4.9629,
+        "signed_linear_weight": 4.158
+      },
+      {
+        "feature": "hand_oh:Straight",
+        "l2_norm": 4.4426,
+        "signed_linear_weight": 6.5837
+      },
+      {
+        "feature": "hand_oh:Full House",
+        "l2_norm": 4.2897,
+        "signed_linear_weight": 6.8458
+      },
+      {
+        "feature": "score_vs_best",
+        "l2_norm": 4.2544,
+        "signed_linear_weight": 6.3333
+      },
+      {
+        "feature": "hand_oh:Flush",
+        "l2_norm": 4.1165,
+        "signed_linear_weight": 6.1678
+      },
+      {
+        "feature": "will_clear",
+        "l2_norm": 4.1034,
+        "signed_linear_weight": 4.782
+      },
+      {
+        "feature": "hand_oh:Pair",
+        "l2_norm": 3.3334,
+        "signed_linear_weight": -4.6092
+      },
+      {
+        "feature": "hand_oh:High Card",
+        "l2_norm": 3.3151,
+        "signed_linear_weight": -4.6126
+      },
+      {
+        "feature": "sel_hl:log_chips",
+        "l2_norm": 3.1626,
+        "signed_linear_weight": 3.9486
+      },
+      {
+        "feature": "sel_hl:log_mult",
+        "l2_norm": 3.1608,
+        "signed_linear_weight": 4.0374
+      },
+      {
+        "feature": "sel_hl:played",
+        "l2_norm": 3.0873,
+        "signed_linear_weight": 2.3094
+      },
+      {
+        "feature": "held_num_pairs",
+        "l2_norm": 3.0486,
+        "signed_linear_weight": 3.9892
+      },
+      {
+        "feature": "margin_rem",
+        "l2_norm": 2.9125,
+        "signed_linear_weight": 3.5086
+      },
+      {
+        "feature": "hand_oh:Two Pair",
+        "l2_norm": 2.7359,
+        "signed_linear_weight": 2.0537
+      },
+      {
+        "feature": "score_vs_blind",
+        "l2_norm": 2.7249,
+        "signed_linear_weight": 3.7025
+      },
+      {
+        "feature": "log_tot_est",
+        "l2_norm": 2.6958,
+        "signed_linear_weight": 3.2152
+      },
+      {
+        "feature": "held_max_rank",
+        "l2_norm": 2.5775,
+        "signed_linear_weight": 2.1852
+      },
+      {
+        "feature": "sel:face_down",
+        "l2_norm": 2.566,
+        "signed_linear_weight": 3.0791
+      },
+      {
+        "feature": "hand_oh:Three of a Kind",
+        "l2_norm": 2.3678,
+        "signed_linear_weight": -2.1161
+      },
+      {
+        "feature": "log_est_score",
+        "l2_norm": 2.2521,
+        "signed_linear_weight": 2.1126
+      }
+    ],
+    "Discard": [
+      {
+        "feature": "card_sharp_active",
+        "l2_norm": 2.7914,
+        "signed_linear_weight": 2.3072
+      },
+      {
+        "feature": "hand_oh:Straight",
+        "l2_norm": 2.4478,
+        "signed_linear_weight": 3.3025
+      },
+      {
+        "feature": "will_clear",
+        "l2_norm": 2.4068,
+        "signed_linear_weight": 2.6
+      },
+      {
+        "feature": "hand_oh:Full House",
+        "l2_norm": 2.3906,
+        "signed_linear_weight": 3.8297
+      },
+      {
+        "feature": "score_vs_best",
+        "l2_norm": 2.3573,
+        "signed_linear_weight": 3.2035
+      },
+      {
+        "feature": "hand_oh:Flush",
+        "l2_norm": 2.2977,
+        "signed_linear_weight": 2.9948
+      },
+      {
+        "feature": "hand_oh:Pair",
+        "l2_norm": 2.0606,
+        "signed_linear_weight": -2.6801
+      },
+      {
+        "feature": "held_num_pairs",
+        "l2_norm": 1.9736,
+        "signed_linear_weight": 2.4173
+      },
+      {
+        "feature": "sel_hl:log_chips",
+        "l2_norm": 1.9473,
+        "signed_linear_weight": 1.6468
+      },
+      {
+        "feature": "hand_oh:High Card",
+        "l2_norm": 1.9071,
+        "signed_linear_weight": -2.1778
+      },
+      {
+        "feature": "sel_hl:log_mult",
+        "l2_norm": 1.8949,
+        "signed_linear_weight": 1.566
+      },
+      {
+        "feature": "sel_hl:played",
+        "l2_norm": 1.8913,
+        "signed_linear_weight": 1.221
+      },
+      {
+        "feature": "margin_rem",
+        "l2_norm": 1.7362,
+        "signed_linear_weight": 2.1232
+      },
+      {
+        "feature": "hand_oh:Two Pair",
+        "l2_norm": 1.7347,
+        "signed_linear_weight": 1.2124
+      },
+      {
+        "feature": "score_vs_blind",
+        "l2_norm": 1.68,
+        "signed_linear_weight": 1.8851
+      },
+      {
+        "feature": "held_max_rank",
+        "l2_norm": 1.6699,
+        "signed_linear_weight": 0.9866
+      },
+      {
+        "feature": "sel:face_down",
+        "l2_norm": 1.6598,
+        "signed_linear_weight": 1.7873
+      },
+      {
+        "feature": "log_tot_est",
+        "l2_norm": 1.6579,
+        "signed_linear_weight": 1.7708
+      },
+      {
+        "feature": "hand_oh:Three of a Kind",
+        "l2_norm": 1.635,
+        "signed_linear_weight": -1.5348
+      },
+      {
+        "feature": "sel:debuffed",
+        "l2_norm": 1.5605,
+        "signed_linear_weight": -0.4519
+      }
+    ],
+    "UseConsumable": [
+      {
+        "feature": "card_sharp_active",
+        "l2_norm": 3.5745,
+        "signed_linear_weight": 3.1639
+      },
+      {
+        "feature": "hand_oh:Straight",
+        "l2_norm": 3.2016,
+        "signed_linear_weight": 4.6915
+      },
+      {
+        "feature": "hand_oh:Full House",
+        "l2_norm": 3.1469,
+        "signed_linear_weight": 5.1345
+      },
+      {
+        "feature": "score_vs_best",
+        "l2_norm": 3.1116,
+        "signed_linear_weight": 4.6113
+      },
+      {
+        "feature": "will_clear",
+        "l2_norm": 2.9893,
+        "signed_linear_weight": 3.4754
+      },
+      {
+        "feature": "hand_oh:Flush",
+        "l2_norm": 2.9678,
+        "signed_linear_weight": 4.3403
+      },
+      {
+        "feature": "hand_oh:Pair",
+        "l2_norm": 2.4804,
+        "signed_linear_weight": -3.4544
+      },
+      {
+        "feature": "hand_oh:High Card",
+        "l2_norm": 2.4521,
+        "signed_linear_weight": -3.2536
+      },
+      {
+        "feature": "sel_hl:log_chips",
+        "l2_norm": 2.4285,
+        "signed_linear_weight": 2.7153
+      },
+      {
+        "feature": "sel_hl:played",
+        "l2_norm": 2.4274,
+        "signed_linear_weight": 1.8936
+      },
+      {
+        "feature": "held_num_pairs",
+        "l2_norm": 2.3842,
+        "signed_linear_weight": 3.1362
+      },
+      {
+        "feature": "sel_hl:log_mult",
+        "l2_norm": 2.3831,
+        "signed_linear_weight": 2.6877
+      },
+      {
+        "feature": "margin_rem",
+        "l2_norm": 2.1652,
+        "signed_linear_weight": 2.6388
+      },
+      {
+        "feature": "hand_oh:Two Pair",
+        "l2_norm": 2.1407,
+        "signed_linear_weight": 1.6552
+      },
+      {
+        "feature": "score_vs_blind",
+        "l2_norm": 2.0648,
+        "signed_linear_weight": 2.7055
+      },
+      {
+        "feature": "held_max_rank",
+        "l2_norm": 2.0407,
+        "signed_linear_weight": 1.5614
+      },
+      {
+        "feature": "sel:face_down",
+        "l2_norm": 2.0117,
+        "signed_linear_weight": 2.375
+      },
+      {
+        "feature": "log_tot_est",
+        "l2_norm": 1.9999,
+        "signed_linear_weight": 2.3845
+      },
+      {
+        "feature": "hand_oh:Three of a Kind",
+        "l2_norm": 1.9025,
+        "signed_linear_weight": -1.7779
+      },
+      {
+        "feature": "log_est_score",
+        "l2_norm": 1.7738,
+        "signed_linear_weight": 1.3188
+      }
+    ],
+    "PickPackCard": [
+      {
+        "feature": "card_sharp_active",
+        "l2_norm": 3.3392,
+        "signed_linear_weight": 2.8444
+      },
+      {
+        "feature": "hand_oh:Straight",
+        "l2_norm": 3.0336,
+        "signed_linear_weight": 4.3228
+      },
+      {
+        "feature": "hand_oh:Full House",
+        "l2_norm": 2.912,
+        "signed_linear_weight": 4.7345
+      },
+      {
+        "feature": "score_vs_best",
+        "l2_norm": 2.8979,
+        "signed_linear_weight": 4.1986
+      },
+      {
+        "feature": "will_clear",
+        "l2_norm": 2.8534,
+        "signed_linear_weight": 3.271
+      },
+      {
+        "feature": "hand_oh:Flush",
+        "l2_norm": 2.818,
+        "signed_linear_weight": 3.9844
+      },
+      {
+        "feature": "hand_oh:Pair",
+        "l2_norm": 2.4001,
+        "signed_linear_weight": -3.2902
+      },
+      {
+        "feature": "hand_oh:High Card",
+        "l2_norm": 2.2992,
+        "signed_linear_weight": -2.9415
+      },
+      {
+        "feature": "sel_hl:log_chips",
+        "l2_norm": 2.274,
+        "signed_linear_weight": 2.3274
+      },
+      {
+        "feature": "sel_hl:played",
+        "l2_norm": 2.2473,
+        "signed_linear_weight": 1.5419
+      },
+      {
+        "feature": "held_num_pairs",
+        "l2_norm": 2.2471,
+        "signed_linear_weight": 2.8584
+      },
+      {
+        "feature": "sel_hl:log_mult",
+        "l2_norm": 2.2442,
+        "signed_linear_weight": 2.3386
+      },
+      {
+        "feature": "margin_rem",
+        "l2_norm": 2.0403,
+        "signed_linear_weight": 2.5136
+      },
+      {
+        "feature": "hand_oh:Two Pair",
+        "l2_norm": 2.0218,
+        "signed_linear_weight": 1.4641
+      },
+      {
+        "feature": "score_vs_blind",
+        "l2_norm": 1.9647,
+        "signed_linear_weight": 2.4855
+      },
+      {
+        "feature": "log_tot_est",
+        "l2_norm": 1.9281,
+        "signed_linear_weight": 2.2402
+      },
+      {
+        "feature": "held_max_rank",
+        "l2_norm": 1.906,
+        "signed_linear_weight": 1.3298
+      },
+      {
+        "feature": "sel:face_down",
+        "l2_norm": 1.8962,
+        "signed_linear_weight": 2.1422
+      },
+      {
+        "feature": "hand_oh:Three of a Kind",
+        "l2_norm": 1.81,
+        "signed_linear_weight": -1.7
+      },
+      {
+        "feature": "held_straight_prox",
+        "l2_norm": 1.6867,
+        "signed_linear_weight": 2.0911
+      }
+    ]
+  },
+  "joker_emb_neighbors": {
+    "Blueprint": [
+      {
+        "name": "Astronomer",
+        "key": "j_astronomer",
+        "cos_sim": 0.499
+      },
+      {
+        "name": "Scary Face",
+        "key": "j_scary_face",
+        "cos_sim": 0.423
+      },
+      {
+        "name": "Hanging Chad",
+        "key": "j_hanging_chad",
+        "cos_sim": 0.414
+      },
+      {
+        "name": "Green Joker",
+        "key": "j_green_joker",
+        "cos_sim": 0.387
+      },
+      {
+        "name": "Obelisk",
+        "key": "j_obelisk",
+        "cos_sim": 0.34
+      }
+    ],
+    "Baron": [
+      {
+        "name": "Throwback",
+        "key": "j_throwback",
+        "cos_sim": 0.518
+      },
+      {
+        "name": "Erosion",
+        "key": "j_erosion",
+        "cos_sim": 0.489
+      },
+      {
+        "name": "8 Ball",
+        "key": "j_8_ball",
+        "cos_sim": 0.41
+      },
+      {
+        "name": "Obelisk",
+        "key": "j_obelisk",
+        "cos_sim": 0.404
+      },
+      {
+        "name": "Zany Joker",
+        "key": "j_zany",
+        "cos_sim": 0.358
+      }
+    ],
+    "Mime": [
+      {
+        "name": "Ride the Bus",
+        "key": "j_ride_the_bus",
+        "cos_sim": 0.408
+      },
+      {
+        "name": "Reserved Parking",
+        "key": "j_reserved_parking",
+        "cos_sim": 0.4
+      },
+      {
+        "name": "Vampire",
+        "key": "j_vampire",
+        "cos_sim": 0.3
+      },
+      {
+        "name": "Castle",
+        "key": "j_castle",
+        "cos_sim": 0.297
+      },
+      {
+        "name": "Zany Joker",
+        "key": "j_zany",
+        "cos_sim": 0.295
+      }
+    ],
+    "Photograph": [
+      {
+        "name": "Fortune Teller",
+        "key": "j_fortune_teller",
+        "cos_sim": 0.4
+      },
+      {
+        "name": "Devious Joker",
+        "key": "j_devious",
+        "cos_sim": 0.373
+      },
+      {
+        "name": "Loyalty Card",
+        "key": "j_loyalty_card",
+        "cos_sim": 0.362
+      },
+      {
+        "name": "Blackboard",
+        "key": "j_blackboard",
+        "cos_sim": 0.344
+      },
+      {
+        "name": "Reserved Parking",
+        "key": "j_reserved_parking",
+        "cos_sim": 0.336
+      }
+    ],
+    "Hanging Chad": [
+      {
+        "name": "Misprint",
+        "key": "j_misprint",
+        "cos_sim": 0.489
+      },
+      {
+        "name": "Blueprint",
+        "key": "j_blueprint",
+        "cos_sim": 0.414
+      },
+      {
+        "name": "Chicot",
+        "key": "j_chicot",
+        "cos_sim": 0.387
+      },
+      {
+        "name": "Astronomer",
+        "key": "j_astronomer",
+        "cos_sim": 0.367
+      },
+      {
+        "name": "Fortune Teller",
+        "key": "j_fortune_teller",
+        "cos_sim": 0.353
+      }
+    ],
+    "Hologram": [
+      {
+        "name": "Delayed Gratification",
+        "key": "j_delayed_grat",
+        "cos_sim": 0.497
+      },
+      {
+        "name": "The Idol",
+        "key": "j_idol",
+        "cos_sim": 0.401
+      },
+      {
+        "name": "Vampire",
+        "key": "j_vampire",
+        "cos_sim": 0.361
+      },
+      {
+        "name": "8 Ball",
+        "key": "j_8_ball",
+        "cos_sim": 0.348
+      },
+      {
+        "name": "Chicot",
+        "key": "j_chicot",
+        "cos_sim": 0.296
+      }
+    ],
+    "Constellation": [
+      {
+        "name": "Juggler",
+        "key": "j_juggler",
+        "cos_sim": 0.343
+      },
+      {
+        "name": "Crafty Joker",
+        "key": "j_crafty",
+        "cos_sim": 0.291
+      },
+      {
+        "name": "Shortcut",
+        "key": "j_shortcut",
+        "cos_sim": 0.281
+      },
+      {
+        "name": "Burnt Joker",
+        "key": "j_burnt",
+        "cos_sim": 0.262
+      },
+      {
+        "name": "8 Ball",
+        "key": "j_8_ball",
+        "cos_sim": 0.261
+      }
+    ],
+    "Card Sharp": [
+      {
+        "name": "Fortune Teller",
+        "key": "j_fortune_teller",
+        "cos_sim": 0.466
+      },
+      {
+        "name": "Lucky Cat",
+        "key": "j_lucky_cat",
+        "cos_sim": 0.42
+      },
+      {
+        "name": "Mr. Bones",
+        "key": "j_mr_bones",
+        "cos_sim": 0.404
+      },
+      {
+        "name": "Steel Joker",
+        "key": "j_steel_joker",
+        "cos_sim": 0.392
+      },
+      {
+        "name": "Chicot",
+        "key": "j_chicot",
+        "cos_sim": 0.359
+      }
+    ],
+    "Cavendish": [
+      {
+        "name": "Banner",
+        "key": "j_banner",
+        "cos_sim": 0.454
+      },
+      {
+        "name": "Four Fingers",
+        "key": "j_four_fingers",
+        "cos_sim": 0.394
+      },
+      {
+        "name": "Ramen",
+        "key": "j_ramen",
+        "cos_sim": 0.366
+      },
+      {
+        "name": "Ceremonial Dagger",
+        "key": "j_ceremonial",
+        "cos_sim": 0.321
+      },
+      {
+        "name": "Smeared Joker",
+        "key": "j_smeared",
+        "cos_sim": 0.301
+      }
+    ],
+    "Golden Joker": [
+      {
+        "name": "Hack",
+        "key": "j_hack",
+        "cos_sim": 0.358
+      },
+      {
+        "name": "Hallucination",
+        "key": "j_hallucination",
+        "cos_sim": 0.357
+      },
+      {
+        "name": "Acrobat",
+        "key": "j_acrobat",
+        "cos_sim": 0.352
+      },
+      {
+        "name": "Smeared Joker",
+        "key": "j_smeared",
+        "cos_sim": 0.339
+      },
+      {
+        "name": "Abstract Joker",
+        "key": "j_abstract",
+        "cos_sim": 0.326
+      }
+    ],
+    "Joker": [
+      {
+        "name": "Four Fingers",
+        "key": "j_four_fingers",
+        "cos_sim": 0.422
+      },
+      {
+        "name": "Onyx Agate",
+        "key": "j_onyx_agate",
+        "cos_sim": 0.416
+      },
+      {
+        "name": "Arrowhead",
+        "key": "j_arrowhead",
+        "cos_sim": 0.369
+      },
+      {
+        "name": "Sly Joker",
+        "key": "j_sly",
+        "cos_sim": 0.35
+      },
+      {
+        "name": "Chaos the Clown",
+        "key": "j_chaos",
+        "cos_sim": 0.311
+      }
+    ],
+    "The Duo": [
+      {
+        "name": "Runner",
+        "key": "j_runner",
+        "cos_sim": 0.55
+      },
+      {
+        "name": "Marble Joker",
+        "key": "j_marble",
+        "cos_sim": 0.395
+      },
+      {
+        "name": "Hiker",
+        "key": "j_hiker",
+        "cos_sim": 0.382
+      },
+      {
+        "name": "Glass Joker",
+        "key": "j_glass",
+        "cos_sim": 0.344
+      },
+      {
+        "name": "Blueprint",
+        "key": "j_blueprint",
+        "cos_sim": 0.311
+      }
+    ]
+  },
+  "global_input_weight_norms": {
+    "phase_onehot[0:6]": 1.467,
+    "blind_type[6:10]": 1.4141,
+    "ante[10]": 3.4593,
+    "dollars_lin[11]": 4.1673,
+    "dollars_log[12]": 1.3663,
+    "hands_left[14]": 1.5068,
+    "discards_left[15]": 1.2264,
+    "blind_target_log[18]": 1.3697,
+    "score_progress[19]": 1.386,
+    "boss_id_scalar[26]": 1.2227,
+    "hand_levels[30:90]": 1.2854,
+    "vouchers[90:122]": 1.2696,
+    "tags_and_misc[122:225]": 1.2328,
+    "best_hand_summary[225:235]": 1.4413,
+    "boss_blind_emb[235:251]": 1.2124
+  },
+  "value_head_pool_norms": {
+    "global_ctx": 12.6453,
+    "hand_mean": 11.0658,
+    "joker_mean": 13.3232,
+    "shop_mean": 10.8343
+  }
+}

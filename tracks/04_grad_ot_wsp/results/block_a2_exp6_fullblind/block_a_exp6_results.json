@@ -1,0 +1,6384 @@
+{
+  "config": {
+    "device": "cuda",
+    "batch_size": 4,
+    "prefill_batch_size": 1,
+    "ranks": [
+      1,
+      4
+    ],
+    "tau": 0.9,
+    "lam_ratio": 0.35,
+    "shop_scale": 0.6,
+    "max_rel_norm": 0.03,
+    "z_ratio": 0.4,
+    "full_blind_base": true,
+    "max_shop_turns": 180,
+    "bg_episodes": 50,
+    "fr_episodes": 20,
+    "seed_start": 10000,
+    "out_dir": "results\\block_a2_exp6_fullblind"
+  },
+  "stock_neutral_ppl": 8.631,
+  "best_label": "exp6_depth_sep_gate_only_r4",
+  "eval_rows": [
+    {
+      "label": "blind_L16_L23_full_down",
+      "seed_start": 10000,
+      "neutral_ppl": 8.6058,
+      "neutral_kl": 0.001337,
+      "suites": {
+        "blind_gym_fallback": {
+          "mode": "blind_gym",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 50,
+          "seed_range": [
+            10000,
+            10049
+          ],
+          "skill": {
+            "blind_clear_rate": 0.94,
+            "clean_blind_clear_rate": 0.64,
+            "mean_blinds_beaten": 0.94,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 1.9132221131549003,
+            "mean_best_hand_score": 244.74,
+            "max_best_hand_score": 360.0,
+            "mean_best_hand_log10": 2.3743834459617985,
+            "max_best_hand_log10": 2.5563025007672873
+          },
+          "tool_use": {
+            "total_turns": 212,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.8632075471698113,
+            "error_breakdown": {
+              "bad_args": 29
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 23,
+              "bad_args:wrong_card_count(play_hand)": 6
+            }
+          },
+          "phase_breakdown": {
+            "selecting_hand": {
+              "turns": 212,
+              "legal_turns": 183,
+              "legal_rate": 0.8632075471698113,
+              "legal_actions": {
+                "play_hand": 109,
+                "discard": 74
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 127.59291419998044,
+            "gen_sec": 125.74930530006532,
+            "total_completion_tokens": 6958,
+            "tokens_per_sec": 55.3323136330391,
+            "avg_tokens_per_turn": 32.820754716981135,
+            "avg_sec_per_turn": 0.5931571004720062,
+            "mean_turns_per_episode": 4.24
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 5
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 7
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 7
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10020,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10021,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10022,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10023,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 6
+            },
+            {
+              "seed": 10024,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10025,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10026,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10027,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10028,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10029,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10030,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10031,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10032,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10033,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 6
+            },
+            {
+              "seed": 10034,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10035,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10036,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10037,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10038,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10039,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10040,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10041,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10042,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10043,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10044,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10045,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10046,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10047,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 6
+            },
+            {
+              "seed": 10048,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10049,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            }
+          ]
+        },
+        "full_run_fallback": {
+          "mode": "full_run",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.95,
+            "clean_blind_clear_rate": 0.05,
+            "mean_blinds_beaten": 2.75,
+            "mean_ante": 1.55,
+            "win_rate": 0.0,
+            "mean_reward": 3.182174416666669,
+            "mean_best_hand_score": 1406.75,
+            "max_best_hand_score": 16659.0,
+            "mean_best_hand_log10": 2.6195172051260256,
+            "max_best_hand_log10": 4.221648928192229
+          },
+          "tool_use": {
+            "total_turns": 618,
+            "format_valid_rate": 0.9919093851132686,
+            "tool_exists_rate": 0.9983818770226537,
+            "legal_action_rate": 0.8754045307443366,
+            "error_breakdown": {
+              "bad_args": 44,
+              "illegal_action": 32,
+              "no_tool_call": 1
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 22,
+              "engine_rejected:pack_opening:pick_pack": 18,
+              "bad_args:wrong_card_count(play_hand)": 17,
+              "illegal_action:shop:buy_and_use": 13,
+              "bad_args:invalid_card_indices(discard)": 4,
+              "illegal_action:shop:open_booster": 1,
+              "prose_no_tool_call": 1,
+              "bad_args:invalid_card_indices(play_hand)": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 67,
+              "legal_turns": 67,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 67
+              }
+            },
+            "pack_opening": {
+              "turns": 77,
+              "legal_turns": 59,
+              "legal_rate": 0.7662337662337663,
+              "legal_actions": {
+                "pick_pack": 57,
+                "skip_pack": 2
+              }
+            },
+            "selecting_hand": {
+              "turns": 343,
+              "legal_turns": 299,
+              "legal_rate": 0.8717201166180758,
+              "legal_actions": {
+                "play_hand": 173,
+                "discard": 123,
+                "sell_card": 2,
+                "use_consumable": 1
+              }
+            },
+            "shop": {
+              "turns": 131,
+              "legal_turns": 116,
+              "legal_rate": 0.8854961832061069,
+              "legal_actions": {
+                "open_booster": 72,
+                "next_round": 40,
+                "use_consumable": 3,
+                "buy_and_use": 1
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 414.037728700001,
+            "gen_sec": 410.17733709991444,
+            "total_completion_tokens": 16936,
+            "tokens_per_sec": 41.28945816398088,
+            "avg_tokens_per_turn": 27.40453074433657,
+            "avg_sec_per_turn": 0.6637173739480816,
+            "mean_turns_per_episode": 30.9
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 12
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 13
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 49
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 22
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 26
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 26
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 7,
+              "turns": 42
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 32
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 6,
+              "turns": 33
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 30
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 16
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 10,
+              "ante": 4,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 7,
+              "turns": 70
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 7,
+              "turns": 20
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 13
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 18
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 23
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 26
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 15,
+              "ante": 6,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 18,
+              "turns": 126
+            }
+          ]
+        },
+        "full_run_terminate": {
+          "mode": "full_run",
+          "invalid_action_mode": "terminate",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.65,
+            "clean_blind_clear_rate": 0.05,
+            "mean_blinds_beaten": 0.85,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 0.9584666666666668,
+            "mean_best_hand_score": 225.95,
+            "max_best_hand_score": 660.0,
+            "mean_best_hand_log10": 1.9109544394688902,
+            "max_best_hand_log10": 2.8195439355418688
+          },
+          "tool_use": {
+            "total_turns": 197,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.9035532994923858,
+            "error_breakdown": {
+              "bad_args": 12,
+              "illegal_action": 7
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 8,
+              "illegal_action:shop:buy_and_use": 5,
+              "bad_args:wrong_card_count(play_hand)": 4,
+              "engine_rejected:pack_opening:pick_pack": 2
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 29,
+              "legal_turns": 29,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 29
+              }
+            },
+            "pack_opening": {
+              "turns": 19,
+              "legal_turns": 17,
+              "legal_rate": 0.8947368421052632,
+              "legal_actions": {
+                "pick_pack": 17
+              }
+            },
+            "selecting_hand": {
+              "turns": 113,
+              "legal_turns": 101,
+              "legal_rate": 0.8938053097345132,
+              "legal_actions": {
+                "play_hand": 52,
+                "discard": 48,
+                "use_consumable": 1
+              }
+            },
+            "shop": {
+              "turns": 36,
+              "legal_turns": 31,
+              "legal_rate": 0.8611111111111112,
+              "legal_actions": {
+                "open_booster": 19,
+                "next_round": 10,
+                "buy_and_use": 1,
+                "use_consumable": 1
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 106.22061819999362,
+            "gen_sec": 105.00375960007659,
+            "total_completion_tokens": 5352,
+            "tokens_per_sec": 50.96960356832877,
+            "avg_tokens_per_turn": 27.16751269035533,
+            "avg_sec_per_turn": 0.5330140081222162,
+            "mean_turns_per_episode": 9.85
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 11
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 23
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 9
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 15
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 16
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 10
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 23
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            }
+          ]
+        }
+      },
+      "kill_gate": {
+        "status": "PASS",
+        "passed": true,
+        "reasons": [],
+        "dppl_pct": -0.292,
+        "kl_vs_stock": 0.001337,
+        "bg_clear": 0.94,
+        "bg_legal": 0.8632
+      },
+      "wall_sec": 650.5
+    },
+    {
+      "label": "exp6_depth_sep_gate_only_r1",
+      "mean_rel_norm": 0.01776,
+      "seed_start": 10000,
+      "neutral_ppl": 8.6301,
+      "neutral_kl": 0.00138,
+      "suites": {
+        "blind_gym_fallback": {
+          "mode": "blind_gym",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 50,
+          "seed_range": [
+            10000,
+            10049
+          ],
+          "skill": {
+            "blind_clear_rate": 0.88,
+            "clean_blind_clear_rate": 0.54,
+            "mean_blinds_beaten": 0.88,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 1.7560149051449456,
+            "mean_best_hand_score": 230.54,
+            "max_best_hand_score": 360.0,
+            "mean_best_hand_log10": 2.3370633277445423,
+            "max_best_hand_log10": 2.5563025007672873
+          },
+          "tool_use": {
+            "total_turns": 224,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.8348214285714286,
+            "error_breakdown": {
+              "bad_args": 37
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 29,
+              "bad_args:wrong_card_count(play_hand)": 8
+            }
+          },
+          "phase_breakdown": {
+            "selecting_hand": {
+              "turns": 224,
+              "legal_turns": 187,
+              "legal_rate": 0.8348214285714286,
+              "legal_actions": {
+                "play_hand": 104,
+                "discard": 83
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 136.45075450002332,
+            "gen_sec": 134.55572640002356,
+            "total_completion_tokens": 7378,
+            "tokens_per_sec": 54.83230032191858,
+            "avg_tokens_per_turn": 32.9375,
+            "avg_sec_per_turn": 0.6006952071429623,
+            "mean_turns_per_episode": 4.48
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 8
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 7
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 6
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10020,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10021,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 8
+            },
+            {
+              "seed": 10022,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10023,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10024,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10025,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10026,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10027,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10028,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10029,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10030,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10031,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10032,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10033,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 7
+            },
+            {
+              "seed": 10034,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10035,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10036,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10037,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10038,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10039,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10040,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10041,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10042,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10043,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10044,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10045,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10046,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10047,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 6
+            },
+            {
+              "seed": 10048,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 7
+            },
+            {
+              "seed": 10049,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            }
+          ]
+        },
+        "full_run_fallback": {
+          "mode": "full_run",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.85,
+            "clean_blind_clear_rate": 0.0,
+            "mean_blinds_beaten": 2.45,
+            "mean_ante": 1.45,
+            "win_rate": 0.0,
+            "mean_reward": 2.7254467803030313,
+            "mean_best_hand_score": 1186.3,
+            "max_best_hand_score": 16767.0,
+            "mean_best_hand_log10": 2.5549134216616984,
+            "max_best_hand_log10": 4.224455364335568
+          },
+          "tool_use": {
+            "total_turns": 572,
+            "format_valid_rate": 0.9982517482517482,
+            "tool_exists_rate": 0.9982517482517482,
+            "legal_action_rate": 0.8688811188811189,
+            "error_breakdown": {
+              "bad_args": 48,
+              "illegal_action": 26,
+              "unknown_tool": 1
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 27,
+              "bad_args:wrong_card_count(play_hand)": 19,
+              "illegal_action:shop:buy_and_use": 18,
+              "engine_rejected:pack_opening:pick_pack": 7,
+              "bad_args:invalid_card_indices(discard)": 2,
+              "unknown_tool:shop": 1,
+              "illegal_action:shop:open_booster": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 61,
+              "legal_turns": 61,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 61
+              }
+            },
+            "pack_opening": {
+              "turns": 56,
+              "legal_turns": 49,
+              "legal_rate": 0.875,
+              "legal_actions": {
+                "pick_pack": 48,
+                "skip_pack": 1
+              }
+            },
+            "selecting_hand": {
+              "turns": 347,
+              "legal_turns": 299,
+              "legal_rate": 0.861671469740634,
+              "legal_actions": {
+                "play_hand": 167,
+                "discard": 128,
+                "use_consumable": 2,
+                "sell_card": 2
+              }
+            },
+            "shop": {
+              "turns": 108,
+              "legal_turns": 88,
+              "legal_rate": 0.8148148148148148,
+              "legal_actions": {
+                "open_booster": 54,
+                "next_round": 29,
+                "buy_and_use": 3,
+                "use_consumable": 2
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 347.61290929999086,
+            "gen_sec": 343.9036797998415,
+            "total_completion_tokens": 15980,
+            "tokens_per_sec": 46.466499018855124,
+            "avg_tokens_per_turn": 27.937062937062937,
+            "avg_sec_per_turn": 0.6012302094402823,
+            "mean_turns_per_episode": 28.6
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 12
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 13
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 6
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 31
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 19
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 26
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 19
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 31
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 41
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 25
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 31
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 14
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 6,
+              "turns": 39
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 22
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 5,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 47
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 43
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 23
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 14,
+              "ante": 5,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 16,
+              "turns": 116
+            }
+          ]
+        },
+        "full_run_terminate": {
+          "mode": "full_run",
+          "invalid_action_mode": "terminate",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.55,
+            "clean_blind_clear_rate": 0.05,
+            "mean_blinds_beaten": 0.8,
+            "mean_ante": 1.05,
+            "win_rate": 0.0,
+            "mean_reward": 0.9300333333333335,
+            "mean_best_hand_score": 202.1,
+            "max_best_hand_score": 700.0,
+            "mean_best_hand_log10": 1.8691487876201371,
+            "max_best_hand_log10": 2.845098040014257
+          },
+          "tool_use": {
+            "total_turns": 194,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.9020618556701031,
+            "error_breakdown": {
+              "bad_args": 13,
+              "illegal_action": 6
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 13,
+              "illegal_action:shop:buy_and_use": 4,
+              "engine_rejected:pack_opening:pick_pack": 1,
+              "illegal_action:shop:open_booster": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 29,
+              "legal_turns": 29,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 29
+              }
+            },
+            "pack_opening": {
+              "turns": 16,
+              "legal_turns": 15,
+              "legal_rate": 0.9375,
+              "legal_actions": {
+                "pick_pack": 15
+              }
+            },
+            "selecting_hand": {
+              "turns": 114,
+              "legal_turns": 101,
+              "legal_rate": 0.8859649122807017,
+              "legal_actions": {
+                "play_hand": 53,
+                "discard": 48
+              }
+            },
+            "shop": {
+              "turns": 35,
+              "legal_turns": 30,
+              "legal_rate": 0.8571428571428571,
+              "legal_actions": {
+                "open_booster": 15,
+                "next_round": 10,
+                "buy_and_use": 3,
+                "use_consumable": 2
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 119.10734330001287,
+            "gen_sec": 117.85312360001262,
+            "total_completion_tokens": 5275,
+            "tokens_per_sec": 44.75910216773784,
+            "avg_tokens_per_turn": 27.190721649484537,
+            "avg_sec_per_turn": 0.6074903278351166,
+            "mean_turns_per_episode": 9.7
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 12
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 22
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 16
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 33
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            }
+          ]
+        }
+      },
+      "kill_gate": {
+        "status": "PASS",
+        "passed": true,
+        "reasons": [],
+        "dppl_pct": -0.011,
+        "kl_vs_stock": 0.00138,
+        "bg_clear": 0.88,
+        "bg_legal": 0.8348
+      },
+      "wall_sec": 605.5
+    },
+    {
+      "label": "exp6_depth_sep_gate_plus_inprojz_r1",
+      "mean_rel_norm": 0.01381,
+      "seed_start": 10000,
+      "neutral_ppl": 8.6299,
+      "neutral_kl": 0.001377,
+      "suites": {
+        "blind_gym_fallback": {
+          "mode": "blind_gym",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 50,
+          "seed_range": [
+            10000,
+            10049
+          ],
+          "skill": {
+            "blind_clear_rate": 0.88,
+            "clean_blind_clear_rate": 0.62,
+            "mean_blinds_beaten": 0.88,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 1.7803180919118635,
+            "mean_best_hand_score": 239.28,
+            "max_best_hand_score": 476.0,
+            "mean_best_hand_log10": 2.3458758080615216,
+            "max_best_hand_log10": 2.677606952720493
+          },
+          "tool_use": {
+            "total_turns": 222,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.8423423423423423,
+            "error_breakdown": {
+              "bad_args": 35
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 22,
+              "bad_args:wrong_card_count(play_hand)": 13
+            }
+          },
+          "phase_breakdown": {
+            "selecting_hand": {
+              "turns": 222,
+              "legal_turns": 187,
+              "legal_rate": 0.8423423423423423,
+              "legal_actions": {
+                "play_hand": 102,
+                "discard": 85
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 133.5050096999912,
+            "gen_sec": 131.64773959995364,
+            "total_completion_tokens": 7294,
+            "tokens_per_sec": 55.40543287841282,
+            "avg_tokens_per_turn": 32.85585585585586,
+            "avg_sec_per_turn": 0.5930078360358272,
+            "mean_turns_per_episode": 4.44
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 4
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 7
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 5
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10020,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10021,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 8
+            },
+            {
+              "seed": 10022,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10023,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10024,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10025,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10026,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10027,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10028,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10029,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10030,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10031,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10032,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10033,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 7
+            },
+            {
+              "seed": 10034,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10035,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10036,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10037,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10038,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10039,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10040,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10041,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10042,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10043,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 6
+            },
+            {
+              "seed": 10044,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10045,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10046,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10047,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 8
+            },
+            {
+              "seed": 10048,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 7
+            },
+            {
+              "seed": 10049,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            }
+          ]
+        },
+        "full_run_fallback": {
+          "mode": "full_run",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.95,
+            "clean_blind_clear_rate": 0.0,
+            "mean_blinds_beaten": 2.25,
+            "mean_ante": 1.4,
+            "win_rate": 0.0,
+            "mean_reward": 2.561218229166666,
+            "mean_best_hand_score": 406.65,
+            "max_best_hand_score": 1000.0,
+            "mean_best_hand_log10": 2.5428920124618926,
+            "max_best_hand_log10": 3.0
+          },
+          "tool_use": {
+            "total_turns": 544,
+            "format_valid_rate": 0.9981617647058824,
+            "tool_exists_rate": 0.9926470588235294,
+            "legal_action_rate": 0.8768382352941176,
+            "error_breakdown": {
+              "bad_args": 39,
+              "illegal_action": 24,
+              "unknown_tool": 4
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 22,
+              "bad_args:wrong_card_count(play_hand)": 17,
+              "illegal_action:shop:buy_and_use": 17,
+              "engine_rejected:pack_opening:pick_pack": 5,
+              "unknown_tool:blind_select": 2,
+              "unknown_tool:shop": 2,
+              "engine_rejected:selecting_hand:use_consumable": 1,
+              "illegal_action:shop:open_booster": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 54,
+              "legal_turns": 54,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 54
+              }
+            },
+            "pack_opening": {
+              "turns": 42,
+              "legal_turns": 37,
+              "legal_rate": 0.8809523809523809,
+              "legal_actions": {
+                "pick_pack": 36,
+                "skip_pack": 1
+              }
+            },
+            "selecting_hand": {
+              "turns": 357,
+              "legal_turns": 315,
+              "legal_rate": 0.8823529411764706,
+              "legal_actions": {
+                "play_hand": 165,
+                "discard": 147,
+                "sell_card": 2,
+                "use_consumable": 1
+              }
+            },
+            "shop": {
+              "turns": 91,
+              "legal_turns": 71,
+              "legal_rate": 0.7802197802197802,
+              "legal_actions": {
+                "open_booster": 40,
+                "next_round": 25,
+                "buy_and_use": 3,
+                "use_consumable": 2,
+                "sell_card": 1
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 299.12118419999024,
+            "gen_sec": 295.7295431001403,
+            "total_completion_tokens": 15411,
+            "tokens_per_sec": 52.11180404381009,
+            "avg_tokens_per_turn": 28.329044117647058,
+            "avg_sec_per_turn": 0.5436204836399637,
+            "mean_turns_per_episode": 27.2
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 12
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 6,
+              "turns": 36
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 52
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 31
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 25
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 34
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 18
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 28
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 34
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 15
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 26
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 32
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 14
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 6,
+              "turns": 36
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 11
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 23
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 5,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 52
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 24
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 7,
+              "turns": 34
+            }
+          ]
+        },
+        "full_run_terminate": {
+          "mode": "full_run",
+          "invalid_action_mode": "terminate",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.65,
+            "clean_blind_clear_rate": 0.05,
+            "mean_blinds_beaten": 0.75,
+            "mean_ante": 1.05,
+            "win_rate": 0.0,
+            "mean_reward": 0.8600333333333335,
+            "mean_best_hand_score": 210.45,
+            "max_best_hand_score": 665.0,
+            "mean_best_hand_log10": 1.8936909132841386,
+            "max_best_hand_log10": 2.8228216453031045
+          },
+          "tool_use": {
+            "total_turns": 186,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 0.9946236559139785,
+            "legal_action_rate": 0.8978494623655914,
+            "error_breakdown": {
+              "bad_args": 14,
+              "illegal_action": 4,
+              "unknown_tool": 1
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 11,
+              "bad_args:wrong_card_count(play_hand)": 3,
+              "illegal_action:shop:buy_and_use": 3,
+              "unknown_tool:shop": 1,
+              "engine_rejected:pack_opening:pick_pack": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 29,
+              "legal_turns": 29,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 29
+              }
+            },
+            "pack_opening": {
+              "turns": 17,
+              "legal_turns": 16,
+              "legal_rate": 0.9411764705882353,
+              "legal_actions": {
+                "pick_pack": 16
+              }
+            },
+            "selecting_hand": {
+              "turns": 105,
+              "legal_turns": 91,
+              "legal_rate": 0.8666666666666667,
+              "legal_actions": {
+                "play_hand": 50,
+                "discard": 41
+              }
+            },
+            "shop": {
+              "turns": 35,
+              "legal_turns": 31,
+              "legal_rate": 0.8857142857142857,
+              "legal_actions": {
+                "open_booster": 16,
+                "next_round": 10,
+                "buy_and_use": 3,
+                "use_consumable": 2
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 108.18729830000666,
+            "gen_sec": 107.0073342997348,
+            "total_completion_tokens": 5065,
+            "tokens_per_sec": 47.333204150405166,
+            "avg_tokens_per_turn": 27.231182795698924,
+            "avg_sec_per_turn": 0.5753082489233053,
+            "mean_turns_per_episode": 9.3
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 12
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 17
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 29
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 9
+            }
+          ]
+        }
+      },
+      "kill_gate": {
+        "status": "PASS",
+        "passed": true,
+        "reasons": [],
+        "dppl_pct": -0.013,
+        "kl_vs_stock": 0.001377,
+        "bg_clear": 0.88,
+        "bg_legal": 0.8423
+      },
+      "wall_sec": 543.0
+    },
+    {
+      "label": "exp6_depth_sep_gate_only_r4",
+      "mean_rel_norm": 0.02061,
+      "seed_start": 10000,
+      "neutral_ppl": 8.6134,
+      "neutral_kl": 0.001422,
+      "suites": {
+        "blind_gym_fallback": {
+          "mode": "blind_gym",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 50,
+          "seed_range": [
+            10000,
+            10049
+          ],
+          "skill": {
+            "blind_clear_rate": 0.86,
+            "clean_blind_clear_rate": 0.46,
+            "mean_blinds_beaten": 0.86,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 1.6609360605335748,
+            "mean_best_hand_score": 230.38,
+            "max_best_hand_score": 360.0,
+            "mean_best_hand_log10": 2.3259355064675957,
+            "max_best_hand_log10": 2.5563025007672873
+          },
+          "tool_use": {
+            "total_turns": 229,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.8078602620087336,
+            "error_breakdown": {
+              "bad_args": 44
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 31,
+              "bad_args:wrong_card_count(play_hand)": 13
+            }
+          },
+          "phase_breakdown": {
+            "selecting_hand": {
+              "turns": 229,
+              "legal_turns": 185,
+              "legal_rate": 0.8078602620087336,
+              "legal_actions": {
+                "play_hand": 94,
+                "discard": 91
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 139.84120550000807,
+            "gen_sec": 137.94687540002633,
+            "total_completion_tokens": 7619,
+            "tokens_per_sec": 55.23140685793704,
+            "avg_tokens_per_turn": 33.2707423580786,
+            "avg_sec_per_turn": 0.6023881021835211,
+            "mean_turns_per_episode": 4.58
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 5
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 7
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 5
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10020,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10021,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10022,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10023,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10024,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10025,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 8
+            },
+            {
+              "seed": 10026,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10027,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10028,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10029,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10030,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10031,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10032,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10033,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 7
+            },
+            {
+              "seed": 10034,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10035,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10036,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10037,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10038,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10039,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10040,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10041,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10042,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10043,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10044,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10045,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10046,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10047,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 6
+            },
+            {
+              "seed": 10048,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 8
+            },
+            {
+              "seed": 10049,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            }
+          ]
+        },
+        "full_run_fallback": {
+          "mode": "full_run",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.95,
+            "clean_blind_clear_rate": 0.0,
+            "mean_blinds_beaten": 3.1,
+            "mean_ante": 1.65,
+            "win_rate": 0.0,
+            "mean_reward": 3.4813082727272753,
+            "mean_best_hand_score": 1466.05,
+            "max_best_hand_score": 16659.0,
+            "mean_best_hand_log10": 2.6530410391146995,
+            "max_best_hand_log10": 4.221648928192229
+          },
+          "tool_use": {
+            "total_turns": 664,
+            "format_valid_rate": 0.9939759036144579,
+            "tool_exists_rate": 0.9984939759036144,
+            "legal_action_rate": 0.8674698795180723,
+            "error_breakdown": {
+              "bad_args": 50,
+              "illegal_action": 37,
+              "no_tool_call": 1
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 27,
+              "illegal_action:shop:buy_and_use": 22,
+              "bad_args:wrong_card_count(play_hand)": 22,
+              "engine_rejected:pack_opening:pick_pack": 14,
+              "illegal_action:shop:open_booster": 1,
+              "prose_no_tool_call": 1,
+              "bad_args:invalid_card_indices(discard)": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 74,
+              "legal_turns": 74,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 74
+              }
+            },
+            "pack_opening": {
+              "turns": 74,
+              "legal_turns": 60,
+              "legal_rate": 0.8108108108108109,
+              "legal_actions": {
+                "pick_pack": 57,
+                "skip_pack": 3
+              }
+            },
+            "selecting_hand": {
+              "turns": 380,
+              "legal_turns": 330,
+              "legal_rate": 0.868421052631579,
+              "legal_actions": {
+                "play_hand": 187,
+                "discard": 141,
+                "sell_card": 1,
+                "use_consumable": 1
+              }
+            },
+            "shop": {
+              "turns": 136,
+              "legal_turns": 112,
+              "legal_rate": 0.8235294117647058,
+              "legal_actions": {
+                "open_booster": 71,
+                "next_round": 38,
+                "buy_and_use": 2,
+                "use_consumable": 1
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 418.04920310000307,
+            "gen_sec": 413.9296183998813,
+            "total_completion_tokens": 18343,
+            "tokens_per_sec": 44.31429688677059,
+            "avg_tokens_per_turn": 27.625,
+            "avg_sec_per_turn": 0.6233879795178935,
+            "mean_turns_per_episode": 33.2
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 9,
+              "turns": 33
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 52
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 32
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 8
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 34
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 18
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 20
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 6,
+              "turns": 36
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 15
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 18
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 32
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 25
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 11,
+              "ante": 4,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 7,
+              "turns": 84
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 15
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 23
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 43
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 24
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 24
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 14,
+              "ante": 5,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 16,
+              "turns": 115
+            }
+          ]
+        },
+        "full_run_terminate": {
+          "mode": "full_run",
+          "invalid_action_mode": "terminate",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.55,
+            "clean_blind_clear_rate": 0.0,
+            "mean_blinds_beaten": 0.65,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 0.6500000000000001,
+            "mean_best_hand_score": 183.85,
+            "max_best_hand_score": 665.0,
+            "mean_best_hand_log10": 1.6530051936900814,
+            "max_best_hand_log10": 2.8228216453031045
+          },
+          "tool_use": {
+            "total_turns": 178,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.8876404494382022,
+            "error_breakdown": {
+              "bad_args": 16,
+              "illegal_action": 4
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 11,
+              "bad_args:wrong_card_count(play_hand)": 5,
+              "illegal_action:shop:buy_and_use": 3,
+              "engine_rejected:pack_opening:pick_pack": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 28,
+              "legal_turns": 28,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 28
+              }
+            },
+            "pack_opening": {
+              "turns": 15,
+              "legal_turns": 14,
+              "legal_rate": 0.9333333333333333,
+              "legal_actions": {
+                "pick_pack": 14
+              }
+            },
+            "selecting_hand": {
+              "turns": 103,
+              "legal_turns": 87,
+              "legal_rate": 0.8446601941747572,
+              "legal_actions": {
+                "discard": 47,
+                "play_hand": 40
+              }
+            },
+            "shop": {
+              "turns": 32,
+              "legal_turns": 29,
+              "legal_rate": 0.90625,
+              "legal_actions": {
+                "open_booster": 15,
+                "next_round": 9,
+                "buy_and_use": 3,
+                "use_consumable": 2
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 106.82961159999832,
+            "gen_sec": 105.68208940004115,
+            "total_completion_tokens": 4883,
+            "tokens_per_sec": 46.20461260484976,
+            "avg_tokens_per_turn": 27.43258426966292,
+            "avg_sec_per_turn": 0.5937196033710177,
+            "mean_turns_per_episode": 8.9
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 11
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 22
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 12
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 23
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            }
+          ]
+        }
+      },
+      "kill_gate": {
+        "status": "PASS",
+        "passed": true,
+        "reasons": [],
+        "dppl_pct": -0.204,
+        "kl_vs_stock": 0.001422,
+        "bg_clear": 0.86,
+        "bg_legal": 0.8079
+      },
+      "wall_sec": 666.9
+    },
+    {
+      "label": "exp6_depth_sep_gate_plus_inprojz_r4",
+      "mean_rel_norm": 0.01636,
+      "seed_start": 10000,
+      "neutral_ppl": 8.6376,
+      "neutral_kl": 0.00143,
+      "suites": {
+        "blind_gym_fallback": {
+          "mode": "blind_gym",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 50,
+          "seed_range": [
+            10000,
+            10049
+          ],
+          "skill": {
+            "blind_clear_rate": 0.9,
+            "clean_blind_clear_rate": 0.54,
+            "mean_blinds_beaten": 0.9,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 1.7966389371659652,
+            "mean_best_hand_score": 244.14,
+            "max_best_hand_score": 476.0,
+            "mean_best_hand_log10": 2.3597624592026305,
+            "max_best_hand_log10": 2.677606952720493
+          },
+          "tool_use": {
+            "total_turns": 223,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.8340807174887892,
+            "error_breakdown": {
+              "bad_args": 37
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 25,
+              "bad_args:wrong_card_count(play_hand)": 12
+            }
+          },
+          "phase_breakdown": {
+            "selecting_hand": {
+              "turns": 223,
+              "legal_turns": 186,
+              "legal_rate": 0.8340807174887892,
+              "legal_actions": {
+                "play_hand": 96,
+                "discard": 90
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 133.90001509999274,
+            "gen_sec": 132.09855260013137,
+            "total_completion_tokens": 7383,
+            "tokens_per_sec": 55.890090047759216,
+            "avg_tokens_per_turn": 33.10762331838565,
+            "avg_sec_per_turn": 0.5923701910319792,
+            "mean_turns_per_episode": 4.46
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 8
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 5
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 6
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10020,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10021,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 8
+            },
+            {
+              "seed": 10022,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10023,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10024,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10025,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 8
+            },
+            {
+              "seed": 10026,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10027,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10028,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10029,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10030,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 6
+            },
+            {
+              "seed": 10031,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10032,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10033,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10034,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10035,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10036,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10037,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10038,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10039,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10040,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 7
+            },
+            {
+              "seed": 10041,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10042,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10043,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10044,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10045,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10046,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10047,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 6
+            },
+            {
+              "seed": 10048,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 8
+            },
+            {
+              "seed": 10049,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            }
+          ]
+        },
+        "full_run_fallback": {
+          "mode": "full_run",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 1.0,
+            "clean_blind_clear_rate": 0.0,
+            "mean_blinds_beaten": 2.85,
+            "mean_ante": 1.55,
+            "win_rate": 0.0,
+            "mean_reward": 2.806272708333336,
+            "mean_best_hand_score": 1445.6,
+            "max_best_hand_score": 16659.0,
+            "mean_best_hand_log10": 2.634464882367999,
+            "max_best_hand_log10": 4.221648928192229
+          },
+          "tool_use": {
+            "total_turns": 616,
+            "format_valid_rate": 0.9935064935064936,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.8425324675324676,
+            "error_breakdown": {
+              "bad_args": 58,
+              "illegal_action": 39
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(play_hand)": 30,
+              "bad_args:wrong_card_count(discard)": 25,
+              "illegal_action:shop:buy_and_use": 21,
+              "engine_rejected:pack_opening:pick_pack": 14,
+              "engine_rejected:selecting_hand:use_consumable": 4,
+              "bad_args:invalid_card_indices(discard)": 2,
+              "bad_args:invalid_card_indices(play_hand)": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 72,
+              "legal_turns": 72,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 72
+              }
+            },
+            "pack_opening": {
+              "turns": 71,
+              "legal_turns": 57,
+              "legal_rate": 0.8028169014084507,
+              "legal_actions": {
+                "pick_pack": 55,
+                "skip_pack": 2
+              }
+            },
+            "selecting_hand": {
+              "turns": 345,
+              "legal_turns": 283,
+              "legal_rate": 0.8202898550724638,
+              "legal_actions": {
+                "play_hand": 161,
+                "discard": 122
+              }
+            },
+            "shop": {
+              "turns": 128,
+              "legal_turns": 107,
+              "legal_rate": 0.8359375,
+              "legal_actions": {
+                "open_booster": 67,
+                "next_round": 36,
+                "buy_and_use": 2,
+                "sell_card": 1,
+                "use_consumable": 1
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 377.4854953000031,
+            "gen_sec": 373.90047029961715,
+            "total_completion_tokens": 17086,
+            "tokens_per_sec": 45.696652872109254,
+            "avg_tokens_per_turn": 27.73701298701299,
+            "avg_sec_per_turn": 0.606981282953924,
+            "mean_turns_per_episode": 30.8
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 12
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 5,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 9,
+              "turns": 44
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 21
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 31
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 25
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 24
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 18
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 22
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 18
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 16
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 19
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 33
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 20
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 10,
+              "ante": 4,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 7,
+              "turns": 71
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 8,
+              "turns": 18
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 23
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 4,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 38
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 24
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 13
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 15,
+              "ante": 6,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 19,
+              "turns": 126
+            }
+          ]
+        },
+        "full_run_terminate": {
+          "mode": "full_run",
+          "invalid_action_mode": "terminate",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.5,
+            "clean_blind_clear_rate": 0.0,
+            "mean_blinds_beaten": 0.55,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 0.48500000000000015,
+            "mean_best_hand_score": 173.25,
+            "max_best_hand_score": 665.0,
+            "mean_best_hand_log10": 1.5365227740507925,
+            "max_best_hand_log10": 2.8228216453031045
+          },
+          "tool_use": {
+            "total_turns": 154,
+            "format_valid_rate": 0.9935064935064936,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.8701298701298701,
+            "error_breakdown": {
+              "bad_args": 16,
+              "illegal_action": 4
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(discard)": 12,
+              "illegal_action:shop:buy_and_use": 4,
+              "bad_args:wrong_card_count(play_hand)": 4
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 26,
+              "legal_turns": 26,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 26
+              }
+            },
+            "pack_opening": {
+              "turns": 11,
+              "legal_turns": 11,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "pick_pack": 11
+              }
+            },
+            "selecting_hand": {
+              "turns": 90,
+              "legal_turns": 74,
+              "legal_rate": 0.8222222222222222,
+              "legal_actions": {
+                "discard": 41,
+                "play_hand": 33
+              }
+            },
+            "shop": {
+              "turns": 27,
+              "legal_turns": 23,
+              "legal_rate": 0.8518518518518519,
+              "legal_actions": {
+                "open_booster": 11,
+                "next_round": 7,
+                "buy_and_use": 3,
+                "use_consumable": 2
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 89.1818432,
+            "gen_sec": 88.08445690013468,
+            "total_completion_tokens": 4247,
+            "tokens_per_sec": 48.215089806536646,
+            "avg_tokens_per_turn": 27.57792207792208,
+            "avg_sec_per_turn": 0.5719769928580174,
+            "mean_turns_per_episode": 7.7
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 11
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 12
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 13
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 14
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 23
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 9
+            }
+          ]
+        }
+      },
+      "kill_gate": {
+        "status": "PASS",
+        "passed": true,
+        "reasons": [],
+        "dppl_pct": 0.076,
+        "kl_vs_stock": 0.00143,
+        "bg_clear": 0.9,
+        "bg_legal": 0.8341
+      },
+      "wall_sec": 602.7
+    },
+    {
+      "label": "exp6_depth_sep_gate_only_r4_matched_norm_rand_ctrl",
+      "seed_start": 10000,
+      "neutral_ppl": 8.6407,
+      "neutral_kl": 0.000864,
+      "suites": {
+        "blind_gym_fallback": {
+          "mode": "blind_gym",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 50,
+          "seed_range": [
+            10000,
+            10049
+          ],
+          "skill": {
+            "blind_clear_rate": 0.58,
+            "clean_blind_clear_rate": 0.26,
+            "mean_blinds_beaten": 0.58,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 0.9355099356752684,
+            "mean_best_hand_score": 178.54,
+            "max_best_hand_score": 360.0,
+            "mean_best_hand_log10": 2.1539482611365344,
+            "max_best_hand_log10": 2.5563025007672873
+          },
+          "tool_use": {
+            "total_turns": 170,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.6352941176470588,
+            "error_breakdown": {
+              "bad_args": 62
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(play_hand)": 62
+            }
+          },
+          "phase_breakdown": {
+            "selecting_hand": {
+              "turns": 170,
+              "legal_turns": 108,
+              "legal_rate": 0.6352941176470588,
+              "legal_actions": {
+                "play_hand": 108
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 87.62538650000351,
+            "gen_sec": 86.28064240008825,
+            "total_completion_tokens": 5900,
+            "tokens_per_sec": 68.3815029174373,
+            "avg_tokens_per_turn": 34.705882352941174,
+            "avg_sec_per_turn": 0.5075331905887545,
+            "mean_turns_per_episode": 3.4
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 4
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10020,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 3
+            },
+            {
+              "seed": 10021,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10022,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10023,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10024,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10025,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 4
+            },
+            {
+              "seed": 10026,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10027,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 4
+            },
+            {
+              "seed": 10028,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 4
+            },
+            {
+              "seed": 10029,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10030,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10031,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 4
+            },
+            {
+              "seed": 10032,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10033,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10034,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10035,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10036,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 4
+            },
+            {
+              "seed": 10037,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10038,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10039,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10040,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 4
+            },
+            {
+              "seed": 10041,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10042,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10043,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10044,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 1
+            },
+            {
+              "seed": 10045,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            },
+            {
+              "seed": 10046,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10047,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 4
+            },
+            {
+              "seed": 10048,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 4
+            },
+            {
+              "seed": 10049,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 2
+            }
+          ]
+        },
+        "full_run_fallback": {
+          "mode": "full_run",
+          "invalid_action_mode": "fallback",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.65,
+            "clean_blind_clear_rate": 0.0,
+            "mean_blinds_beaten": 1.7,
+            "mean_ante": 1.35,
+            "win_rate": 0.0,
+            "mean_reward": 0.6818059469696967,
+            "mean_best_hand_score": 658.55,
+            "max_best_hand_score": 6303.0,
+            "mean_best_hand_log10": 2.4085508943727914,
+            "max_best_hand_log10": 3.799547307125615
+          },
+          "tool_use": {
+            "total_turns": 304,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 0.944078947368421,
+            "legal_action_rate": 0.6907894736842105,
+            "error_breakdown": {
+              "bad_args": 47,
+              "illegal_action": 30,
+              "unknown_tool": 17
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(play_hand)": 47,
+              "illegal_action:shop:buy_card": 29,
+              "unknown_tool:blind_select": 17,
+              "engine_rejected:blind_select:use_consumable": 1
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 62,
+              "legal_turns": 49,
+              "legal_rate": 0.7903225806451613,
+              "legal_actions": {
+                "select_blind": 40,
+                "sell_card": 9
+              }
+            },
+            "selecting_hand": {
+              "turns": 167,
+              "legal_turns": 120,
+              "legal_rate": 0.718562874251497,
+              "legal_actions": {
+                "play_hand": 120
+              }
+            },
+            "shop": {
+              "turns": 75,
+              "legal_turns": 41,
+              "legal_rate": 0.5466666666666666,
+              "legal_actions": {
+                "buy_card": 37,
+                "use_consumable": 4
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 179.55585860001156,
+            "gen_sec": 177.7154299998656,
+            "total_completion_tokens": 8819,
+            "tokens_per_sec": 49.62427854467488,
+            "avg_tokens_per_turn": 29.00986842105263,
+            "avg_sec_per_turn": 0.5845902302627157,
+            "mean_turns_per_episode": 15.2
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 8,
+              "turns": 18
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 5
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 3,
+              "ante": 2,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 23
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 11
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 6,
+              "turns": 21
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 12
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 12,
+              "ante": 5,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 25,
+              "turns": 64
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 5
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 2,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 18
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 6,
+              "ante": 3,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 9,
+              "turns": 38
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 5
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 2,
+              "turns": 13
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 12
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 5
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 3,
+              "turns": 14
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 4,
+              "turns": 13
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 5,
+              "turns": 12
+            }
+          ]
+        },
+        "full_run_terminate": {
+          "mode": "full_run",
+          "invalid_action_mode": "terminate",
+          "num_episodes": 20,
+          "seed_range": [
+            10000,
+            10019
+          ],
+          "skill": {
+            "blind_clear_rate": 0.3,
+            "clean_blind_clear_rate": 0.0,
+            "mean_blinds_beaten": 0.3,
+            "mean_ante": 1,
+            "win_rate": 0.0,
+            "mean_reward": 0.08030000000000008,
+            "mean_best_hand_score": 132.5,
+            "max_best_hand_score": 360.0,
+            "mean_best_hand_log10": 1.848756787615928,
+            "max_best_hand_log10": 2.5563025007672873
+          },
+          "tool_use": {
+            "total_turns": 87,
+            "format_valid_rate": 1.0,
+            "tool_exists_rate": 1.0,
+            "legal_action_rate": 0.7816091954022989,
+            "error_breakdown": {
+              "bad_args": 13,
+              "illegal_action": 6
+            },
+            "illegal_detail_breakdown": {
+              "bad_args:wrong_card_count(play_hand)": 13,
+              "illegal_action:shop:buy_card": 6
+            }
+          },
+          "phase_breakdown": {
+            "blind_select": {
+              "turns": 20,
+              "legal_turns": 20,
+              "legal_rate": 1.0,
+              "legal_actions": {
+                "select_blind": 20
+              }
+            },
+            "selecting_hand": {
+              "turns": 47,
+              "legal_turns": 34,
+              "legal_rate": 0.723404255319149,
+              "legal_actions": {
+                "play_hand": 34
+              }
+            },
+            "shop": {
+              "turns": 20,
+              "legal_turns": 14,
+              "legal_rate": 0.7,
+              "legal_actions": {
+                "buy_card": 10,
+                "use_consumable": 4
+              }
+            }
+          },
+          "speed": {
+            "wall_sec": 40.568360699980985,
+            "gen_sec": 40.02869879992795,
+            "total_completion_tokens": 2464,
+            "tokens_per_sec": 61.55583553478973,
+            "avg_tokens_per_turn": 28.32183908045977,
+            "avg_sec_per_turn": 0.4600999862060684,
+            "mean_turns_per_episode": 4.35
+          },
+          "per_episode": [
+            {
+              "seed": 10000,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 0,
+              "turns": 5
+            },
+            {
+              "seed": 10001,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10002,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10003,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10004,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 2
+            },
+            {
+              "seed": 10005,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10006,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10007,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10008,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10009,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10010,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10011,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 6
+            },
+            {
+              "seed": 10012,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10013,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 8
+            },
+            {
+              "seed": 10014,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            },
+            {
+              "seed": 10015,
+              "blinds_beaten": 1,
+              "ante": 1,
+              "blind_cleared": true,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 7
+            },
+            {
+              "seed": 10016,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10017,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10018,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 3
+            },
+            {
+              "seed": 10019,
+              "blinds_beaten": 0,
+              "ante": 1,
+              "blind_cleared": false,
+              "won": false,
+              "invalid_count": 1,
+              "turns": 4
+            }
+          ]
+        }
+      },
+      "kill_gate": {
+        "status": "KILL",
+        "passed": false,
+        "reasons": [
+          "bg_clear=58.0%<70.0%",
+          "bg_legal=63.5%<75.0%"
+        ],
+        "dppl_pct": 0.112,
+        "kl_vs_stock": 0.000864,
+        "bg_clear": 0.58,
+        "bg_legal": 0.6353
+      },
+      "wall_sec": 310.1
+    }
+  ],
+  "total_wall_sec": 3770.2
+}

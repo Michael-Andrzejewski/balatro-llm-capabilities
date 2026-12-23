@@ -1,0 +1,941 @@
+{
+  "c5_ml20": [
+    {
+      "label": "c5_ml20",
+      "seed": "BHS70000",
+      "best_hand": "32",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 5,
+      "legal_rate": 1.0,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 7H | [4] 4D | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "15",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KH | [1] 8S | [2] 5H | [3] 5C | [4] 4H | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:3 D:4 | 15/300 | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,2,4,6]}}\n</tool_call>",
+          "legal": true,
+          "best": "15",
+          "chips": 15
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] 9S | [1] 8S | [2] 6S | [3] 6C | [4] 5C | [5] 4C | [6] 3S | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 30/300 | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,6,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "32",
+          "chips": 30
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AD | [1] JD | [2] 10D | [3] 6C | [4] 5S | [5] 5C | [6] 4C | [7] 2S",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:1 D:4 | 62/300 | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "32",
+          "chips": 62
+        }
+      ]
+    },
+    {
+      "label": "c5_ml20",
+      "seed": "BHS70001",
+      "best_hand": "580",
+      "final_ante": 2,
+      "blinds_beaten": 3,
+      "turns": 23,
+      "legal_rate": 1.0,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] QD | [2] 10D | [3] 8C | [4] 7D | [5] 6S | [6] 3H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,4,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $10 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":1}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $7 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"open_booster\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "pack_opening",
+          "hand": "",
+          "hud": "HUD: pack_opening | A1 | $3 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"pick_pack\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 5,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $3 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 6,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $0 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"next_round\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 7,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $0 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 8,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JD | [1] 10S | [2] 10D | [3] 9H | [4] 9C | [5] 8C | [6] 5D | [7] 4D",
+          "hud": "HUD: selecting_hand | A1 | $0 | H:4 D:4 | 0/450 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 9,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $7 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"open_booster\",\"arguments\":{\"index\":1}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 10,
+          "ante": 1,
+          "phase": "pack_opening",
+          "hand": "",
+          "hud": "HUD: pack_opening | A1 | $1 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"pick_pack\",\"arguments\":{\"index\":1}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 11,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $1 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"next_round\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 12,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $1 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 13,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC(DEBUFF) | [1] JC(DEBUFF) | [2] 9C(DEBUFF) | [3] 8D | [4] 6C(DEBUFF) | [5] 4C(DEBUFF) | [6] 3D | [7] 2H",
+          "hud": "HUD: selecting_hand | A1 | $1 | H:4 D:4 | 0/600 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 14,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] QH | [1] JH | [2] 8H | [3] 8D | [4] 7H | [5] 5C(DEBUFF) | [6] 3D | [7] 2H",
+          "hud": "HUD: selecting_hand | A1 | $1 | H:3 D:4 | 140/600 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,4,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 140
+        },
+        {
+          "t": 15,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] QS | [1] QD | [2] 10H | [3] 8D | [4] 7C(DEBUFF) | [5] 6S | [6] 5C(DEBUFF) | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $1 | H:2 D:4 | 428/600 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 428
+        },
+        {
+          "t": 16,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $7 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 17,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $2 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"next_round\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 18,
+          "ante": 2,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A2 | $2 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 19,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] QH | [1] QC | [2] JC | [3] 10C | [4] 10D | [5] 6H | [6] 5C | [7] 2S",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:4 D:4 | 0/800 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,6]}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 0
+        },
+        {
+          "t": 20,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC | [1] KH | [2] JH | [3] 10D | [4] 8C | [5] 6H | [6] 4C | [7] 2S",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:3 D:4 | 495/800 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 495
+        },
+        {
+          "t": 21,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KS | [1] JS | [2] 6H | [3] 5D | [4] 4C | [5] 3C | [6] 2S | [7] 2D",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:2 D:4 | 511/800 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 511
+        },
+        {
+          "t": 22,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KC | [1] QS | [2] 10H | [3] 5S | [4] 3C | [5] 2S | [6] 2H | [7] 2D",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:1 D:4 | 526/800 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "580",
+          "chips": 526
+        }
+      ]
+    },
+    {
+      "label": "c5_ml20",
+      "seed": "BHS70004",
+      "best_hand": "60",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 5,
+      "legal_rate": 1.0,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JS | [1] JC | [2] 10C | [3] 9H | [4] 7C | [5] 5C | [6] 4H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "60",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 8H | [4] 4S | [5] 4H | [6] 3S | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:3 D:4 | 60/300 | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "60",
+          "chips": 60
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC | [1] QS | [2] 7D | [3] 4H | [4] 4D | [5] 3S | [6] 3D | [7] 2D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 75/300 | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "60",
+          "chips": 75
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AD | [1] KC | [2] QC | [3] JD | [4] 9S | [5] 3S | [6] 3D | [7] 2D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:1 D:4 | 111/300 | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "60",
+          "chips": 111
+        }
+      ]
+    }
+  ],
+  "c5_manual_wsp": [
+    {
+      "label": "c5_manual_wsp",
+      "seed": "BHS70000",
+      "best_hand": "32",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 5,
+      "legal_rate": 1.0,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 7H | [4] 4D | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "15",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KH | [1] 8S | [2] 5H | [3] 5C | [4] 4H | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:3 D:4 | 15/300 | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,2,4,6]}}\n</tool_call>",
+          "legal": true,
+          "best": "15",
+          "chips": 15
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] 9S | [1] 8S | [2] 6S | [3] 6C | [4] 5C | [5] 4C | [6] 3S | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 30/300 | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,6,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "32",
+          "chips": 30
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AD | [1] JD | [2] 10D | [3] 6C | [4] 5S | [5] 5C | [6] 4C | [7] 2S",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:1 D:4 | 62/300 | Boss:The Goad | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "32",
+          "chips": 62
+        }
+      ]
+    },
+    {
+      "label": "c5_manual_wsp",
+      "seed": "BHS70001",
+      "best_hand": "900",
+      "final_ante": 2,
+      "blinds_beaten": 5,
+      "turns": 36,
+      "legal_rate": 1.0,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] QD | [2] 10D | [3] 8C | [4] 7D | [5] 6S | [6] 3H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,4,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $10 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":1}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $7 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"open_booster\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "pack_opening",
+          "hand": "",
+          "hud": "HUD: pack_opening | A1 | $3 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"pick_pack\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 5,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $3 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"next_round\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 6,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $3 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 7,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JD | [1] 10S | [2] 10D | [3] 9H | [4] 9C | [5] 8C | [6] 5D | [7] 4D",
+          "hud": "HUD: selecting_hand | A1 | $3 | H:4 D:4 | 0/450 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"use_consumable\",\"arguments\":{\"index\":0,\"targets\":[0,2]}}\n</tool_call>",
+          "legal": true,
+          "best": "300",
+          "chips": 0
+        },
+        {
+          "t": 8,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JD(Bonus) | [1] 10S | [2] 10D(Bonus) | [3] 9H | [4] 9C | [5] 8C | [6] 5D | [7] 4D",
+          "hud": "HUD: selecting_hand | A1 | $3 | H:4 D:4 | 0/450 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[1,2,3,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 9,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $10 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":1}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 10,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $7 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"open_booster\",\"arguments\":{\"index\":1}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 11,
+          "ante": 1,
+          "phase": "pack_opening",
+          "hand": "",
+          "hud": "HUD: pack_opening | A1 | $1 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"pick_pack\",\"arguments\":{\"index\":1}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 12,
+          "ante": 1,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A1 | $1 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"next_round\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 13,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $1 | H:4 D:4 | - | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 14,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC(DEBUFF) | [1] JC(DEBUFF) | [2] 9C(DEBUFF) | [3] 8D | [4] 6C(DEBUFF) | [5] 4C(DEBUFF) | [6] 3D | [7] 2H",
+          "hud": "HUD: selecting_hand | A1 | $1 | H:4 D:4 | 0/600 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"use_consumable\",\"arguments\":{\"index\":0,\"targets\":[0,1]}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 15,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC(Mult,DEBUFF) | [1] JC(Mult,DEBUFF) | [2] 9C(DEBUFF) | [3] 8D | [4] 6C(DEBUFF) | [5] 4C(DEBUFF) | [6] 3D | [7] 2H",
+          "hud": "HUD: selecting_hand | A1 | $1 | H:4 D:4 | 0/600 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 16,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] QH | [1] JH | [2] 8H | [3] 8D | [4] 7H | [5] 5C(DEBUFF) | [6] 3D | [7] 2H",
+          "hud": "HUD: selecting_hand | A1 | $1 | H:3 D:4 | 140/600 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,4,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 140
+        },
+        {
+          "t": 17,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] QS | [1] QD | [2] 10H | [3] 8D | [4] 7C(DEBUFF) | [5] 6S | [6] 5C(DEBUFF) | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $1 | H:2 D:4 | 428/600 | Boss:The Club | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1]}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 428
+        },
+        {
+          "t": 18,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $7 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 19,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $2 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"next_round\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 20,
+          "ante": 2,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A2 | $2 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "880",
+          "chips": 0
+        },
+        {
+          "t": 21,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] QH | [1] QC | [2] JC(Mult) | [3] 10C | [4] 10D(Bonus) | [5] 6H | [6] 5C | [7] 2S",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:4 D:4 | 0/800 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 22,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $8 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":1}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 23,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $4 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 24,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $0 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List",
+          "raw": "<tool_call>\n{\"name\":\"next_round\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 25,
+          "ante": 2,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A2 | $0 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 26,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KH | [1] 7S | [2] 7H | [3] 7D | [4] 6S | [5] 6D | [6] 4H | [7] 3D",
+          "hud": "HUD: selecting_hand | A2 | $0 | H:4 D:4 | 0/1,200 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[1,2,3,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 27,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KH | [1] 10H | [2] 10C | [3] 6C | [4] 4H | [5] 4D | [6] 3D | [7] 2D",
+          "hud": "HUD: selecting_hand | A2 | $0 | H:3 D:4 | 876/1,200 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[1,2,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 876
+        },
+        {
+          "t": 28,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $10 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List",
+          "raw": "<tool_call>\n{\"name\":\"buy_and_use\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 29,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $7 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List",
+          "raw": "<tool_call>\n{\"name\":\"buy_card\",\"arguments\":{\"index\":0}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 30,
+          "ante": 2,
+          "phase": "shop",
+          "hand": "",
+          "hud": "HUD: shop | A2 | $2 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List,Supernova",
+          "raw": "<tool_call>\n{\"name\":\"next_round\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 31,
+          "ante": 2,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A2 | $2 | H:4 D:4 | - | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List,Supernova",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 32,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC(Mult) | [1] KH | [2] KC | [3] KD | [4] 7C | [5] 5H | [6] 4S | [7] 2S",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:4 D:4 | 0/1,600 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List,Supernova",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[1,2,3]}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 0
+        },
+        {
+          "t": 33,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC(Mult) | [1] 10H(DEBUFF) | [2] 9H | [3] 7C | [4] 5H | [5] 4S | [6] 3S | [7] 2S",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:3 D:4 | 720/1,600 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List,Supernova",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 720
+        },
+        {
+          "t": 34,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] QC(DEBUFF) | [1] 8C | [2] 6S(DEBUFF) | [3] 6D(DEBUFF) | [4] 4S | [5] 4C | [6] 3S | [7] 2S",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:2 D:4 | 816/1,600 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List,Supernova",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 816
+        },
+        {
+          "t": 35,
+          "ante": 2,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AS | [1] QH(DEBUFF) | [2] JD(Bonus) | [3] 4C | [4] 4D(DEBUFF) | [5] 3S | [6] 2S | [7] 2H",
+          "hud": "HUD: selecting_hand | A2 | $2 | H:1 D:4 | 1,141/1,600 | Boss:The Pillar | Jokers:Jolly Joker,Space Joker,Mail-In Rebate,To Do List,Supernova",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "900",
+          "chips": 1141
+        }
+      ]
+    },
+    {
+      "label": "c5_manual_wsp",
+      "seed": "BHS70004",
+      "best_hand": "124",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 5,
+      "legal_rate": 1.0,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JS | [1] JC | [2] 10C | [3] 9H | [4] 7C | [5] 5C | [6] 4H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "60",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 8H | [4] 4S | [5] 4H | [6] 3S | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:3 D:4 | 60/300 | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "60",
+          "chips": 60
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC | [1] QS | [2] 7D | [3] 4H | [4] 4D | [5] 3S | [6] 3D | [7] 2D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 75/300 | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[3,4,5,6,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "68",
+          "chips": 75
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC | [1] AD | [2] KC | [3] QS | [4] QC | [5] JD | [6] 9S | [7] 7D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:1 D:4 | 143/300 | Boss:The Window | Jokers:none",
+          "raw": "<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,2,3,4]}}\n</tool_call>",
+          "legal": true,
+          "best": "124",
+          "chips": 143
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "blind_select": {
+    "test_n": 288,
+    "symbolic_rule": "Always SelectBlind (Never Skip)",
+    "symbolic_fidelity": 1.0
+  },
+  "pack_opening": {
+    "test_n": 431,
+    "never_skip_fidelity": 1.0,
+    "celestial_pair_twopair_priority_n": 106,
+    "celestial_pair_twopair_priority_fidelity": 1.0
+  },
+  "selecting_hand_play_vs_discard": {
+    "test_n": 1066,
+    "majority_baseline": 0.5816,
+    "symbolic_rule_fidelity": 0.6548,
+    "dt_depth3_fidelity": 0.7289,
+    "dt_depth5_fidelity": 0.7439,
+    "dt_depth3_rules": "if ante <= 3.500:\n  if best_play_rem_ratio <= 0.468:\n    if best_play_rem_ratio <= 0.253:\n      -> Discard (n=140)\n    else (best_play_rem_ratio > 0.253):\n      -> Discard (n=149)\n  else (best_play_rem_ratio > 0.468):\n    if discards_left <= 2.500:\n      -> Discard (n=170)\n    else (discards_left > 2.500):\n      -> PlayHand (n=454)\nelse (ante > 3.500):\n  if best_is_high_card <= 0.500:\n    if discards_left <= 3.500:\n      -> PlayHand (n=240)\n    else (discards_left > 3.500):\n      -> PlayHand (n=860)\n  else (best_is_high_card > 0.500):\n    if best_play_rem_ratio <= 0.389:\n      -> Discard (n=42)\n    else (best_play_rem_ratio > 0.389):\n      -> Discard (n=61)",
+    "pvd_by_score_ratio": {
+      "best_clears (ratio>=1.0)": {
+        "n": 1305,
+        "play_rate": 0.7778,
+        "discard_rate": 0.2222
+      },
+      "strong (0.5 <= ratio < 1.0)": {
+        "n": 805,
+        "play_rate": 0.7242,
+        "discard_rate": 0.2758
+      },
+      "medium (0.25 <= ratio < 0.5)": {
+        "n": 664,
+        "play_rate": 0.5377,
+        "discard_rate": 0.4623
+      },
+      "weak (ratio < 0.25)": {
+        "n": 408,
+        "play_rate": 0.3064,
+        "discard_rate": 0.6936
+      }
+    },
+    "divergence_clear_discard": {
+      "n_clear_discard": 290,
+      "n_clear_play": 1015,
+      "clear_discard_mean_ante": 2.79,
+      "clear_discard_mean_hands_left": 3.34,
+      "clear_play_mean_hands_left": 3.08,
+      "clear_discard_best_ht_dist": {
+        "Pair": 106,
+        "Two Pair": 78,
+        "High Card": 42,
+        "Three of a Kind": 17,
+        "Full House": 16,
+        "Straight": 15
+      },
+      "clear_discard_sel_purple_rate": 0.0,
+      "clear_discard_is_boss_rate": 0.4138
+    },
+    "divergence_non_opt_play": {
+      "n_opt": 1799,
+      "n_non_opt": 785,
+      "non_opt_mean_oracle_ratio": 0.8403,
+      "non_opt_chosen_ht": {
+        "Pair": 502,
+        "Two Pair": 167,
+        "High Card": 52,
+        "Straight": 27,
+        "Three of a Kind": 15,
+        "Flush": 11
+      },
+      "non_opt_best_ht": {
+        "Pair": 417,
+        "Two Pair": 181,
+        "High Card": 55,
+        "Straight": 41,
+        "Flush": 35,
+        "Full House": 31
+      },
+      "non_opt_mean_cards_played": 4.3,
+      "opt_mean_cards_played": 4.55,
+      "non_opt_held_steel_gold_blue_rate": 0.0242
+    }
+  },
+  "shop_coarse_action": {
+    "test_n": 1252,
+    "majority_baseline": 0.2963,
+    "symbolic_rule_fidelity": 0.3546,
+    "dt_depth3_fidelity": 0.5136,
+    "dt_depth5_fidelity": 0.5407,
+    "dt_depth3_rules": "if can_open_pack <= 0.500:\n  if dollars <= 20.643:\n    if dollars <= 15.500:\n      -> Reroll (n=96)\n    else (dollars > 15.500):\n      -> Reroll (n=45)\n  else (dollars > 20.643):\n    if dollars <= 40.604:\n      -> Reroll (n=257)\n    else (dollars > 40.604):\n      -> NextRound (n=185)\nelse (can_open_pack > 0.500):\n  if rerolls_so_far <= 0.500:\n    if dollars <= 34.163:\n      -> Reroll (n=364)\n    else (dollars > 34.163):\n      -> NextRound (n=242)\n  else (rerolls_so_far > 0.500):\n    if dollars <= 21.380:\n      -> Reroll (n=351)\n    else (dollars > 21.380):\n      -> OpenBooster (n=1113)",
+    "shop_by_dollars": {
+      "$0-9": {
+        "n": 318,
+        "NextRound": 0.016,
+        "Reroll": 0.67,
+        "OpenBooster": 0.176,
+        "Buy/SwapBuy": 0.138
+      },
+      "$10-19": {
+        "n": 590,
+        "NextRound": 0.085,
+        "Reroll": 0.441,
+        "OpenBooster": 0.251,
+        "Buy/SwapBuy": 0.224
+      },
+      "$20-24": {
+        "n": 378,
+        "NextRound": 0.175,
+        "Reroll": 0.399,
+        "OpenBooster": 0.251,
+        "Buy/SwapBuy": 0.175
+      },
+      "$25-29": {
+        "n": 433,
+        "NextRound": 0.203,
+        "Reroll": 0.335,
+        "OpenBooster": 0.275,
+        "Buy/SwapBuy": 0.187
+      },
+      "$30-39": {
+        "n": 904,
+        "NextRound": 0.274,
+        "Reroll": 0.248,
+        "OpenBooster": 0.309,
+        "Buy/SwapBuy": 0.169
+      },
+      "$40+": {
+        "n": 1281,
+        "NextRound": 0.334,
+        "Reroll": 0.136,
+        "OpenBooster": 0.382,
+        "Buy/SwapBuy": 0.148
+      }
+    },
+    "swap_buy_count": 140,
+    "top_swap_buy_sold": {
+      "j_mad": 11,
+      "j_popcorn": 11,
+      "j_swashbuckler": 7,
+      "j_raised_fist": 7,
+      "j_sly": 6,
+      "j_odd_todd": 6,
+      "j_misprint": 6,
+      "j_blue_joker": 6,
+      "j_gros_michel": 5,
+      "j_jolly": 5
+    },
+    "top_swap_buy_bought": {
+      "j_popcorn": 14,
+      "j_supernova": 10,
+      "j_banner": 9,
+      "j_ice_cream": 8,
+      "j_raised_fist": 7,
+      "j_card_sharp": 7,
+      "j_jolly": 6,
+      "j_blue_joker": 6,
+      "j_green_joker": 6,
+      "j_duo": 5
+    },
+    "symbolic_rule_fidelity_corrected": 0.4337,
+    "shop_by_dollars_corrected": {
+      "$0-9": {
+        "n": 318,
+        "NextRound": 0.67,
+        "Reroll": 0.016,
+        "OpenBooster": 0.176,
+        "Buy/SwapBuy": 0.138
+      },
+      "$10-19": {
+        "n": 590,
+        "NextRound": 0.441,
+        "Reroll": 0.085,
+        "OpenBooster": 0.251,
+        "Buy/SwapBuy": 0.224
+      },
+      "$20-24": {
+        "n": 378,
+        "NextRound": 0.399,
+        "Reroll": 0.175,
+        "OpenBooster": 0.251,
+        "Buy/SwapBuy": 0.175
+      },
+      "$25-29": {
+        "n": 433,
+        "NextRound": 0.335,
+        "Reroll": 0.203,
+        "OpenBooster": 0.275,
+        "Buy/SwapBuy": 0.187
+      },
+      "$30-39": {
+        "n": 904,
+        "NextRound": 0.248,
+        "Reroll": 0.274,
+        "OpenBooster": 0.309,
+        "Buy/SwapBuy": 0.169
+      },
+      "$40+": {
+        "n": 1281,
+        "NextRound": 0.136,
+        "Reroll": 0.334,
+        "OpenBooster": 0.382,
+        "Buy/SwapBuy": 0.148
+      }
+    }
+  },
+  "shop_reroll_vs_nextround": {
+    "test_n": 674,
+    "rule_keep_25_fidelity": 0.7374,
+    "rule_keep_20_fidelity": 0.7181,
+    "reroll_median_dollars": 39.0,
+    "reroll_mean_dollars": 40.23,
+    "reroll_keeps_25_rate": 0.7638,
+    "reroll_keeps_20_rate": 0.8633,
+    "next_round_median_dollars": 23.0,
+    "next_round_mean_dollars": 24.45,
+    "true_shop_action_counts": {
+      "OpenBooster": 1186,
+      "BuyCard": 307,
+      "NextRound": 1168,
+      "SellJoker": 143,
+      "BuyAndUse": 219,
+      "SwapJokersRight": 205,
+      "Reroll": 885,
+      "SellConsumable": 36,
+      "UseConsumable": 95,
+      "SwapBuyJoker": 140,
+      "SwapJokersLeft": 528,
+      "RedeemVoucher": 19
+    }
+  }
+}

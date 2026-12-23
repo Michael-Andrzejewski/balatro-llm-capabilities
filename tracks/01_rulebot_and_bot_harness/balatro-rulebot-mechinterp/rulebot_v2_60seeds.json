@@ -1,0 +1,842 @@
+{
+  "label": "rulebot_v2",
+  "n_seeds": 60,
+  "wins": 17,
+  "win_rate": 28.33,
+  "mean_blinds": 13.98,
+  "mean_ante": 5.23,
+  "wall_sec": 41.18,
+  "seeds_per_sec": 1.46,
+  "episodes": [
+    {
+      "seed": 3000000,
+      "won": true,
+      "blinds": 24,
+      "ante": 8,
+      "steps": 219,
+      "dollars": 2,
+      "jokers": [
+        "j_jolly",
+        "j_abstract",
+        "j_banner",
+        "j_supernova",
+        "j_green_joker"
+      ]
+    },
+    {
+      "seed": 3000001,
+      "won": false,
+      "blinds": 17,
+      "ante": 6,
+      "steps": 167,
+      "dollars": 27,
+      "jokers": [
+        "j_stuntman",
+        "j_swashbuckler",
+        "j_bloodstone",
+        "j_acrobat",
+        "j_seeing_double"
+      ]
+    },
+    {
+      "seed": 3000002,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 209,
+      "dollars": 0,
+      "jokers": [
+        "j_green_joker",
+        "j_riff_raff",
+        "j_banner",
+        "j_duo",
+        "j_constellation"
+      ]
+    },
+    {
+      "seed": 3000003,
+      "won": false,
+      "blinds": 4,
+      "ante": 2,
+      "steps": 41,
+      "dollars": 11,
+      "jokers": [
+        "j_runner",
+        "j_vampire"
+      ]
+    },
+    {
+      "seed": 3000004,
+      "won": false,
+      "blinds": 5,
+      "ante": 2,
+      "steps": 39,
+      "dollars": 23,
+      "jokers": [
+        "j_red_card"
+      ]
+    },
+    {
+      "seed": 3000005,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 245,
+      "dollars": 0,
+      "jokers": [
+        "j_abstract",
+        "j_supernova",
+        "j_family",
+        "j_flower_pot",
+        "j_card_sharp"
+      ]
+    },
+    {
+      "seed": 3000006,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 222,
+      "dollars": 3,
+      "jokers": [
+        "j_ramen",
+        "j_baseball",
+        "j_green_joker",
+        "j_supernova",
+        "j_constellation"
+      ]
+    },
+    {
+      "seed": 3000007,
+      "won": false,
+      "blinds": 16,
+      "ante": 6,
+      "steps": 162,
+      "dollars": 26,
+      "jokers": [
+        "j_odd_todd",
+        "j_abstract",
+        "j_misprint",
+        "j_bloodstone",
+        "j_even_steven"
+      ]
+    },
+    {
+      "seed": 3000008,
+      "won": false,
+      "blinds": 1,
+      "ante": 1,
+      "steps": 18,
+      "dollars": 1,
+      "jokers": [
+        "j_acrobat"
+      ]
+    },
+    {
+      "seed": 3000009,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 227,
+      "dollars": 1,
+      "jokers": [
+        "j_shoot_the_moon",
+        "j_green_joker",
+        "j_photograph",
+        "j_blueprint",
+        "j_card_sharp"
+      ]
+    },
+    {
+      "seed": 3000010,
+      "won": false,
+      "blinds": 11,
+      "ante": 4,
+      "steps": 101,
+      "dollars": 26,
+      "jokers": [
+        "j_sly",
+        "j_riff_raff",
+        "j_blue_joker",
+        "j_swashbuckler",
+        "j_drivers_license"
+      ]
+    },
+    {
+      "seed": 3000011,
+      "won": true,
+      "blinds": 24,
+      "ante": 8,
+      "steps": 226,
+      "dollars": 5,
+      "jokers": [
+        "j_raised_fist",
+        "j_supernova",
+        "j_swashbuckler",
+        "j_seeing_double",
+        "j_photograph"
+      ]
+    },
+    {
+      "seed": 3000012,
+      "won": false,
+      "blinds": 4,
+      "ante": 2,
+      "steps": 45,
+      "dollars": 7,
+      "jokers": [
+        "j_fortune_teller",
+        "j_green_joker",
+        "j_hologram"
+      ]
+    },
+    {
+      "seed": 3000013,
+      "won": true,
+      "blinds": 24,
+      "ante": 8,
+      "steps": 210,
+      "dollars": 0,
+      "jokers": [
+        "j_green_joker",
+        "j_supernova",
+        "j_blue_joker",
+        "j_tribe",
+        "j_duo"
+      ]
+    },
+    {
+      "seed": 3000014,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 205,
+      "dollars": 1,
+      "jokers": [
+        "j_sly",
+        "j_flash",
+        "j_banner",
+        "j_duo",
+        "j_cavendish"
+      ]
+    },
+    {
+      "seed": 3000015,
+      "won": false,
+      "blinds": 3,
+      "ante": 2,
+      "steps": 31,
+      "dollars": 14,
+      "jokers": [
+        "j_crazy",
+        "j_photograph"
+      ]
+    },
+    {
+      "seed": 3000016,
+      "won": false,
+      "blinds": 14,
+      "ante": 5,
+      "steps": 121,
+      "dollars": 20,
+      "jokers": [
+        "j_lusty_joker",
+        "j_supernova",
+        "j_blue_joker",
+        "j_hologram",
+        "j_order"
+      ]
+    },
+    {
+      "seed": 3000017,
+      "won": false,
+      "blinds": 20,
+      "ante": 7,
+      "steps": 200,
+      "dollars": 29,
+      "jokers": [
+        "j_swashbuckler",
+        "j_raised_fist",
+        "j_sly",
+        "j_scary_face",
+        "j_ancient",
+        "j_ramen"
+      ]
+    },
+    {
+      "seed": 3000018,
+      "won": false,
+      "blinds": 16,
+      "ante": 6,
+      "steps": 172,
+      "dollars": 50,
+      "jokers": [
+        "j_jolly",
+        "j_riff_raff",
+        "j_hiker",
+        "j_mystic_summit",
+        "j_baseball"
+      ]
+    },
+    {
+      "seed": 3000019,
+      "won": false,
+      "blinds": 5,
+      "ante": 2,
+      "steps": 47,
+      "dollars": 23,
+      "jokers": [
+        "j_certificate",
+        "j_duo"
+      ]
+    },
+    {
+      "seed": 3000020,
+      "won": false,
+      "blinds": 19,
+      "ante": 7,
+      "steps": 182,
+      "dollars": 13,
+      "jokers": [
+        "j_swashbuckler",
+        "j_abstract",
+        "j_green_joker",
+        "j_supernova",
+        "j_bloodstone"
+      ]
+    },
+    {
+      "seed": 3000021,
+      "won": false,
+      "blinds": 15,
+      "ante": 6,
+      "steps": 177,
+      "dollars": 27,
+      "jokers": [
+        "j_sly",
+        "j_blue_joker",
+        "j_crafty",
+        "j_smiley",
+        "j_trio",
+        "j_acrobat"
+      ]
+    },
+    {
+      "seed": 3000022,
+      "won": false,
+      "blinds": 8,
+      "ante": 3,
+      "steps": 74,
+      "dollars": 28,
+      "jokers": [
+        "j_odd_todd",
+        "j_trousers",
+        "j_crafty"
+      ]
+    },
+    {
+      "seed": 3000023,
+      "won": false,
+      "blinds": 14,
+      "ante": 5,
+      "steps": 137,
+      "dollars": 26,
+      "jokers": [
+        "j_abstract",
+        "j_blue_joker",
+        "j_green_joker",
+        "j_trousers",
+        "j_family"
+      ]
+    },
+    {
+      "seed": 3000024,
+      "won": false,
+      "blinds": 8,
+      "ante": 3,
+      "steps": 91,
+      "dollars": 25,
+      "jokers": [
+        "j_gluttenous_joker",
+        "j_walkie_talkie",
+        "j_flash"
+      ]
+    },
+    {
+      "seed": 3000025,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 204,
+      "dollars": 2,
+      "jokers": [
+        "j_banner",
+        "j_green_joker",
+        "j_supernova",
+        "j_ramen",
+        "j_card_sharp"
+      ]
+    },
+    {
+      "seed": 3000026,
+      "won": true,
+      "blinds": 24,
+      "ante": 8,
+      "steps": 212,
+      "dollars": 1,
+      "jokers": [
+        "j_sly",
+        "j_green_joker",
+        "j_raised_fist",
+        "j_abstract",
+        "j_seeing_double"
+      ]
+    },
+    {
+      "seed": 3000027,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 229,
+      "dollars": 5,
+      "jokers": [
+        "j_banner",
+        "j_green_joker",
+        "j_ancient",
+        "j_seeing_double",
+        "j_constellation"
+      ]
+    },
+    {
+      "seed": 3000028,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 200,
+      "dollars": 1,
+      "jokers": [
+        "j_blue_joker",
+        "j_banner",
+        "j_swashbuckler",
+        "j_constellation",
+        "j_reserved_parking",
+        "j_ramen"
+      ]
+    },
+    {
+      "seed": 3000029,
+      "won": false,
+      "blinds": 20,
+      "ante": 7,
+      "steps": 213,
+      "dollars": 29,
+      "jokers": [
+        "j_sly",
+        "j_arrowhead",
+        "j_supernova",
+        "j_acrobat",
+        "j_seeing_double"
+      ]
+    },
+    {
+      "seed": 3000030,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 196,
+      "dollars": 0,
+      "jokers": [
+        "j_green_joker",
+        "j_stuntman",
+        "j_jolly",
+        "j_supernova",
+        "j_blackboard"
+      ]
+    },
+    {
+      "seed": 3000031,
+      "won": false,
+      "blinds": 5,
+      "ante": 2,
+      "steps": 45,
+      "dollars": 20,
+      "jokers": [
+        "j_hanging_chad",
+        "j_hiker"
+      ]
+    },
+    {
+      "seed": 3000032,
+      "won": false,
+      "blinds": 5,
+      "ante": 2,
+      "steps": 56,
+      "dollars": 11,
+      "jokers": [
+        "j_bootstraps",
+        "j_acrobat"
+      ]
+    },
+    {
+      "seed": 3000033,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 241,
+      "dollars": 3,
+      "jokers": [
+        "j_odd_todd",
+        "j_green_joker",
+        "j_supernova",
+        "j_abstract",
+        "j_brainstorm"
+      ]
+    },
+    {
+      "seed": 3000034,
+      "won": false,
+      "blinds": 6,
+      "ante": 3,
+      "steps": 63,
+      "dollars": 25,
+      "jokers": [
+        "j_odd_todd"
+      ]
+    },
+    {
+      "seed": 3000035,
+      "won": false,
+      "blinds": 1,
+      "ante": 1,
+      "steps": 17,
+      "dollars": 12,
+      "jokers": [
+        "j_droll",
+        "j_mail"
+      ]
+    },
+    {
+      "seed": 3000036,
+      "won": false,
+      "blinds": 20,
+      "ante": 7,
+      "steps": 228,
+      "dollars": 28,
+      "jokers": [
+        "j_blue_joker",
+        "j_abstract",
+        "j_seeing_double",
+        "j_ramen",
+        "j_card_sharp"
+      ]
+    },
+    {
+      "seed": 3000037,
+      "won": false,
+      "blinds": 5,
+      "ante": 2,
+      "steps": 53,
+      "dollars": 25,
+      "jokers": [
+        "j_arrowhead",
+        "j_photograph"
+      ]
+    },
+    {
+      "seed": 3000038,
+      "won": false,
+      "blinds": 22,
+      "ante": 8,
+      "steps": 245,
+      "dollars": 3,
+      "jokers": [
+        "j_blue_joker",
+        "j_banner",
+        "j_supernova",
+        "j_seeing_double",
+        "j_drivers_license"
+      ]
+    },
+    {
+      "seed": 3000039,
+      "won": false,
+      "blinds": 20,
+      "ante": 7,
+      "steps": 196,
+      "dollars": 12,
+      "jokers": [
+        "j_raised_fist",
+        "j_blue_joker",
+        "j_supernova",
+        "j_banner",
+        "j_photograph"
+      ]
+    },
+    {
+      "seed": 3000040,
+      "won": false,
+      "blinds": 20,
+      "ante": 7,
+      "steps": 190,
+      "dollars": 0,
+      "jokers": [
+        "j_blue_joker",
+        "j_jolly",
+        "j_duo",
+        "j_ramen",
+        "j_seeing_double"
+      ]
+    },
+    {
+      "seed": 3000041,
+      "won": false,
+      "blinds": 0,
+      "ante": 1,
+      "steps": 9,
+      "dollars": 4,
+      "jokers": []
+    },
+    {
+      "seed": 3000042,
+      "won": true,
+      "blinds": 24,
+      "ante": 8,
+      "steps": 245,
+      "dollars": 3,
+      "jokers": [
+        "j_sly",
+        "j_stuntman",
+        "j_supernova",
+        "j_idol",
+        "j_card_sharp"
+      ]
+    },
+    {
+      "seed": 3000043,
+      "won": false,
+      "blinds": 14,
+      "ante": 5,
+      "steps": 139,
+      "dollars": 25,
+      "jokers": [
+        "j_sly",
+        "j_supernova",
+        "j_business",
+        "j_blue_joker",
+        "j_trio"
+      ]
+    },
+    {
+      "seed": 3000044,
+      "won": false,
+      "blinds": 13,
+      "ante": 5,
+      "steps": 141,
+      "dollars": 29,
+      "jokers": [
+        "j_blue_joker",
+        "j_swashbuckler",
+        "j_steel_joker",
+        "j_idol"
+      ]
+    },
+    {
+      "seed": 3000045,
+      "won": true,
+      "blinds": 24,
+      "ante": 9,
+      "steps": 214,
+      "dollars": 3,
+      "jokers": [
+        "j_duo",
+        "j_green_joker",
+        "j_acrobat",
+        "j_blue_joker",
+        "j_swashbuckler"
+      ]
+    },
+    {
+      "seed": 3000046,
+      "won": false,
+      "blinds": 14,
+      "ante": 5,
+      "steps": 138,
+      "dollars": 27,
+      "jokers": [
+        "j_sly",
+        "j_supernova",
+        "j_jolly",
+        "j_odd_todd",
+        "j_photograph"
+      ]
+    },
+    {
+      "seed": 3000047,
+      "won": false,
+      "blinds": 7,
+      "ante": 3,
+      "steps": 64,
+      "dollars": 21,
+      "jokers": [
+        "j_droll",
+        "j_scary_face",
+        "j_supernova"
+      ]
+    },
+    {
+      "seed": 3000048,
+      "won": false,
+      "blinds": 3,
+      "ante": 2,
+      "steps": 29,
+      "dollars": 11,
+      "jokers": [
+        "j_zany",
+        "j_supernova"
+      ]
+    },
+    {
+      "seed": 3000049,
+      "won": false,
+      "blinds": 13,
+      "ante": 5,
+      "steps": 131,
+      "dollars": 29,
+      "jokers": [
+        "j_smiley",
+        "j_scary_face",
+        "j_swashbuckler",
+        "j_raised_fist"
+      ]
+    },
+    {
+      "seed": 3000050,
+      "won": false,
+      "blinds": 2,
+      "ante": 1,
+      "steps": 34,
+      "dollars": 2,
+      "jokers": [
+        "j_sock_and_buskin"
+      ]
+    },
+    {
+      "seed": 3000051,
+      "won": false,
+      "blinds": 2,
+      "ante": 1,
+      "steps": 22,
+      "dollars": 13,
+      "jokers": [
+        "j_red_card"
+      ]
+    },
+    {
+      "seed": 3000052,
+      "won": false,
+      "blinds": 5,
+      "ante": 2,
+      "steps": 49,
+      "dollars": 26,
+      "jokers": [
+        "j_droll",
+        "j_square",
+        "j_green_joker"
+      ]
+    },
+    {
+      "seed": 3000053,
+      "won": false,
+      "blinds": 5,
+      "ante": 2,
+      "steps": 52,
+      "dollars": 18,
+      "jokers": [
+        "j_turtle_bean",
+        "j_tribe"
+      ]
+    },
+    {
+      "seed": 3000054,
+      "won": false,
+      "blinds": 3,
+      "ante": 2,
+      "steps": 32,
+      "dollars": 7,
+      "jokers": [
+        "j_hit_the_road",
+        "j_card_sharp"
+      ]
+    },
+    {
+      "seed": 3000055,
+      "won": false,
+      "blinds": 3,
+      "ante": 2,
+      "steps": 32,
+      "dollars": 16,
+      "jokers": [
+        "j_midas_mask",
+        "j_fortune_teller"
+      ]
+    },
+    {
+      "seed": 3000056,
+      "won": false,
+      "blinds": 7,
+      "ante": 3,
+      "steps": 58,
+      "dollars": 27,
+      "jokers": [
+        "j_greedy_joker",
+        "j_scary_face",
+        "j_swashbuckler"
+      ]
+    },
+    {
+      "seed": 3000057,
+      "won": false,
+      "blinds": 16,
+      "ante": 6,
+      "steps": 156,
+      "dollars": 25,
+      "jokers": [
+        "j_burglar",
+        "j_odd_todd",
+        "j_mad",
+        "j_vampire",
+        "j_baseball"
+      ]
+    },
+    {
+      "seed": 3000058,
+      "won": false,
+      "blinds": 20,
+      "ante": 7,
+      "steps": 198,
+      "dollars": 12,
+      "jokers": [
+        "j_abstract",
+        "j_blue_joker",
+        "j_seeing_double",
+        "j_acrobat",
+        "j_card_sharp"
+      ]
+    },
+    {
+      "seed": 3000059,
+      "won": true,
+      "blinds": 24,
+      "ante": 8,
+      "steps": 240,
+      "dollars": 0,
+      "jokers": [
+        "j_card_sharp",
+        "j_duo",
+        "j_blue_joker",
+        "j_jolly",
+        "j_abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "c3_ml10": [
+    {
+      "label": "c3_ml10",
+      "seed": "BHS70000",
+      "best_hand": "0",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 4,
+      "legal_rate": 0.25,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Goad | Jokers:none",
+          "raw": "A1 Small (300) -> select_blind\n</think>\n\n<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 7H | [4] 4D | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Goad | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:3x3[2,3,6],2x3[2,3,6]. Scan:3x3[2,3,6],2x3[2,3,6]. Scan:3x3[2,3,6],2x3[2,3,6]. Scan:3x3[2,3,6],2x3[2,3,6]. Scan:3x3[2,3,6],2x3[2,3,6]. Scan:3x3[2,3,6],2x3[2,3,6]. Scan:3x3[2,3,6],2x3[",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 7H | [4] 4D | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Goad | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 7H | [4] 4D | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Goad | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6,7],2x3[5,6,7]. Scan:4H[2,3,6",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        }
+      ]
+    },
+    {
+      "label": "c3_ml10",
+      "seed": "BHS70001",
+      "best_hand": "0",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 4,
+      "legal_rate": 0.25,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "A1 Small (300) -> select_blind\n</think>\n\n<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] QD | [2] 10D | [3] 8C | [4] 7D | [5] 6S | [6] 3H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Club | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] QD | [2] 10D | [3] 8C | [4] 7D | [5] 6S | [6] 3H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Club | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] QD | [2] 10D | [3] 8C | [4] 7D | [5] 6S | [6] 3H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Club | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        }
+      ]
+    },
+    {
+      "label": "c3_ml10",
+      "seed": "BHS70004",
+      "best_hand": "0",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 4,
+      "legal_rate": 0.25,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Window | Jokers:none",
+          "raw": "A1 Small (300) -> select_blind\n</think>\n\n<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JS | [1] JC | [2] 10C | [3] 9H | [4] 7C | [5] 5C | [6] 4H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Window | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JS | [1] JC | [2] 10C | [3] 9H | [4] 7C | [5] 5C | [6] 4H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Window | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JS | [1] JC | [2] 10C | [3] 9H | [4] 7C | [5] 5C | [6] 4H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Window | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan:4C[0,1,2,4],2xJ[0,1]. Scan",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        }
+      ]
+    }
+  ],
+  "c3_manual_wsp": [
+    {
+      "label": "c3_manual_wsp",
+      "seed": "BHS70000",
+      "best_hand": "117",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 6,
+      "legal_rate": 0.8333333333333334,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Goad | Jokers:none",
+          "raw": "A1 Small (300) -> select_blind\n</think>\n\n<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 7H | [4] 4D | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Goad | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4x3[1,5,6,7],2x3[1,5,6,7]. Scan:4x3[1,5,6,7],2x3[1,5,6,7]. Scan:4x3[1,5,6,7],2x3[1,5,6,7]. Scan:4x3[1,5,6,7],2x3[1,5,6,7]. Scan:4x3[1,5,6,7],2x3[1,5,6,7]. Scan:4x3[1,5,6,7],2x3[",
+          "legal": false,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 9H | [3] 7H | [4] 4D | [5] 3S | [6] 3H | [7] 3C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Goad | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4x3[0,5,6,7],2x9[2,3]. Scan:4x3[0,5,6,7],2x9[2,3]. Scan:4x3[0,5,6,7],2x9[2,3]. Scan:4x3[0,5,6,7],2x9[2,3].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,5,6,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "117",
+          "chips": 0
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KH | [1] 10S | [2] 9H | [3] 8S | [4] 7H | [5] 5C | [6] 4H | [7] 4D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:3 D:4 | 117/300 | Boss:The Goad | Jokers:none",
+          "raw": "Need 183 H:3 D:4. Scan:2x4[2,6,7],2xS[1,3]. Scan:2x4[2,6,7],2xS[1,3]. Scan:2x4[2,6,7],2xS[1,3]. Scan:2x4[2,6,7],2xS[1,3].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[2,3,4,6,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "117",
+          "chips": 117
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KH | [1] 10S | [2] 9S | [3] 6S | [4] 6C | [5] 5H | [6] 5C | [7] 4C",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 153/300 | Boss:The Goad | Jokers:none",
+          "raw": "Need 147 H:2 D:4. Scan:2x5[5,6],2x6[3,4]. Scan:2x5[5,6],2x6[3,4]. Scan:2x5[5,6],2x6[3,4]. Scan:2x5[5,6],2x6[3,4].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[3,4,5,6]}}\n</tool_call>",
+          "legal": true,
+          "best": "117",
+          "chips": 153
+        },
+        {
+          "t": 5,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AD | [1] KH | [2] JD | [3] 10S | [4] 10D | [5] 9S | [6] 4C | [7] 2S",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:1 D:4 | 237/300 | Boss:The Goad | Jokers:none",
+          "raw": "Need 63 H:1 D:4. Scan:2x10[3,4],2xJ[2,6]. Scan:2x10[3,4],2xJ[2,6]. Scan:2x10[3,4],2xJ[2,6]. Scan:2x10[3,4],2xJ[2,6].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[3,4,2,6]}}\n</tool_call>",
+          "legal": true,
+          "best": "117",
+          "chips": 237
+        }
+      ]
+    },
+    {
+      "label": "c3_manual_wsp",
+      "seed": "BHS70001",
+      "best_hand": "108",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 6,
+      "legal_rate": 0.5,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Club | Jokers:none",
+          "raw": "A1 Small (300) -> select_blind\n</think>\n\n<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] QD | [2] 10D | [3] 8C | [4] 7D | [5] 6S | [6] 3H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Club | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7]. Scan:4D[0,1,4,7],2x3[6,7].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,4,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "15",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KH | [1] 10D | [2] 9S | [3] 9C | [4] 8C | [5] 8D | [6] 6S | [7] 3H",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:3 D:4 | 15/300 | Boss:The Club | Jokers:none",
+          "raw": "Need 285 H:3 D:4. Scan:2x9[2,3],2x8[4,5]. Scan:2x9[2,3],2x8[4,5]. Scan:2x9[2,3],2x8[4,5]. Scan:2x9[2,3],2x8[4,5].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[2,3,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "108",
+          "chips": 15
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AH | [1] KH | [2] 10D | [3] 6S | [4] 5S | [5] 4S | [6] 3H | [7] 2S",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 123/300 | Boss:The Club | Jokers:none",
+          "raw": "Need 177 H:2 D:4. Scan:4xS[3,4,5,7],2xK[1,2]. Scan:4xS[3,4,5,7],2xK[1,2]. Scan:4xS[3,4,5,7],2xK[1,2]. Scan:4xS[3,4,5,7],2xK[1,2]. Scan:4xS[3,4,5,7],2xK[1,2]. Scan:4xS[3,4,5,7],2xK[1,2]. Scan:4xS[3,4,5,7],2x",
+          "legal": false,
+          "best": "108",
+          "chips": 123
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AH | [1] KH | [2] 10D | [3] 6S | [4] 5S | [5] 4S | [6] 3H | [7] 2S",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 123/300 | Boss:The Club | Jokers:none",
+          "raw": "Need 177 H:2 D:4. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[",
+          "legal": false,
+          "best": "108",
+          "chips": 123
+        },
+        {
+          "t": 5,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AH | [1] KH | [2] 10D | [3] 6S | [4] 5S | [5] 4S | [6] 3H | [7] 2S",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 123/300 | Boss:The Club | Jokers:none",
+          "raw": "Need 177 H:2 D:4. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[3,4,5,7]. Scan:4xS[3,4,5,7],2xS[",
+          "legal": false,
+          "best": "108",
+          "chips": 123
+        }
+      ]
+    },
+    {
+      "label": "c3_manual_wsp",
+      "seed": "BHS70004",
+      "best_hand": "68",
+      "final_ante": 1,
+      "blinds_beaten": 0,
+      "turns": 5,
+      "legal_rate": 1.0,
+      "trace": [
+        {
+          "t": 0,
+          "ante": 1,
+          "phase": "blind_select",
+          "hand": "",
+          "hud": "HUD: blind_select | A1 | $4 | H:4 D:4 | - | Boss:The Window | Jokers:none",
+          "raw": "A1 Small (300) -> select_blind\n</think>\n\n<tool_call>\n{\"name\":\"select_blind\",\"arguments\":{}}\n</tool_call>",
+          "legal": true,
+          "best": "0",
+          "chips": 0
+        },
+        {
+          "t": 1,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] JS | [1] JC | [2] 10C | [3] 9H | [4] 7C | [5] 5C | [6] 4H | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:4 D:4 | 0/300 | Boss:The Window | Jokers:none",
+          "raw": "Need 300 H:4 D:4. Scan:2xC[1,2,4,5],2xH[3,6]. Scan:2xC[1,2,4,5],2xH[3,6]. Scan:2xC[1,2,4,5],2xH[3,6]. Scan:2xC[1,2,4,5],2xH[3,6]. Scan:2xC[1,2,4,5],2xH[3,6].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[1,2,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "15",
+          "chips": 0
+        },
+        {
+          "t": 2,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] JS | [2] 10S | [3] 9H | [4] 8H | [5] 4H | [6] 3S | [7] 3D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:3 D:4 | 15/300 | Boss:The Window | Jokers:none",
+          "raw": "Need 285 H:3 D:4. Scan:4H[1,3,4,5],2x3[6,7]. Scan:4H[1,3,4,5],2x3[6,7]. Scan:4H[1,3,4,5],2x3[6,7]. Scan:4H[1,3,4,5],2x3[6,7].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[1,3,4,5]}}\n</tool_call>",
+          "legal": true,
+          "best": "15",
+          "chips": 15
+        },
+        {
+          "t": 3,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] KD | [1] 10S | [2] 7D | [3] 4S | [4] 4D | [5] 3S | [6] 3D | [7] 2D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:2 D:4 | 30/300 | Boss:The Window | Jokers:none",
+          "raw": "Need 270 H:2 D:4. Scan:2x4[3,4],2x3[5,6]. Scan:2x4[3,4],2x3[5,6]. Scan:2x4[3,4],2x3[5,6]. Scan:2x4[3,4],2x3[5,6].\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[3,4,5,6]}}\n</tool_call>",
+          "legal": true,
+          "best": "68",
+          "chips": 30
+        },
+        {
+          "t": 4,
+          "ante": 1,
+          "phase": "selecting_hand",
+          "hand": "HAND (8): [0] AC | [1] AD | [2] KD | [3] QS | [4] 10S | [5] 9S | [6] 7D | [7] 2D",
+          "hud": "HUD: selecting_hand | A1 | $4 | H:1 D:4 | 98/300 | Boss:The Window | Jokers:none",
+          "raw": "Need 202 H:1 D:4. Scan:2xA[0,1],2xS[4,5]. Scan:2xA[0,1],2xS[4,5]. Two Pair As+7s -> play_hand [0,1,6,7]\n</think>\n\n<tool_call>\n{\"name\":\"play_hand\",\"arguments\":{\"cards\":[0,1,6,7]}}\n</tool_call>",
+          "legal": true,
+          "best": "68",
+          "chips": 98
+        }
+      ]
+    }
+  ]
+}
